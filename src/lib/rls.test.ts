@@ -1,9 +1,12 @@
-// Essai réel des règles d'accès. Ignoré tant que .env.local n'est pas rempli.
+// Essai réel des règles d'accès. Ignoré tant que .env.local et .env.essai ne sont pas remplis.
+// Les comptes d'essai restent hors de .env.local : OpenNext copie ce fichier dans le site publié.
 import { existsSync } from "node:fs";
 import { createClient } from "@supabase/supabase-js";
 import { describe, expect, test } from "vitest";
 
-if (existsSync(".env.local")) process.loadEnvFile(".env.local");
+for (const fichier of [".env.local", ".env.essai"]) {
+  if (existsSync(fichier)) process.loadEnvFile(fichier);
+}
 const env = process.env;
 const pret = Boolean(
   env.NEXT_PUBLIC_SUPABASE_URL && env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY &&

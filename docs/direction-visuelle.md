@@ -6,6 +6,6 @@
 
 ## Choix
 
-**B retenue** par l'utilisateur le 2026-12-02 (raison non précisée).
+**B retenue** par l'utilisateur le 2026-12-02 pour son thème vert.
 
 Base de l'étape 2 : maquettes/b.html. Polices IBM Plex Sans et IBM Plex Mono (chiffres), vert comme couleur principale, blocs quadrillés, clair et sombre.

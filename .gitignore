@@ -51,3 +51,4 @@ next-env.d.ts
 
 # cache des outils de design
 .impeccable/
+!.env.essai.exemple
