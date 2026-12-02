@@ -28,3 +28,7 @@ Non fait : l'essai après 15 minutes sans visite.
 ## Conditions commerciales
 
 Non confirmées dans un texte officiel. Seule une réponse du forum Cloudflare indique qu'un site commercial peut utiliser l'offre gratuite. À relire avant de vendre.
+
+## Choix de l'utilisateur (2026-12-02)
+
+Piste 1 : offre gratuite pendant la construction, passage à Workers Paid avant d'ouvrir le paiement (quand le paiement fonctionne en mode test), puis nouvelle mesure. Supabase Pro à réexaminer au même moment.
