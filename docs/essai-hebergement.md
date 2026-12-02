@@ -1,0 +1,30 @@
+# Essai d'hébergement : Cloudflare Workers, offre gratuite
+
+Mesure du 2026-12-02 sur https://finsight-web.finsight-labs.workers.dev : 50 chargements de `/` et 50 de `/compte` connecté (compte d'essai A), l'un après l'autre. Les 100 réponses étaient en 200 avec le contenu attendu.
+
+## Temps de calcul (`wrangler tail`)
+
+Le suivi n'a transmis qu'une partie des requêtes (42 sur 100).
+
+| Page | Mesures | Médiane | 95e centile | Maximum | Au-dessus de 10 ms | Issues |
+|---|---|---|---|---|---|---|
+| `/` | 19 | 19 ms | 210 ms | 210 ms | 19 | toutes `ok` |
+| `/compte` | 23 | 15 ms | 27 ms | 72 ms | 23 | toutes `ok` |
+
+Avec 19 mesures, le 95e centile de `/` est égal au maximum.
+
+Non fait : l'essai après 15 minutes sans visite.
+
+## Décision
+
+**À revoir.** Le critère du plan (aucun `exceededCpu` et 95e centile sous 10 ms) n'est pas rempli. Aucun dépassement n'a été refusé pendant l'essai, mais toutes les mesures dépassent la limite gratuite de 10 ms : on ne peut pas compter dessus pour un service payant.
+
+## Pistes
+
+1. Offre Workers Paid : minimum 5 $/mois, 30 millions de ms de calcul incluses ([tarifs](https://developers.cloudflare.com/workers/platform/pricing/)).
+2. Pages statiques (requêtes aux fichiers statiques gratuites et illimitées) et lecture de Supabase depuis le navigateur, protégée par RLS. Change l'architecture.
+3. Réglage du cache d'OpenNext pour les pages préparées à l'avance. Effet non mesuré ; ne règle probablement pas les pages connectées.
+
+## Conditions commerciales
+
+Non confirmées dans un texte officiel. Seule une réponse du forum Cloudflare indique qu'un site commercial peut utiliser l'offre gratuite. À relire avant de vendre.
