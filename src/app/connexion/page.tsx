@@ -1,21 +1,21 @@
 import { redirect } from "next/navigation";
+import { connecter } from "@/lib/acces";
 import { avecDelai } from "@/lib/delai";
 import { creerClientServeur } from "@/lib/supabase";
 
 async function seConnecter(formulaire: FormData) {
   "use server";
-  let reussi = false;
+  let issue: Awaited<ReturnType<typeof connecter>>;
   try {
-    const client = await creerClientServeur();
-    const { error } = await avecDelai(client.auth.signInWithPassword({
-      email: String(formulaire.get("email") ?? ""),
-      password: String(formulaire.get("mot_de_passe") ?? ""),
-    }));
-    reussi = !error;
+    issue = await avecDelai(
+      creerClientServeur().then((client) =>
+        connecter(client, String(formulaire.get("email") ?? ""), String(formulaire.get("mot_de_passe") ?? "")),
+      ),
+    );
   } catch {
-    reussi = false;
+    issue = "indisponible";
   }
-  redirect(reussi ? "/compte" : "/connexion?erreur=1");
+  redirect(issue === "ok" ? "/compte" : `/connexion?erreur=${issue}`);
 }
 
 export default async function Connexion({ searchParams }: { searchParams: Promise<{ erreur?: string }> }) {
@@ -23,7 +23,13 @@ export default async function Connexion({ searchParams }: { searchParams: Promis
   return (
     <main className="mx-auto flex w-full max-w-sm flex-col gap-4 px-4 py-16">
       <h1 className="text-2xl font-bold">Connexion</h1>
-      {erreur && <p role="alert">Connexion impossible. Vérifiez vos informations.</p>}
+      {erreur && (
+        <p role="alert">
+          {erreur === "indisponible"
+            ? "Service momentanément indisponible. Réessayez dans quelques minutes."
+            : "Connexion impossible. Vérifiez vos informations."}
+        </p>
+      )}
       <form action={seConnecter} className="flex flex-col gap-3">
         <label className="flex flex-col gap-1">
           Adresse e-mail
