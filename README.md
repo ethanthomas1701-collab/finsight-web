@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FinSight web
 
-## Getting Started
+Site FinSight : Next.js sur Cloudflare Workers (OpenNext), connexion et données avec Supabase.
 
-First, run the development server:
+## Installation
 
-```bash
+```powershell
+npm install
+copy .env.exemple .env.local        # URL et clé publiable Supabase
+copy .env.essai.exemple .env.essai  # deux comptes d'essai, pour les tests d'accès
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Secrets
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+OpenNext copie les fichiers `.env*` du site dans ce qui est publié. `.env.local` ne contient donc
+que des variables `NEXT_PUBLIC_`. Un secret va dans `.dev.vars` en local et se déclare en ligne avec
+`npx wrangler secret put NOM`. `npm run deploy` s'arrête si une autre variable allait partir.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Base de données
 
-## Learn More
+- `supabase/essai.sql` crée la table d'essai (SQL Editor de Supabase).
+- Toute nouvelle table : `revoke all ... from anon, authenticated`, puis `grant` explicite,
+  RLS activée et règles d'accès.
 
-To learn more about Next.js, take a look at the following resources:
+## Vérifications
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Commande | Rôle |
+|---|---|
+| `npm test` | tous les tests (les essais d'accès sont ignorés sans `.env.local` et `.env.essai`) |
+| `npm run test:rls` | essais d'accès réels sur Supabase ; échoue si l'environnement manque |
+| `npm run lint` | analyse du code |
+| `npm run preview` | construction et essai local dans l'environnement Cloudflare |
+| `npm run deploy` | construction, contrôle des variables et mise en ligne |

@@ -32,3 +32,14 @@ Non confirmées dans un texte officiel. Seule une réponse du forum Cloudflare i
 ## Choix de l'utilisateur (2026-12-02)
 
 Piste 1 : offre gratuite pendant la construction, passage à Workers Paid avant d'ouvrir le paiement (quand le paiement fonctionne en mode test), puis nouvelle mesure. Supabase Pro à réexaminer au même moment.
+
+## Nouvelle mesure (2026-12-08), avec le cache des pages préparées à l'avance
+
+Même essai (50 + 50 chargements, 100 réponses en 200 avec le contenu attendu). Le suivi a transmis 46 requêtes sur 100.
+
+| Page | Mesures | Médiane | 95e centile | Maximum | Au-dessus de 10 ms | Issues |
+|---|---|---|---|---|---|---|
+| `/` | 25 | 1 ms | 2 ms | 5 ms | 0 | toutes `ok` |
+| `/compte` | 21 | 10 ms | 24 ms | 228 ms | 10 | toutes `ok` |
+
+La page d'accueil respecte maintenant le critère. La page connectée ne le respecte pas : la décision du 2026-12-02 ne change pas.
