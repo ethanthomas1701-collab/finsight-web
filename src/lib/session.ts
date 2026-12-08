@@ -1,5 +1,6 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
+import { OPTIONS_COOKIE } from "./cookies";
 import { avecDelai } from "./delai";
 
 // Renouvelle une session expirée avant l'affichage : une page n'a pas le droit d'écrire des cookies.
@@ -9,6 +10,7 @@ export async function rafraichirSession(requete: NextRequest, url: string, cle: 
   // Un envoi de formulaire peut écrire ses cookies lui-même (et la déconnexion les efface).
   if (requete.method !== "GET") return reponse;
   const client = createServerClient(url, cle, {
+    cookieOptions: OPTIONS_COOKIE,
     cookies: {
       getAll: () => requete.cookies.getAll(),
       setAll: (liste, entetes) => {

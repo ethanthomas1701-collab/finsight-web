@@ -56,3 +56,10 @@ test("envoi de formulaire : pas de renouvellement", async () => {
   expect(appels).toBe(0);
   expect(reponse.cookies.getAll()).toEqual([]);
 });
+
+test("le cookie de session est invisible aux scripts de la page", async () => {
+  const reponse = await rafraichirSession(demande(-60), url, "cle");
+  const cookie = reponse.cookies.get("sb-127-auth-token");
+  expect(cookie?.httpOnly).toBe(true);
+  expect(cookie?.sameSite).toBe("lax");
+});

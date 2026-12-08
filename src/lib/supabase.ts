@@ -1,6 +1,7 @@
 import { createServerClient } from "@supabase/ssr";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { cookies } from "next/headers";
+import { OPTIONS_COOKIE } from "./cookies";
 
 export async function creerClientServeur(): Promise<SupabaseClient> {
   const jar = await cookies();
@@ -9,6 +10,7 @@ export async function creerClientServeur(): Promise<SupabaseClient> {
   if (!url || !cle) throw new Error("Configuration Supabase absente (.env.local).");
 
   return createServerClient(url, cle, {
+    cookieOptions: OPTIONS_COOKIE,
     cookies: {
       getAll: () => jar.getAll(),
       setAll: (liste) => {
