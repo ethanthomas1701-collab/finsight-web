@@ -43,3 +43,14 @@ Même essai (50 + 50 chargements, 100 réponses en 200 avec le contenu attendu).
 | `/compte` | 21 | 10 ms | 24 ms | 228 ms | 10 | toutes `ok` |
 
 La page d'accueil respecte maintenant le critère. La page connectée ne le respecte pas : la décision du 2026-12-02 ne change pas.
+
+## Mesure avec le renouvellement de session (2026-12-08, commit 29c2868)
+
+Même essai. Le suivi a transmis 47 requêtes sur 100.
+
+| Page | Mesures | Médiane | 95e centile | Maximum | Au-dessus de 10 ms | Issues |
+|---|---|---|---|---|---|---|
+| `/` | 22 | 1 ms | 3 ms | 8 ms | 0 | toutes `ok` |
+| `/compte` | 25 | 14 ms | 25 ms | 219 ms | 25 | toutes `ok` |
+
+La page connectée coûte un peu plus qu'avant (médiane 10 ms puis 14 ms, sur de petits échantillons). La décision ne change pas : Workers Paid avant d'ouvrir le paiement.
