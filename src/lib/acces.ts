@@ -21,10 +21,11 @@ function estUnePanne(erreur: { name?: string; status?: number }): boolean {
   return erreur.name === "AuthRetryableFetchError" || (erreur.status ?? 0) >= 500;
 }
 
-export async function connecter(client: SupabaseClient, email: string, motDePasse: string): Promise<"ok" | "refuse" | "indisponible"> {
+export async function connecter(client: SupabaseClient, email: string, motDePasse: string): Promise<"ok" | "refuse" | "trop" | "indisponible"> {
   try {
     const { error } = await client.auth.signInWithPassword({ email, password: motDePasse });
     if (!error) return "ok";
+    if (error.status === 429) return "trop";
     return estUnePanne(error) ? "indisponible" : "refuse";
   } catch {
     return "indisponible";

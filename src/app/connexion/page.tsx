@@ -1,15 +1,23 @@
+import { getCloudflareContext } from "@opennextjs/cloudflare";
+import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { connecter } from "@/lib/acces";
 import { avecDelai } from "@/lib/delai";
+import { autoriserTentative } from "@/lib/limite";
 import { creerClientServeur } from "@/lib/supabase";
 
 async function seConnecter(formulaire: FormData) {
   "use server";
+  const email = String(formulaire.get("email") ?? "");
+  const ip = (await headers()).get("cf-connecting-ip");
+  if (!(await autoriserTentative(getCloudflareContext().env.LIMITE_CONNEXION, ip, email))) {
+    redirect("/connexion?erreur=trop");
+  }
   let issue: Awaited<ReturnType<typeof connecter>>;
   try {
     issue = await avecDelai(
       creerClientServeur().then((client) =>
-        connecter(client, String(formulaire.get("email") ?? ""), String(formulaire.get("mot_de_passe") ?? "")),
+        connecter(client, email, String(formulaire.get("mot_de_passe") ?? "")),
       ),
     );
   } catch {
@@ -27,7 +35,9 @@ export default async function Connexion({ searchParams }: { searchParams: Promis
         <p role="alert">
           {erreur === "indisponible"
             ? "Service momentanément indisponible. Réessayez dans quelques minutes."
-            : "Connexion impossible. Vérifiez vos informations."}
+            : erreur === "trop"
+              ? "Trop de tentatives. Réessayez dans une minute."
+              : "Connexion impossible. Vérifiez vos informations."}
         </p>
       )}
       <form action={seConnecter} className="flex flex-col gap-3">

@@ -6,5 +6,7 @@
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
   "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "finsight-web" }],
+  // Au plus 10 tentatives de connexion par minute pour une adresse e-mail ou un réseau (src/lib/limite.ts).
+  "ratelimits": [{ "name": "LIMITE_CONNEXION", "namespace_id": "1001", "simple": { "limit": 10, "period": 60 } }],
   "observability": { "enabled": true }
 }
