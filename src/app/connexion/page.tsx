@@ -1,4 +1,5 @@
 import { redirect } from "next/navigation";
+import { avecDelai } from "@/lib/delai";
 import { creerClientServeur } from "@/lib/supabase";
 
 async function seConnecter(formulaire: FormData) {
@@ -6,10 +7,10 @@ async function seConnecter(formulaire: FormData) {
   let reussi = false;
   try {
     const client = await creerClientServeur();
-    const { error } = await client.auth.signInWithPassword({
+    const { error } = await avecDelai(client.auth.signInWithPassword({
       email: String(formulaire.get("email") ?? ""),
       password: String(formulaire.get("mot_de_passe") ?? ""),
-    });
+    }));
     reussi = !error;
   } catch {
     reussi = false;

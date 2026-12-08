@@ -1,13 +1,14 @@
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { lireSecret, type Acces } from "@/lib/acces";
+import { avecDelai } from "@/lib/delai";
 import { creerClientServeur } from "@/lib/supabase";
 
 export default async function Compte() {
   await cookies(); // page calculée à chaque demande
   let acces: Acces;
   try {
-    acces = await lireSecret(await creerClientServeur());
+    acces = await avecDelai(creerClientServeur().then(lireSecret));
   } catch {
     acces = { etat: "indisponible" };
   }
