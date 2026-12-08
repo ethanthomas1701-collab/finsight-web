@@ -54,3 +54,15 @@ Même essai. Le suivi a transmis 47 requêtes sur 100.
 | `/compte` | 25 | 14 ms | 25 ms | 219 ms | 25 | toutes `ok` |
 
 La page connectée coûte un peu plus qu'avant (médiane 10 ms puis 14 ms, sur de petits échantillons). La décision ne change pas : Workers Paid avant d'ouvrir le paiement.
+
+## Mesure du 2026-12-08, après la fiche Microsoft (version 172a14ab)
+
+Deux séries, temps de calcul au p95 (95 % des demandes sont sous cette valeur) :
+
+| Page | Série 1 | Série 2 |
+|---|---|---|
+| `/` | 14 ms | 10 ms |
+| `/entreprises/microsoft` | 5 ms | 4 ms |
+| `/compte` | 304 ms (médiane 23 ms) | 245 ms (médiane 21 ms) |
+
+Toutes les demandes mesurées ont abouti. Le pic de `/compte` (25 ms au p95 à la mesure précédente) n'est pas expliqué.
