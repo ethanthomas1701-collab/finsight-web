@@ -22,3 +22,21 @@ export function variationPoints(actuel: number | null, precedent: number | null)
   const signe = ecart > 0 ? "+" : "";
   return `${signe}${formater(ecart)} ${Math.abs(ecart) >= 2 ? "points" : "point"}`;
 }
+
+// Montants affichés en milliards de dollars.
+export function formaterMontant(valeur: number | null): string {
+  return absent(valeur) ? ABSENT : `${formater(valeur / 1e9)} Md$`;
+}
+
+export function variationMontant(actuel: number | null, precedent: number | null): string {
+  if (absent(actuel) || absent(precedent)) return ABSENT;
+  const ecart = actuel - precedent;
+  const signe = Number((ecart / 1e9).toFixed(1)) > 0 ? "+" : "";
+  return signe + formaterMontant(ecart);
+}
+
+// Hauteur en pourcentage du plus grand montant : une valeur absente ou négative n'a pas de barre.
+export function hauteurBarre(valeur: number | null, max: number): number {
+  if (absent(valeur) || max <= 0) return 0;
+  return Math.min(100, Math.max(0, (valeur / max) * 100));
+}

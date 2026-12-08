@@ -1,26 +1,49 @@
 @import "tailwindcss";
 
+/* Couleurs de la maquette B. */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --fond: #eef1f0;
+  --carte: #ffffff;
+  --encre: #101816;
+  --doux: #55635f;
+  --trait: #cbd5d2;
+  --c1: #a9c9c0;
+  --c2: #0b6e5a;
+  --vert: #0b6e3f;
+  --rouge: #b3261e;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --fond: #0a0f0e;
+    --carte: #121a18;
+    --encre: #e3efeb;
+    --doux: #8fa39d;
+    --trait: #26332f;
+    --c1: #244a40;
+    --c2: #3fd1ab;
+    --vert: #5fdc8f;
+    --rouge: #ff7b72;
   }
 }
 
+@theme inline {
+  --color-fond: var(--fond);
+  --color-carte: var(--carte);
+  --color-encre: var(--encre);
+  --color-doux: var(--doux);
+  --color-trait: var(--trait);
+  --color-c1: var(--c1);
+  --color-c2: var(--c2);
+  --color-vert: var(--vert);
+  --color-rouge: var(--rouge);
+  --font-sans: var(--font-plex-sans), system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), monospace;
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  background: var(--fond);
+  color: var(--encre);
+  font-family: var(--font-plex-sans), system-ui, sans-serif;
+  color-scheme: light dark;
 }
