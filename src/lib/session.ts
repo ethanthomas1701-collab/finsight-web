@@ -6,6 +6,8 @@ import { avecDelai } from "./delai";
 // Ceci ne protège rien : la page vérifie toujours l'utilisateur auprès de Supabase.
 export async function rafraichirSession(requete: NextRequest, url: string, cle: string): Promise<NextResponse> {
   let reponse = NextResponse.next({ request: requete });
+  // Un envoi de formulaire peut écrire ses cookies lui-même (et la déconnexion les efface).
+  if (requete.method !== "GET") return reponse;
   const client = createServerClient(url, cle, {
     cookies: {
       getAll: () => requete.cookies.getAll(),

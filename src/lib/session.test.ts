@@ -48,3 +48,11 @@ test.each([["session encore valide", 3600], ["visiteur sans session", undefined]
     expect(reponse.cookies.getAll()).toEqual([]);
   },
 );
+
+// Une action (envoi de formulaire) écrit ses cookies elle-même : renouveler ici annulerait la déconnexion.
+test("envoi de formulaire : pas de renouvellement", async () => {
+  const requete = new NextRequest("http://site.test/compte", { method: "POST", headers: demande(-60).headers });
+  const reponse = await rafraichirSession(requete, url, "cle");
+  expect(appels).toBe(0);
+  expect(reponse.cookies.getAll()).toEqual([]);
+});
