@@ -394,7 +394,7 @@
         "chiffreAffaires": 8982000000,
         "resultatNet": 2445000000,
         "margeNette": 27.221108884435534,
-        "freeCashFlow": null,
+        "freeCashFlow": 2873000000,
         "currentRatio": 3.4349514563106798,
         "capitauxPropres": 9412000000,
         "passifSurCapitaux": 0.47120696982575433,
@@ -407,7 +407,7 @@
         "chiffreAffaires": 11602000000,
         "resultatNet": 3367000000,
         "margeNette": 29.020858472677126,
-        "freeCashFlow": null,
+        "freeCashFlow": 3666000000,
         "currentRatio": 3.937416777629827,
         "capitauxPropres": 12457000000,
         "passifSurCapitaux": 0.4015413020791523,
@@ -420,7 +420,7 @@
         "chiffreAffaires": 13427000000,
         "resultatNet": 4311000000,
         "margeNette": 32.10694868548447,
-        "freeCashFlow": null,
+        "freeCashFlow": 3469000000,
         "currentRatio": 4.400879673264217,
         "capitauxPropres": 15203000000,
         "passifSurCapitaux": 0.34493192133131617,
@@ -433,7 +433,7 @@
         "chiffreAffaires": 15170000000,
         "resultatNet": 4603000000,
         "margeNette": 30.342781806196438,
-        "freeCashFlow": null,
+        "freeCashFlow": 4072000000,
         "currentRatio": 4.2645356847616425,
         "capitauxPropres": 17334000000,
         "passifSurCapitaux": 0.3317180108457367,
@@ -446,7 +446,7 @@
         "chiffreAffaires": 16002000000,
         "resultatNet": 4524000000,
         "margeNette": 28.271466066741656,
-        "freeCashFlow": null,
+        "freeCashFlow": 4213000000,
         "currentRatio": 4.994036409290646,
         "capitauxPropres": 18846000000,
         "passifSurCapitaux": 0.2905656372705083,
@@ -511,8 +511,8 @@
         "margeNette": 14.737115630490171,
         "freeCashFlow": null,
         "currentRatio": 1.1255465974309922,
-        "capitauxPropres": 33137800000.000004,
-        "passifSurCapitaux": 0.700577588131982,
+        "capitauxPropres": 33137800000,
+        "passifSurCapitaux": 0.7005775881319822,
         "croissanceCa": 5.595337825532698
       },
       {
@@ -546,7 +546,7 @@
         "chiffreAffaires": 28905000000,
         "resultatNet": 3204000000,
         "margeNette": 11.084587441619096,
-        "freeCashFlow": null,
+        "freeCashFlow": 2740000000,
         "currentRatio": 1.0845169455772747,
         "capitauxPropres": 28109000000,
         "passifSurCapitaux": 0.9405528478423281,
@@ -559,7 +559,7 @@
         "chiffreAffaires": 34176000000,
         "resultatNet": 3477000000,
         "margeNette": 10.173806179775282,
-        "freeCashFlow": null,
+        "freeCashFlow": 3261000000,
         "currentRatio": 0.8717253401772311,
         "capitauxPropres": 26094000000,
         "passifSurCapitaux": 1.2368360542653483,
@@ -572,7 +572,7 @@
         "chiffreAffaires": 35902000000,
         "resultatNet": 4003000000,
         "margeNette": 11.149796668709264,
-        "freeCashFlow": null,
+        "freeCashFlow": 4542000000,
         "currentRatio": 1.207832422586521,
         "capitauxPropres": 27168000000,
         "passifSurCapitaux": 1.1679549469964665,
@@ -585,7 +585,7 @@
         "chiffreAffaires": 38153000000,
         "resultatNet": 4269000000,
         "margeNette": 11.189159437003642,
-        "freeCashFlow": null,
+        "freeCashFlow": 4161000000,
         "currentRatio": 1.226020747100005,
         "capitauxPropres": 31280000000,
         "passifSurCapitaux": 1.1081521739130435,
@@ -598,39 +598,13 @@
         "chiffreAffaires": 40152000000,
         "resultatNet": 4163000000,
         "margeNette": 10.36810121538155,
-        "freeCashFlow": null,
+        "freeCashFlow": 4588000000,
         "currentRatio": 1.1908570193450774,
         "capitauxPropres": 24455000000,
         "passifSurCapitaux": 1.5558781435289306,
         "croissanceCa": 5.239430713181137
       }
     ],
-    "anomalies": [
-      {
-        "annee": 2021,
-        "controle": "donnee_manquante",
-        "detail": "chiffre_affaires"
-      },
-      {
-        "annee": 2022,
-        "controle": "donnee_manquante",
-        "detail": "chiffre_affaires"
-      },
-      {
-        "annee": 2023,
-        "controle": "donnee_manquante",
-        "detail": "chiffre_affaires"
-      },
-      {
-        "annee": 2024,
-        "controle": "donnee_manquante",
-        "detail": "chiffre_affaires"
-      },
-      {
-        "annee": 2025,
-        "controle": "donnee_manquante",
-        "detail": "chiffre_affaires"
-      }
-    ]
+    "anomalies": []
   }
 ]

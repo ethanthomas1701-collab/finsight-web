@@ -37,7 +37,7 @@ export default function Methodologie() {
         <ul className="mt-2 list-disc pl-5">
           <li>Chiffre d&apos;affaires et résultat net : repris tels que publiés.</li>
           <li>Marge nette = résultat net ÷ chiffre d&apos;affaires.</li>
-          <li>Free cash flow = flux de trésorerie opérationnel − investissements (acquisitions d&apos;immobilisations).</li>
+          <li>Free cash flow = flux de trésorerie opérationnel − achats d&apos;immobilisations (corporelles et, quand elles sont publiées, incorporelles).</li>
           <li>Ratio de liquidité (current ratio) = actifs courants ÷ passifs courants.</li>
         </ul>
         <p className="mt-2 text-sm text-doux">
@@ -79,7 +79,11 @@ export default function Methodologie() {
           <li>Un exercice est l&apos;année fiscale de l&apos;entreprise, pas forcément l&apos;année civile : Microsoft clôt en juin, Apple en septembre.</li>
           <li>Les montants sont dans la devise de l&apos;entreprise (dollars ou euros), sans conversion. Comparer deux devises demande de la prudence.</li>
           <li>Les normes comptables diffèrent entre les États-Unis (US GAAP) et la France (IFRS) : deux entreprises ne sont pas toujours comparables poste à poste.</li>
-          <li>Le free cash flow n&apos;est pas disponible pour les entreprises françaises dans nos données.</li>
+          <li>
+            Le free cash flow n&apos;est calculé que si le rapport publie les achats d&apos;immobilisations avec les
+            postes standard : c&apos;est le cas de Hermès et de Schneider Electric, pas de LVMH ni de L&apos;Oréal, dont
+            nous ne lisons que le flux d&apos;investissement total (il mélange acquisitions et placements, donc il ne sert pas).
+          </li>
           <li>Les exercices anciens sont parfois incomplets (par exemple un bilan absent).</li>
         </ul>
       </section>
