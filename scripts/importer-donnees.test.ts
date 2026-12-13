@@ -58,3 +58,22 @@ test("numéro de rapport conservé, vide ou mal formé en null", () => {
   );
   expect(fiche.exercices.map((e) => e.accession)).toEqual(["0000950170-24-087843", null, null]);
 });
+
+test("capitaux propres, passif sur capitaux propres et croissance : valeurs lues, vides en null", () => {
+  const fiche = construireFiche(
+    [
+      ligne(2025, { capitaux_propres: "100", dette_sur_capitaux_propres: "0.5", croissance_ca: "0.1" }),
+      ligne(2026, { capitaux_propres: "", dette_sur_capitaux_propres: "", croissance_ca: "" }),
+    ],
+    [],
+    "789019",
+  );
+  expect(fiche.exercices[0]).toMatchObject({ capitauxPropres: 100, passifSurCapitaux: 0.5 });
+  expect(fiche.exercices[0].croissanceCa).toBeCloseTo(10, 10);
+  expect(fiche.exercices[1]).toMatchObject({ capitauxPropres: null, passifSurCapitaux: null, croissanceCa: null });
+});
+
+test("aucune des entreprises gratuites n'est une société financière", () => {
+  const fiche = construireFiche([ligne(2026)], [], "789019");
+  expect(fiche.financier).toBe(false);
+});

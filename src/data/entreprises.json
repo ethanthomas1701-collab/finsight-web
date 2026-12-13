@@ -3,6 +3,7 @@
     "slug": "apple",
     "nom": "Apple",
     "pays": "US",
+    "financier": false,
     "cik": "320193",
     "devise": "USD",
     "exercices": [
@@ -14,7 +15,10 @@
         "resultatNet": 99803000000,
         "margeNette": 25.309640705199733,
         "freeCashFlow": 111443000000,
-        "currentRatio": 0.8793560286267226
+        "currentRatio": 0.8793560286267226,
+        "capitauxPropres": 50672000000,
+        "passifSurCapitaux": 5.961536943479634,
+        "croissanceCa": 7.79378760418461
       },
       {
         "annee": 2023,
@@ -24,7 +28,10 @@
         "resultatNet": 96995000000,
         "margeNette": 25.30623426432028,
         "freeCashFlow": 99584000000,
-        "currentRatio": 0.9880116717592975
+        "currentRatio": 0.9880116717592975,
+        "capitauxPropres": 62146000000,
+        "passifSurCapitaux": 4.673462491552152,
+        "croissanceCa": -2.800460530319937
       },
       {
         "annee": 2024,
@@ -34,7 +41,10 @@
         "resultatNet": 93736000000,
         "margeNette": 23.971255769943866,
         "freeCashFlow": 108807000000,
-        "currentRatio": 0.8673125765340832
+        "currentRatio": 0.8673125765340832,
+        "capitauxPropres": 56950000000,
+        "passifSurCapitaux": 5.408779631255487,
+        "croissanceCa": 2.021994077514111
       },
       {
         "annee": 2025,
@@ -44,7 +54,10 @@
         "resultatNet": 112010000000,
         "margeNette": 26.91506412181824,
         "freeCashFlow": 98767000000,
-        "currentRatio": 0.8932929222186667
+        "currentRatio": 0.8932929222186667,
+        "capitauxPropres": 73733000000,
+        "passifSurCapitaux": 3.872187487285205,
+        "croissanceCa": 6.425511782832749
       },
       {
         "annee": 2026,
@@ -54,7 +67,10 @@
         "resultatNet": 132175000000,
         "margeNette": 27.603511864236875,
         "freeCashFlow": 136056000000,
-        "currentRatio": 1.0231998352117235
+        "currentRatio": 1.0231998352117235,
+        "capitauxPropres": 112093000000,
+        "passifSurCapitaux": 2.609038923037121,
+        "croissanceCa": 15.05979656911629
       }
     ],
     "anomalies": []
@@ -63,6 +79,7 @@
     "slug": "microsoft",
     "nom": "Microsoft",
     "pays": "US",
+    "financier": false,
     "cik": "789019",
     "devise": "USD",
     "exercices": [
@@ -74,7 +91,10 @@
         "resultatNet": 72738000000,
         "margeNette": 36.68633681343622,
         "freeCashFlow": 65149000000,
-        "currentRatio": 1.7846069708251824
+        "currentRatio": 1.7846069708251824,
+        "capitauxPropres": 166542000000,
+        "passifSurCapitaux": 1.1906786276134549,
+        "croissanceCa": 17.956070629670172
       },
       {
         "annee": 2023,
@@ -84,7 +104,10 @@
         "resultatNet": 72361000000,
         "margeNette": 34.14623787839464,
         "freeCashFlow": 59475000000,
-        "currentRatio": 1.76916725076573
+        "currentRatio": 1.76916725076573,
+        "capitauxPropres": 206223000000,
+        "passifSurCapitaux": 0.9977209137681055,
+        "croissanceCa": 6.8820295556564215
       },
       {
         "annee": 2024,
@@ -94,7 +117,10 @@
         "resultatNet": 88136000000,
         "margeNette": 35.955972944084984,
         "freeCashFlow": 74071000000,
-        "currentRatio": 1.2749549031815206
+        "currentRatio": 1.2749549031815206,
+        "capitauxPropres": 268477000000,
+        "passifSurCapitaux": 0.9076606189729474,
+        "croissanceCa": 15.66996201307127
       },
       {
         "annee": 2025,
@@ -104,7 +130,10 @@
         "resultatNet": 101832000000,
         "margeNette": 36.146015248967075,
         "freeCashFlow": 71611000000,
-        "currentRatio": 1.3534464445042416
+        "currentRatio": 1.3534464445042416,
+        "capitauxPropres": 343479000000,
+        "passifSurCapitaux": 0.8021567548525529,
+        "croissanceCa": 14.932156232406712
       },
       {
         "annee": 2026,
@@ -114,7 +143,10 @@
         "resultatNet": 133749000000,
         "margeNette": 40.30538905915218,
         "freeCashFlow": 66987000000,
-        "currentRatio": 1.2303272619576484
+        "currentRatio": 1.2303272619576484,
+        "capitauxPropres": 442387000000,
+        "passifSurCapitaux": 0.7142818392041358,
+        "croissanceCa": 17.788686799846666
       }
     ],
     "anomalies": []
@@ -123,6 +155,7 @@
     "slug": "amazon",
     "nom": "Amazon",
     "pays": "US",
+    "financier": false,
     "cik": "1018724",
     "devise": "USD",
     "exercices": [
@@ -134,7 +167,10 @@
         "resultatNet": 33364000000,
         "margeNette": 7.101412875514557,
         "freeCashFlow": -14726000000,
-        "currentRatio": 1.1357597739445826
+        "currentRatio": 1.1357597739445826,
+        "capitauxPropres": 138245000000,
+        "passifSurCapitaux": 2.04205577055228,
+        "croissanceCa": 21.695366571345676
       },
       {
         "annee": 2022,
@@ -144,7 +180,10 @@
         "resultatNet": -2722000000,
         "margeNette": -0.5295895000418301,
         "freeCashFlow": -16893000000,
-        "currentRatio": 0.9446435811136924
+        "currentRatio": 0.9446435811136924,
+        "capitauxPropres": 146043000000,
+        "passifSurCapitaux": 2.1680737864875415,
+        "croissanceCa": 9.399517263985091
       },
       {
         "annee": 2023,
@@ -154,7 +193,10 @@
         "resultatNet": 30425000000,
         "margeNette": 5.293283575597832,
         "freeCashFlow": 32217000000,
-        "currentRatio": 1.0450772206625152
+        "currentRatio": 1.0450772206625152,
+        "capitauxPropres": 201875000000,
+        "passifSurCapitaux": 1.6147566563467493,
+        "croissanceCa": 11.82957412988368
       },
       {
         "annee": 2024,
@@ -164,7 +206,10 @@
         "resultatNet": 59248000000,
         "margeNette": 9.287117197186653,
         "freeCashFlow": 32878000000,
-        "currentRatio": 1.063734806137178
+        "currentRatio": 1.063734806137178,
+        "capitauxPropres": 285970000000,
+        "passifSurCapitaux": 1.1851732699234185,
+        "croissanceCa": 10.990892246666139
       },
       {
         "annee": 2025,
@@ -174,7 +219,10 @@
         "resultatNet": 77670000000,
         "margeNette": 10.83378433418326,
         "freeCashFlow": 7695000000,
-        "currentRatio": 1.0508153482718285
+        "currentRatio": 1.0508153482718285,
+        "capitauxPropres": 411065000000,
+        "passifSurCapitaux": 0.9900551007748166,
+        "croissanceCa": 12.377754683294695
       }
     ],
     "anomalies": []
@@ -183,6 +231,7 @@
     "slug": "alphabet",
     "nom": "Alphabet",
     "pays": "US",
+    "financier": false,
     "cik": "1652044",
     "devise": "USD",
     "exercices": [
@@ -194,7 +243,10 @@
         "resultatNet": 76033000000,
         "margeNette": 29.511677282377917,
         "freeCashFlow": 67012000000,
-        "currentRatio": 2.928113424845146
+        "currentRatio": 2.928113424845146,
+        "capitauxPropres": 251635000000,
+        "passifSurCapitaux": 0.4277346156138852,
+        "croissanceCa": 41.15007642704916
       },
       {
         "annee": 2022,
@@ -204,7 +256,10 @@
         "resultatNet": 59972000000,
         "margeNette": 21.203807153261963,
         "freeCashFlow": 60010000000,
-        "currentRatio": 2.377994227994228
+        "currentRatio": 2.377994227994228,
+        "capitauxPropres": 256144000000,
+        "passifSurCapitaux": 0.42601036916734336,
+        "croissanceCa": 9.78081564371578
       },
       {
         "annee": 2023,
@@ -214,7 +269,10 @@
         "resultatNet": 73795000000,
         "margeNette": 24.006649446638516,
         "freeCashFlow": 69495000000,
-        "currentRatio": 2.096584936563424
+        "currentRatio": 2.096584936563424,
+        "capitauxPropres": 283379000000,
+        "passifSurCapitaux": 0.41997819175027085,
+        "croissanceCa": 8.68277022726951
       },
       {
         "annee": 2024,
@@ -224,7 +282,10 @@
         "resultatNet": 100118000000,
         "margeNette": 28.603671811164,
         "freeCashFlow": 72764000000,
-        "currentRatio": 1.8369313974102914
+        "currentRatio": 1.8369313974102914,
+        "capitauxPropres": 325084000000,
+        "passifSurCapitaux": 0.38504509603671666,
+        "croissanceCa": 13.86624332290156
       },
       {
         "annee": 2025,
@@ -234,7 +295,10 @@
         "resultatNet": 132170000000,
         "margeNette": 32.80987796522654,
         "freeCashFlow": 73266000000,
-        "currentRatio": 2.005333592875566
+        "currentRatio": 2.005333592875566,
+        "capitauxPropres": 415265000000,
+        "passifSurCapitaux": 0.4334966828410774,
+        "croissanceCa": 15.090081081544371
       }
     ],
     "anomalies": []
@@ -243,6 +307,7 @@
     "slug": "lvmh",
     "nom": "LVMH",
     "pays": "FR",
+    "financier": false,
     "cik": "FR0000121014",
     "devise": "EUR",
     "exercices": [
@@ -254,7 +319,10 @@
         "resultatNet": 12036000000,
         "margeNette": 18.743284279373977,
         "freeCashFlow": null,
-        "currentRatio": 1.2255171674586445
+        "currentRatio": 1.2255171674586445,
+        "capitauxPropres": 48909000000,
+        "passifSurCapitaux": 1.562125580159071,
+        "croissanceCa": 43.81536807686277
       },
       {
         "annee": 2022,
@@ -264,7 +332,10 @@
         "resultatNet": 14084000000,
         "margeNette": 17.786421499292786,
         "freeCashFlow": null,
-        "currentRatio": 1.259867482484228
+        "currentRatio": 1.259867482484228,
+        "capitauxPropres": 56604000000,
+        "passifSurCapitaux": 1.3787364850540598,
+        "croissanceCa": 23.310752939344393
       },
       {
         "annee": 2023,
@@ -274,7 +345,10 @@
         "resultatNet": 15174000000,
         "margeNette": 17.612851554792055,
         "freeCashFlow": null,
-        "currentRatio": 1.3187509428269724
+        "currentRatio": 1.3187509428269724,
+        "capitauxPropres": 62701000000,
+        "passifSurCapitaux": 1.291733784150173,
+        "croissanceCa": 8.801020408163263
       },
       {
         "annee": 2024,
@@ -284,7 +358,10 @@
         "resultatNet": 12550000000,
         "margeNette": 14.819975673984153,
         "freeCashFlow": null,
-        "currentRatio": 1.4088022317188984
+        "currentRatio": 1.4088022317188984,
+        "capitauxPropres": 69287000000,
+        "passifSurCapitaux": 1.1532177753402515,
+        "croissanceCa": -1.7062667579770818
       },
       {
         "annee": 2025,
@@ -294,7 +371,10 @@
         "resultatNet": 10878000000,
         "margeNette": 13.461705050305047,
         "freeCashFlow": null,
-        "currentRatio": 1.584001841136244
+        "currentRatio": 1.584001841136244,
+        "capitauxPropres": 68949000000,
+        "passifSurCapitaux": 1.0600298771555787,
+        "croissanceCa": -4.577069777877496
       }
     ],
     "anomalies": []
@@ -303,6 +383,7 @@
     "slug": "hermes",
     "nom": "Hermès",
     "pays": "FR",
+    "financier": false,
     "cik": "FR0000052292",
     "devise": "EUR",
     "exercices": [
@@ -314,7 +395,10 @@
         "resultatNet": 2445000000,
         "margeNette": 27.221108884435534,
         "freeCashFlow": null,
-        "currentRatio": 3.4349514563106798
+        "currentRatio": 3.4349514563106798,
+        "capitauxPropres": 9412000000,
+        "passifSurCapitaux": 0.47120696982575433,
+        "croissanceCa": 40.58538112380654
       },
       {
         "annee": 2022,
@@ -324,7 +408,10 @@
         "resultatNet": 3367000000,
         "margeNette": 29.020858472677126,
         "freeCashFlow": null,
-        "currentRatio": 3.937416777629827
+        "currentRatio": 3.937416777629827,
+        "capitauxPropres": 12457000000,
+        "passifSurCapitaux": 0.4015413020791523,
+        "croissanceCa": 29.169450011133378
       },
       {
         "annee": 2023,
@@ -334,7 +421,10 @@
         "resultatNet": 4311000000,
         "margeNette": 32.10694868548447,
         "freeCashFlow": null,
-        "currentRatio": 4.400879673264217
+        "currentRatio": 4.400879673264217,
+        "capitauxPropres": 15203000000,
+        "passifSurCapitaux": 0.34493192133131617,
+        "croissanceCa": 15.73004654369936
       },
       {
         "annee": 2024,
@@ -344,7 +434,10 @@
         "resultatNet": 4603000000,
         "margeNette": 30.342781806196438,
         "freeCashFlow": null,
-        "currentRatio": 4.2645356847616425
+        "currentRatio": 4.2645356847616425,
+        "capitauxPropres": 17334000000,
+        "passifSurCapitaux": 0.3317180108457367,
+        "croissanceCa": 12.981306323080366
       },
       {
         "annee": 2025,
@@ -354,7 +447,10 @@
         "resultatNet": 4524000000,
         "margeNette": 28.271466066741656,
         "freeCashFlow": null,
-        "currentRatio": 4.994036409290646
+        "currentRatio": 4.994036409290646,
+        "capitauxPropres": 18846000000,
+        "passifSurCapitaux": 0.2905656372705083,
+        "croissanceCa": 5.484508899143048
       }
     ],
     "anomalies": []
@@ -363,6 +459,7 @@
     "slug": "loreal",
     "nom": "L'Oréal",
     "pays": "FR",
+    "financier": false,
     "cik": "FR0000120321",
     "devise": "EUR",
     "exercices": [
@@ -374,7 +471,10 @@
         "resultatNet": 4597100000,
         "margeNette": 14.23797371126996,
         "freeCashFlow": null,
-        "currentRatio": 0.7281947995561774
+        "currentRatio": 0.7281947995561774,
+        "capitauxPropres": 23592600000,
+        "passifSurCapitaux": 0.8231733679204496,
+        "croissanceCa": null
       },
       {
         "annee": 2022,
@@ -384,7 +484,10 @@
         "resultatNet": 5706600000,
         "margeNette": 14.915082356262054,
         "freeCashFlow": null,
-        "currentRatio": 1.0240531793929852
+        "currentRatio": 1.0240531793929852,
+        "capitauxPropres": 27186500000,
+        "passifSurCapitaux": 0.7230684347010464,
+        "croissanceCa": 18.499361984167308
       },
       {
         "annee": 2023,
@@ -394,7 +497,10 @@
         "resultatNet": 6184000000,
         "margeNette": 15.01608693012809,
         "freeCashFlow": null,
-        "currentRatio": 1.09568649033202
+        "currentRatio": 1.09568649033202,
+        "capitauxPropres": 29081600000,
+        "passifSurCapitaux": 0.7830896511883803,
+        "croissanceCa": 7.636837895903348
       },
       {
         "annee": 2024,
@@ -404,7 +510,10 @@
         "resultatNet": 6408700000,
         "margeNette": 14.737115630490171,
         "freeCashFlow": null,
-        "currentRatio": 1.1255465974309922
+        "currentRatio": 1.1255465974309922,
+        "capitauxPropres": 33137800000.000004,
+        "passifSurCapitaux": 0.700577588131982,
+        "croissanceCa": 5.595337825532698
       },
       {
         "annee": 2025,
@@ -414,7 +523,10 @@
         "resultatNet": 6127200000,
         "margeNette": 13.909016616725689,
         "freeCashFlow": null,
-        "currentRatio": 1.44460352064556
+        "currentRatio": 1.44460352064556,
+        "capitauxPropres": 35003800000,
+        "passifSurCapitaux": 0.766128248932973,
+        "croissanceCa": 1.29970473798946
       }
     ],
     "anomalies": []
@@ -423,6 +535,7 @@
     "slug": "schneider-electric",
     "nom": "Schneider Electric",
     "pays": "FR",
+    "financier": false,
     "cik": "FR0000121972",
     "devise": "EUR",
     "exercices": [
@@ -434,7 +547,10 @@
         "resultatNet": 3204000000,
         "margeNette": 11.084587441619096,
         "freeCashFlow": null,
-        "currentRatio": 1.0845169455772747
+        "currentRatio": 1.0845169455772747,
+        "capitauxPropres": 28109000000,
+        "passifSurCapitaux": 0.9405528478423281,
+        "croissanceCa": 14.889304026392146
       },
       {
         "annee": 2022,
@@ -444,7 +560,10 @@
         "resultatNet": 3477000000,
         "margeNette": 10.173806179775282,
         "freeCashFlow": null,
-        "currentRatio": 0.8717253401772311
+        "currentRatio": 0.8717253401772311,
+        "capitauxPropres": 26094000000,
+        "passifSurCapitaux": 1.2368360542653483,
+        "croissanceCa": 18.235599377270372
       },
       {
         "annee": 2023,
@@ -454,7 +573,10 @@
         "resultatNet": 4003000000,
         "margeNette": 11.149796668709264,
         "freeCashFlow": null,
-        "currentRatio": 1.207832422586521
+        "currentRatio": 1.207832422586521,
+        "capitauxPropres": 27168000000,
+        "passifSurCapitaux": 1.1679549469964665,
+        "croissanceCa": 5.050327715355807
       },
       {
         "annee": 2024,
@@ -464,7 +586,10 @@
         "resultatNet": 4269000000,
         "margeNette": 11.189159437003642,
         "freeCashFlow": null,
-        "currentRatio": 1.226020747100005
+        "currentRatio": 1.226020747100005,
+        "capitauxPropres": 31280000000,
+        "passifSurCapitaux": 1.1081521739130435,
+        "croissanceCa": 6.269845691047848
       },
       {
         "annee": 2025,
@@ -474,7 +599,10 @@
         "resultatNet": 4163000000,
         "margeNette": 10.36810121538155,
         "freeCashFlow": null,
-        "currentRatio": 1.1908570193450774
+        "currentRatio": 1.1908570193450774,
+        "capitauxPropres": 24455000000,
+        "passifSurCapitaux": 1.5558781435289306,
+        "croissanceCa": 5.239430713181137
       }
     ],
     "anomalies": [

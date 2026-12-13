@@ -4,10 +4,11 @@ import type { Fiche } from "./entreprises";
 
 const exercice = (annee: number, plus: Record<string, number | null> = {}) => ({
   annee, dateFin: `${annee}-12-31`, accession: null, chiffreAffaires: 100e9, resultatNet: 10e9,
-  margeNette: 10, freeCashFlow: null, currentRatio: 1.5, ...plus,
+  margeNette: 10, freeCashFlow: null, currentRatio: 1.5,
+  capitauxPropres: 50e9, passifSurCapitaux: 1, croissanceCa: 5, ...plus,
 });
 const fiche = (nom: string, devise: "USD" | "EUR", exercices: ReturnType<typeof exercice>[]): Fiche => ({
-  slug: nom.toLowerCase(), nom, pays: devise === "USD" ? "US" : "FR", cik: "1", devise, exercices, anomalies: [],
+  slug: nom.toLowerCase(), nom, pays: devise === "USD" ? "US" : "FR", financier: false, cik: "1", devise, exercices, anomalies: [],
 });
 
 test("une ligne par année de l'une ou l'autre entreprise, valeurs mises en forme", () => {

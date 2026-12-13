@@ -57,6 +57,7 @@ export function construireFiche(indicateurs, anomalies, cik) {
 
   const exercices = lignes.map((l) => {
     const marge = nombre(l.marge_nette);
+    const croissance = nombre(l.croissance_ca);
     return {
       annee: Number(l.annee),
       dateFin: l.date_fin,
@@ -66,6 +67,10 @@ export function construireFiche(indicateurs, anomalies, cik) {
       margeNette: marge === null ? null : marge * 100,
       freeCashFlow: nombre(l.free_cash_flow),
       currentRatio: nombre(l.current_ratio),
+      capitauxPropres: nombre(l.capitaux_propres),
+      // Colonne « dette_sur_capitaux_propres » du pipeline : c'est tout le passif, pas seulement la dette financière.
+      passifSurCapitaux: nombre(l.dette_sur_capitaux_propres),
+      croissanceCa: croissance === null ? null : croissance * 100,
     };
   });
   const annees = new Set(exercices.map((e) => e.annee));
@@ -74,6 +79,8 @@ export function construireFiche(indicateurs, anomalies, cik) {
 
   return {
     ...entreprise,
+    // Banques et assurances : leurs ratios trompent (aucune dans les 8 entreprises gratuites).
+    financier: false,
     cik,
     devise: lignes[lignes.length - 1].devise,
     exercices,

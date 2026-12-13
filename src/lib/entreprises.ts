@@ -10,12 +10,16 @@ export type Exercice = {
   margeNette: number | null;
   freeCashFlow: number | null;
   currentRatio: number | null;
+  capitauxPropres: number | null;
+  passifSurCapitaux: number | null;
+  croissanceCa: number | null;
 };
 
 export type Fiche = {
   slug: string;
   nom: string;
   pays: "US" | "FR";
+  financier: boolean;
   cik: string;
   devise: Devise;
   exercices: Exercice[];
