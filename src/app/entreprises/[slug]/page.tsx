@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Mention } from "@/components/Mention";
+import { Signaux } from "@/components/Signaux";
 import { ENTREPRISES, NOM_PAYS } from "@/lib/entreprises";
 import { formater, formaterMontant, hauteurBarre, variationMontant, variationPoints } from "@/lib/format";
 import { lienRapport } from "@/lib/rapports";
+import { evaluerRisques } from "@/lib/risques";
 
 const FICHES = ENTREPRISES;
 const SYMBOLE = { USD: "$", EUR: "€" } as const;
@@ -149,6 +151,8 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
           Exercice {dernier.annee}, contre {formater(precedent?.currentRatio ?? null, 2)} en {dernier.annee - 1}.
         </p>
       </section>
+
+      <Signaux signaux={evaluerRisques(fiche)} devise={fiche.devise} />
 
       <section className={CARTE}>
         <h2 className="text-lg font-bold">Qualité des données</h2>

@@ -27,11 +27,11 @@ export type Signal = {
 export const SEUILS: Record<CleSignal, { titre: string; seuil: string }> = {
   endettement: { titre: "Endettement élevé (passif total ÷ capitaux propres)", seuil: "supérieur à 3" },
   liquidite: { titre: "Liquidité faible (current ratio)", seuil: "inférieur à 1" },
-  capitaux_negatifs: { titre: "Capitaux propres négatifs", seuil: "inférieurs à 0" },
-  perte: { titre: "Perte (résultat net)", seuil: "inférieur à 0" },
+  capitaux_negatifs: { titre: "Capitaux propres négatifs", seuil: "capitaux propres inférieurs à 0" },
+  perte: { titre: "Perte (résultat net)", seuil: "résultat net inférieur à 0" },
   baisse_ca: { titre: "Baisse du chiffre d'affaires", seuil: "recul de plus de 5 %" },
   baisse_marge: { titre: "Baisse de la marge nette", seuil: "recul de plus de 5 points" },
-  fcf_negatif: { titre: "Free cash flow négatif", seuil: "inférieur à 0" },
+  fcf_negatif: { titre: "Free cash flow négatif", seuil: "free cash flow inférieur à 0" },
 };
 
 type Mesure = { valeur: number | null; declenche: boolean | null };
