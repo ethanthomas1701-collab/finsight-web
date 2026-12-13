@@ -1,5 +1,5 @@
 import { expect, test } from "vitest";
-import { comparer, INDICATEURS } from "./comparer";
+import { choisirInitial, comparer, INDICATEURS } from "./comparer";
 import type { Fiche } from "./entreprises";
 
 const exercice = (annee: number, plus: Record<string, number | null> = {}) => ({
@@ -38,4 +38,21 @@ test("ratio de liquidité à deux décimales, donnée absente en tiret", () => {
 
 test("cinq indicateurs proposés", () => {
   expect(INDICATEURS.map((i) => i.cle)).toEqual(["chiffreAffaires", "resultatNet", "margeNette", "freeCashFlow", "currentRatio"]);
+});
+
+
+const slugs = ["alphabet", "amazon", "apple", "hermes"];
+
+test("choix initial : l'entreprise demandée en A, une autre en B", () => {
+  expect(choisirInitial(slugs, "hermes")).toEqual({ a: "hermes", b: "alphabet" });
+});
+
+test("choix initial : demande inconnue, vide ou absente → les deux premières", () => {
+  expect(choisirInitial(slugs, "inconnue")).toEqual({ a: "alphabet", b: "amazon" });
+  expect(choisirInitial(slugs, "")).toEqual({ a: "alphabet", b: "amazon" });
+  expect(choisirInitial(slugs, null)).toEqual({ a: "alphabet", b: "amazon" });
+});
+
+test("choix initial : A égale à la première → B est la deuxième, jamais la même", () => {
+  expect(choisirInitial(slugs, "alphabet")).toEqual({ a: "alphabet", b: "amazon" });
 });

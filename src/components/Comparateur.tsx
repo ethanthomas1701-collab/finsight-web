@@ -1,15 +1,17 @@
 "use client";
 
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { useState } from "react";
-import { comparer, INDICATEURS, type CleIndicateur } from "@/lib/comparer";
+import { choisirInitial, comparer, INDICATEURS, type CleIndicateur } from "@/lib/comparer";
 import type { Fiche } from "@/lib/entreprises";
 
 const CHAMP = "rounded-xs border border-trait bg-carte p-2";
 
 export function Comparateur({ fiches }: { fiches: Fiche[] }) {
-  const [a, setA] = useState(fiches[0].slug);
-  const [b, setB] = useState(fiches[1].slug);
+  const depart = choisirInitial(fiches.map((f) => f.slug), useSearchParams().get("a"));
+  const [a, setA] = useState(depart.a);
+  const [b, setB] = useState(depart.b);
   const [cle, setCle] = useState<CleIndicateur>("chiffreAffaires");
   const ficheA = fiches.find((f) => f.slug === a) ?? fiches[0];
   const ficheB = fiches.find((f) => f.slug === b) ?? fiches[1];

@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Signaux } from "@/components/Signaux";
+import { SommaireFiche } from "@/components/SommaireFiche";
 import { ENTREPRISES, NOM_PAYS } from "@/lib/entreprises";
 import { formater, formaterMontant, hauteurBarre, variationMontant, variationPoints } from "@/lib/format";
 import { lienRapport } from "@/lib/rapports";
 import { evaluerRisques } from "@/lib/risques";
+import { voisines } from "@/lib/voisines";
 
 const FICHES = ENTREPRISES;
 const SYMBOLE = { USD: "$", EUR: "€" } as const;
@@ -50,17 +53,33 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
   const precedent = exercices.find((e) => e.annee === dernier.annee - 1);
   const max = Math.max(0, ...exercices.flatMap((e) => [e.chiffreAffaires ?? 0, e.resultatNet ?? 0]));
   const milliards = (v: number | null) => formater(v === null ? null : v / 1e9, 0);
+  const { precedente: avant, suivante: apres } = voisines(fiche.slug, FICHES);
 
   return (
-    <main className="mx-auto flex w-full max-w-5xl flex-col gap-3 px-4 py-6">
+    <main className="mx-auto flex w-full max-w-5xl flex-col gap-4 px-4 py-6">
+      <nav aria-label="Fil d'Ariane" className="text-sm text-doux">
+        <Link href="/entreprises" className="underline">Entreprises</Link>
+        <span aria-hidden="true"> › </span>
+        <span aria-current="page">{fiche.nom}</span>
+      </nav>
 
       <header className={CARTE}>
         <h1 className="text-3xl font-bold">{fiche.nom}</h1>
         <p>Exercice {dernier.annee}, clos le {dernier.dateFin.split("-").reverse().join("/")} · montants en {NOM_DEVISE[fiche.devise]} · {NOM_PAYS[fiche.pays]}</p>
         <p className="text-sm text-doux">Variations par rapport à l&apos;exercice {dernier.annee - 1}.</p>
+        <p className="mt-3">
+          <Link
+            href={`/comparer?a=${fiche.slug}`}
+            className="inline-flex min-h-11 items-center rounded-xs border border-trait px-4 font-semibold hover:border-c2"
+          >
+            Comparer avec une autre entreprise
+          </Link>
+        </p>
       </header>
 
-      <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
+      <SommaireFiche />
+
+      <div id="chiffres" className="grid grid-cols-2 gap-3 md:grid-cols-4">
         <Chiffre
           titre="Chiffre d'affaires"
           valeur={formaterMontant(dernier.chiffreAffaires, fiche.devise)}
@@ -91,7 +110,7 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
         />
       </div>
 
-      <section className={CARTE}>
+      <section id="evolution" className={CARTE}>
         <h2 className="text-lg font-bold">
           En {dernier.annee} : {formaterMontant(dernier.chiffreAffaires, fiche.devise)} de chiffre d&apos;affaires, résultat net de{" "}
           {formaterMontant(dernier.resultatNet, fiche.devise)}
@@ -147,9 +166,11 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
         </p>
       </section>
 
-      <Signaux signaux={evaluerRisques(fiche)} devise={fiche.devise} />
+      <div id="signaux">
+        <Signaux signaux={evaluerRisques(fiche)} devise={fiche.devise} />
+      </div>
 
-      <section className={CARTE}>
+      <section id="qualite" className={CARTE}>
         <h2 className="text-lg font-bold">Qualité des données</h2>
         {anomalies.length === 0 ? (
           <p>Aucune anomalie détectée sur les exercices affichés.</p>
@@ -162,7 +183,7 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
         )}
       </section>
 
-      <p className={CARTE}>
+      <p id="sources" className={CARTE}>
         {fiche.pays === "US" ? (
           <a
             className="font-semibold text-c2 underline"
@@ -180,6 +201,15 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
         )}
       </p>
 
+
+      <nav aria-label="Autres entreprises" className="flex flex-wrap justify-between gap-3 text-sm font-semibold">
+        <Link href={`/entreprises/${avant.slug}`} className="inline-flex min-h-11 items-center underline underline-offset-4">
+          ← {avant.nom}
+        </Link>
+        <Link href={`/entreprises/${apres.slug}`} className="inline-flex min-h-11 items-center underline underline-offset-4">
+          {apres.nom} →
+        </Link>
+      </nav>
     </main>
   );
 }

@@ -31,3 +31,10 @@ export function comparer(a: Fiche, b: Fiche, cle: CleIndicateur) {
     devisesDifferentes: montant && a.devise !== b.devise,
   };
 }
+
+// Choix de départ du comparateur : l'entreprise demandée par l'adresse (?a=) si elle existe, sinon la première ;
+// la seconde est la première qui en diffère.
+export function choisirInitial(slugs: string[], demande: string | null): { a: string; b: string } {
+  const a = demande !== null && slugs.includes(demande) ? demande : slugs[0];
+  return { a, b: slugs.find((s) => s !== a) ?? a };
+}
