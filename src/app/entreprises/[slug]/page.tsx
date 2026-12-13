@@ -172,7 +172,12 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
             Liste des rapports annuels déposés à la SEC
           </a>
         ) : (
-          <>Source : rapports annuels publiés au format ESEF (AMF). Les liens vers chaque rapport ne sont pas encore disponibles.</>
+          <a
+            className="font-semibold text-c2 underline"
+            href={`https://www.info-financiere.gouv.fr/pages/recherche?q=${encodeURIComponent(fiche.cik)}&refine.subtype_of_information=Registration%20document`}
+          >
+            Liste des documents d&apos;enregistrement universel déposés à l&apos;AMF
+          </a>
         )}
       </p>
 
