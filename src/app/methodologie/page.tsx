@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Mention } from "@/components/Mention";
+import { SEUILS } from "@/lib/risques";
 
 export const metadata: Metadata = { title: "Méthodologie · FinSight AI" };
 
@@ -42,6 +43,34 @@ export default function Methodologie() {
         <p className="mt-2 text-sm text-doux">
           Un indicateur reste vide (« — ») dès qu&apos;une donnée de son calcul manque. Il n&apos;est jamais remplacé par zéro.
         </p>
+      </section>
+
+      <section className={CARTE}>
+        <h2 className="text-lg font-bold">Signaux de risque</h2>
+        <p className="mt-2">
+          Sept règles simples, calculées sur le dernier exercice de chaque fiche. Un signal indique ce que les comptes
+          montrent au regard d&apos;un seuil : c&apos;est un repère pour aller lire le rapport, pas un avis.
+        </p>
+        <ul className="mt-2 list-disc pl-5">
+          {Object.values(SEUILS).map((s) => (
+            <li key={s.titre}>
+              {s.titre} : {s.seuil}.
+            </li>
+          ))}
+        </ul>
+        <ul className="mt-2 list-disc pl-5 text-sm text-doux">
+          <li>Il n&apos;y a ni note globale ni classement : chaque signal se lit seul.</li>
+          <li>
+            « Non évaluable » veut dire qu&apos;une donnée manque (ou que la règle n&apos;a pas de sens, par exemple le ratio
+            d&apos;endettement avec des capitaux propres négatifs). Ce n&apos;est pas une absence de risque.
+          </li>
+          <li>
+            Le « passif total ÷ capitaux propres » compte tout le passif, pas seulement la dette financière : il surestime
+            l&apos;endettement au sens strict.
+          </li>
+          <li>Les banques et les assurances sont non évaluables : leurs ratios ne se lisent pas comme ceux des autres entreprises.</li>
+          <li>Les seuils sont des repères choisis par nous, pas des normes. Un secteur peut vivre durablement au-delà.</li>
+        </ul>
       </section>
 
       <section className={CARTE}>
