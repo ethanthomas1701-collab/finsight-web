@@ -66,3 +66,17 @@ Deux séries, temps de calcul au p95 (95 % des demandes sont sous cette valeur) 
 | `/compte` | 304 ms (médiane 23 ms) | 245 ms (médiane 21 ms) |
 
 Toutes les demandes mesurées ont abouti. Le pic de `/compte` (25 ms au p95 à la mesure précédente) n'est pas expliqué.
+
+## Pic de `/compte` expliqué (2026-12-13, version 172a14ab, sans nouveau déploiement)
+
+Nouvelle mesure avec les temps affichés dans l'ordre des requêtes (`.superpowers/mesure.sh`). Une première tentative a été interrompue par une coupure réseau (`ECONNRESET`) ; la seconde est complète (150 réponses en 200 avec le contenu attendu, 34 mesures pour `/compte`).
+
+| Page | Première requête | Médiane | 95e centile | Maximum |
+|---|---|---|---|---|
+| `/` | 7 ms | 1 ms | 3 ms | 7 ms |
+| `/entreprises/microsoft` | 1 ms | 1 ms | 2 ms | 3 ms |
+| `/compte` | **129 ms** | 10 ms | 20 ms | 129 ms |
+
+Le pic est la première requête après un démarrage à froid (chargement du code Supabase et OpenNext). Ensuite `/compte` reste entre 9 et 20 ms. Avec 25 à 35 mesures, le 95e centile est proche du maximum : quelques démarrages à froid suffisent à le faire monter (245–304 ms dans les séries précédentes). Une seule série observée aujourd'hui : explication probable, non prouvée.
+
+Conséquence : pas de défaut de code à corriger. Le coût en régime établi (~10 ms) est à la limite de l'offre gratuite, sans importance sous Workers Paid. Alléger le middleware ou les imports gagnerait quelques ms : à ne faire que si la mesure sous Workers Paid le justifie.

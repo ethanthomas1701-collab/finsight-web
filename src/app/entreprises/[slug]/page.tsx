@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Mention } from "@/components/Mention";
 import microsoft from "@/data/microsoft.json";
 import { formater, formaterMontant, hauteurBarre, variationMontant, variationPoints } from "@/lib/format";
+import { lienRapport } from "@/lib/rapports";
 
 const FICHES = [microsoft];
 const CARTE = "rounded-xs border border-trait bg-carte p-4";
@@ -98,6 +99,7 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
           <span className="mr-1 ml-3 inline-block size-2.5 bg-c2" />
           Résultat net (en dessous) · Md$
         </p>
+        <p className="mt-1 text-sm text-doux">Chaque année renvoie au rapport annuel déposé à la SEC.</p>
         <ol
           className="mt-5 grid grid-cols-5 gap-2 sm:gap-5"
           aria-label="Chiffre d'affaires et résultat net par exercice, en milliards de dollars"
@@ -110,7 +112,19 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
                 <div className="absolute inset-x-0 bottom-0 bg-c2" style={{ height: `${hauteurBarre(e.resultatNet, max)}%` }} />
               </div>
               <span className="font-bold text-c2"><span className="sr-only">Résultat net </span>{milliards(e.resultatNet)}</span>
-              <span className="text-doux">{e.annee}</span>
+              {lienRapport(fiche.cik, e.accession) ? (
+                <a
+                  className="text-doux underline"
+                  href={lienRapport(fiche.cik, e.accession) ?? undefined}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Rapport annuel ${e.annee} sur le site de la SEC (nouvel onglet)`}
+                >
+                  {e.annee}
+                </a>
+              ) : (
+                <span className="text-doux">{e.annee}</span>
+              )}
             </li>
           ))}
         </ol>

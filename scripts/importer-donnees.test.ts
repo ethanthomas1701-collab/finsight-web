@@ -45,3 +45,16 @@ test("anomalies de cette entreprise et des exercices affichés seulement", () =>
 test("entreprise absente des données : erreur", () => {
   expect(() => construireFiche([ligne(2026)], [], "1")).toThrow("1");
 });
+
+test("numéro de rapport conservé, vide ou mal formé en null", () => {
+  const fiche = construireFiche(
+    [
+      ligne(2024, { accession: "0000950170-24-087843" }),
+      ligne(2025, { accession: "" }),
+      ligne(2026, { accession: "../etc/passwd" }),
+    ],
+    [],
+    "789019",
+  );
+  expect(fiche.exercices.map((e) => e.accession)).toEqual(["0000950170-24-087843", null, null]);
+});

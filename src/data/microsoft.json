@@ -7,6 +7,7 @@
     {
       "annee": 2022,
       "dateFin": "2022-06-30",
+      "accession": "0001564590-22-026876",
       "chiffreAffaires": 198270000000,
       "resultatNet": 72738000000,
       "margeNette": 36.68633681343622,
@@ -16,6 +17,7 @@
     {
       "annee": 2023,
       "dateFin": "2023-06-30",
+      "accession": "0000950170-23-035122",
       "chiffreAffaires": 211915000000,
       "resultatNet": 72361000000,
       "margeNette": 34.14623787839464,
@@ -25,6 +27,7 @@
     {
       "annee": 2024,
       "dateFin": "2024-06-30",
+      "accession": "0000950170-24-087843",
       "chiffreAffaires": 245122000000,
       "resultatNet": 88136000000,
       "margeNette": 35.955972944084984,
@@ -34,6 +37,7 @@
     {
       "annee": 2025,
       "dateFin": "2025-06-30",
+      "accession": "0000950170-25-100235",
       "chiffreAffaires": 281724000000,
       "resultatNet": 101832000000,
       "margeNette": 36.146015248967075,
@@ -43,6 +47,7 @@
     {
       "annee": 2026,
       "dateFin": "2026-06-30",
+      "accession": "0001193125-26-323660",
       "chiffreAffaires": 331839000000,
       "resultatNet": 133749000000,
       "margeNette": 40.30538905915218,

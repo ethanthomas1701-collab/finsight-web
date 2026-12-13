@@ -29,6 +29,8 @@ function decouper(ligne) {
   return champs;
 }
 
+// Numéro de dépôt SEC d'un rapport : tout ce qui n'a pas le format attendu est écarté.
+const accession = (champ) => (/^\d{10}-\d{2}-\d{6}$/.test(champ ?? "") ? champ : null);
 const nombre = (champ) => (champ === "" || champ === undefined ? null : Number(champ));
 
 /**
@@ -49,6 +51,7 @@ export function construireFiche(indicateurs, anomalies, cik) {
     return {
       annee: Number(l.annee),
       dateFin: l.date_fin,
+      accession: accession(l.accession),
       chiffreAffaires: nombre(l.chiffre_affaires),
       resultatNet: nombre(l.resultat_net),
       margeNette: marge === null ? null : marge * 100,
