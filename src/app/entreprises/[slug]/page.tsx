@@ -1,15 +1,19 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import resumes from "@/data/resumes.json";
+import { Resume } from "@/components/Resume";
 import { Signaux } from "@/components/Signaux";
 import { SommaireFiche } from "@/components/SommaireFiche";
 import { ENTREPRISES, NOM_PAYS } from "@/lib/entreprises";
 import { formater, formaterMontant, hauteurBarre, variationMontant, variationPoints } from "@/lib/format";
 import { lienRapport } from "@/lib/rapports";
+import { resumeDe, type Resumes } from "@/lib/resume-lecture";
 import { evaluerRisques } from "@/lib/risques";
 import { voisines } from "@/lib/voisines";
 
 const FICHES = ENTREPRISES;
+const RESUMES = resumes as Resumes;
 const SYMBOLE = { USD: "$", EUR: "€" } as const;
 const NOM_DEVISE = { USD: "dollars", EUR: "euros" } as const;
 const CARTE = "rounded-xs border border-trait bg-carte p-4";
@@ -54,6 +58,7 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
   const max = Math.max(0, ...exercices.flatMap((e) => [e.chiffreAffaires ?? 0, e.resultatNet ?? 0]));
   const milliards = (v: number | null) => formater(v === null ? null : v / 1e9, 0);
   const { precedente: avant, suivante: apres } = voisines(fiche.slug, FICHES);
+  const resume = resumeDe(fiche.slug, RESUMES);
 
   return (
     <main className="mx-auto flex w-full max-w-5xl flex-col gap-4 px-4 py-6">
@@ -76,6 +81,8 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
           </Link>
         </p>
       </header>
+
+      {resume && <Resume texte={resume.texte} genereLe={resume.genereLe} />}
 
       <SommaireFiche />
 

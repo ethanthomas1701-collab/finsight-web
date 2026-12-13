@@ -5,11 +5,9 @@
 import { createHash } from "node:crypto";
 import type { Fiche } from "./entreprises.ts";
 import { formater, formaterMontant, variationMontant, variationPoints } from "./format.ts";
+import type { Resumes } from "./resume-lecture.ts";
 
-export const MODELE = "claude-haiku-5-5";
-
-export type ResumeEntree = { texte: string; modele: string; genereLe: string; empreinte: string };
-export type Resumes = Record<string, ResumeEntree>;
+export { MODELE, resumeDe, type ResumeEntree, type Resumes } from "./resume-lecture.ts";
 
 const NOM_DEVISE = { USD: "dollars", EUR: "euros" } as const;
 const MAX_MOTS = 90;
@@ -85,6 +83,18 @@ export function empreinte(faits: string[]): string {
   return createHash("sha256").update(faits.join("\n")).digest("hex");
 }
 
-export function resumeDe(slug: string, resumes: Resumes): ResumeEntree | null {
-  return resumes[slug] ?? null;
+/** Problèmes des résumés publiés : entreprise inconnue, chiffres modifiés depuis, texte qui ne passe plus la validation. */
+export function verifierResumes(fiches: Fiche[], resumes: Resumes): string[] {
+  const problemes: string[] = [];
+  for (const [slug, entree] of Object.entries(resumes)) {
+    const fiche = fiches.find((f) => f.slug === slug);
+    if (!fiche) {
+      problemes.push(`${slug} : entreprise inconnue`);
+      continue;
+    }
+    const faits = construireFaits(fiche);
+    if (entree.empreinte !== empreinte(faits)) problemes.push(`${slug} : résumé périmé, les chiffres ont changé`);
+    for (const p of valider(entree.texte, faits)) problemes.push(`${slug} : ${p}`);
+  }
+  return problemes;
 }

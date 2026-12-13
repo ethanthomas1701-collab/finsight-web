@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { MODELE } from "@/lib/resume-lecture";
 import { SEUILS } from "@/lib/risques";
 
 export const metadata: Metadata = { title: "Méthodologie · FinSight AI" };
@@ -65,6 +66,21 @@ export default function Methodologie() {
           </li>
           <li>Les banques et les assurances sont non évaluables : leurs ratios ne se lisent pas comme ceux des autres entreprises.</li>
           <li>Les seuils sont des repères choisis par nous, pas des normes. Un secteur peut vivre durablement au-delà.</li>
+        </ul>
+      </section>
+
+      <section className={CARTE}>
+        <h2 className="text-lg font-bold">Résumés rédigés par IA</h2>
+        <p className="mt-2">
+          Le résumé en haut de chaque fiche est rédigé par un modèle d&apos;IA ({MODELE}). Il reçoit seulement les chiffres
+          des trois derniers exercices et leurs variations, déjà calculées : il ne calcule rien lui-même.
+        </p>
+        <ul className="mt-2 list-disc pl-5 text-sm text-doux">
+          <li>Chaque nombre du résumé doit figurer dans les chiffres fournis, sinon le texte est refusé.</li>
+          <li>Les mots de conseil (acheter, vendre, investir, recommander…), les textes trop longs et les textes en anglais sont refusés.</li>
+          <li>Après trois réponses refusées, la fiche n&apos;a pas de résumé : mieux vaut rien qu&apos;un texte non vérifié.</li>
+          <li>Le résumé ne parle ni de risque, ni de valorisation, ni de perspectives : les signaux de risque restent dans leur section.</li>
+          <li>Il est écrit une seule fois, hors du site, puis republié quand les chiffres changent : visiter le site n&apos;appelle aucune IA.</li>
         </ul>
       </section>
 

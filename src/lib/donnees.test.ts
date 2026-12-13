@@ -1,6 +1,8 @@
 import { expect, test } from "vitest";
 import donnees from "../data/entreprises.json";
+import resumes from "../data/resumes.json";
 import { evaluerRisques } from "./risques";
+import { construireFaits, empreinte, verifierResumes, type Resumes } from "./resume";
 import type { Fiche } from "./entreprises";
 
 const fiche = (slug: string) => (donnees as Fiche[]).find((f) => f.slug === slug)!;
@@ -34,4 +36,23 @@ test("aucune anomalie « chiffre d'affaires manquant » sur une fiche qui affich
       }
     }
   }
+});
+
+test("les résumés IA publiés sont valides et à jour avec les données", () => {
+  expect(verifierResumes(donnees as Fiche[], resumes as Resumes)).toEqual([]);
+});
+
+test("verifierResumes détecte un résumé périmé, invalide ou sans entreprise", () => {
+  const hermes = fiche("hermes");
+  const faits = construireFaits(hermes);
+  const entree = { texte: "Une seule phrase.", modele: "m", genereLe: "2026-12-13", empreinte: empreinte(faits) };
+  const problemes = verifierResumes([hermes], {
+    hermes: entree,
+    inconnue: entree,
+  });
+  expect(problemes.some((p) => p.startsWith("hermes : longueur"))).toBe(true);
+  expect(problemes).toContain("inconnue : entreprise inconnue");
+
+  const perime = verifierResumes([hermes], { hermes: { ...entree, empreinte: "autre" } });
+  expect(perime).toContain("hermes : résumé périmé, les chiffres ont changé");
 });
