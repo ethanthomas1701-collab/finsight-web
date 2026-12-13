@@ -12,7 +12,7 @@ export function SommaireFiche() {
   return (
     <nav
       aria-label="Sections de la fiche"
-      className="sticky top-0 z-10 -mx-4 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden border-b border-trait bg-fond/95 px-4 backdrop-blur sm:top-[45px]"
+      className="sticky top-0 z-10 -mx-4 overflow-x-auto sm:mx-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden border-b border-trait bg-fond/95 px-4 backdrop-blur sm:top-[45px] sm:px-0"
     >
       <ul className="flex gap-1 whitespace-nowrap text-sm font-semibold">
         {SECTIONS.map((s) => (

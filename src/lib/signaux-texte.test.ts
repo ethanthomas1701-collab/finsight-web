@@ -29,3 +29,9 @@ test("titre, seuil et exercice repris tels quels ; jamais de formule rassurante"
     expect(JSON.stringify(ligneSignal(signal({ etat }), "USD")).toLowerCase()).not.toMatch(/aucun risque|sain/);
   }
 });
+
+test("variations : le signe est toujours affiché, pour ne pas confondre une hausse avec un recul", () => {
+  expect(ligneSignal(signal({ cle: "baisse_ca", valeur: 5.24, etat: "non_signale" }), "EUR").valeur).toBe("+5,2 %");
+  expect(ligneSignal(signal({ cle: "baisse_marge", valeur: 4.2, etat: "non_signale" }), "EUR").valeur).toBe("+4,2 points");
+  expect(ligneSignal(signal({ cle: "baisse_ca", valeur: 0, etat: "non_signale" }), "EUR").valeur).toBe("0,0 %");
+});

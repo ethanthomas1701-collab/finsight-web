@@ -9,6 +9,12 @@ const ETATS: Record<Etat, "Signalé" | "Non signalé" | "Non évaluable"> = {
   non_evaluable: "Non évaluable",
 };
 
+// Une variation garde son signe : « 5,2 % » seul se lirait comme un recul.
+function avecSigne(valeur: number): string {
+  const texte = formater(valeur);
+  return valeur > 0 && texte !== "0,0" ? `+${texte}` : texte;
+}
+
 function formaterValeur(cle: CleSignal, valeur: number | null, devise: Devise): string {
   if (valeur === null) return "—";
   switch (cle) {
@@ -20,9 +26,9 @@ function formaterValeur(cle: CleSignal, valeur: number | null, devise: Devise): 
     case "endettement":
       return formater(valeur, 2);
     case "baisse_ca":
-      return `${formater(valeur)} %`;
+      return `${avecSigne(valeur)} %`;
     case "baisse_marge":
-      return `${formater(valeur)} points`;
+      return `${avecSigne(valeur)} points`;
   }
 }
 
