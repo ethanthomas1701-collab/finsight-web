@@ -22,8 +22,8 @@ export default function Methodologie() {
             l&apos;autorité. Chaque année de la fiche renvoie à son rapport.
           </li>
           <li>
-            France : rapports annuels déposés à l&apos;AMF au format ESEF (normes IFRS). Les liens vers chaque rapport ne
-            sont pas encore disponibles.
+            France : rapports annuels déposés à l&apos;AMF au format ESEF (normes IFRS). Chaque fiche renvoie à la liste de
+            ses documents d&apos;enregistrement universel sur le site de l&apos;AMF.
           </li>
         </ul>
         <p className="mt-2 text-sm text-doux">
