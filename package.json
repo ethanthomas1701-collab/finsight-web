@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "test": "vitest run",
+    "resumes": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/generer-resumes.ts",
     "test:rls": "vitest run src/lib/rls.test.ts",
     "preview": "opennextjs-cloudflare build && node scripts/verifier-env.mjs && opennextjs-cloudflare preview",
     "deploy": "opennextjs-cloudflare build && node scripts/verifier-env.mjs && opennextjs-cloudflare deploy"
