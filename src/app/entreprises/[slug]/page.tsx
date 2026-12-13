@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Mention } from "@/components/Mention";
 import { Signaux } from "@/components/Signaux";
 import { ENTREPRISES, NOM_PAYS } from "@/lib/entreprises";
 import { formater, formaterMontant, hauteurBarre, variationMontant, variationPoints } from "@/lib/format";
@@ -55,9 +53,6 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
 
   return (
     <main className="mx-auto flex w-full max-w-5xl flex-col gap-3 px-4 py-6">
-      <nav className="text-sm">
-        <Link href="/" className="font-bold">FinSight AI</Link>
-      </nav>
 
       <header className={CARTE}>
         <h1 className="text-3xl font-bold">{fiche.nom}</h1>
@@ -185,9 +180,6 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
         )}
       </p>
 
-      <footer className="border-t border-trait pt-4">
-        <Mention />
-      </footer>
     </main>
   );
 }

@@ -1,6 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import { Mention } from "@/components/Mention";
 import { SEUILS } from "@/lib/risques";
 
 export const metadata: Metadata = { title: "Méthodologie · FinSight AI" };
@@ -10,9 +8,6 @@ const CARTE = "rounded-xs border border-trait bg-carte p-4";
 export default function Methodologie() {
   return (
     <main className="mx-auto flex w-full max-w-3xl flex-col gap-3 px-4 py-6">
-      <nav className="text-sm">
-        <Link href="/" className="font-bold">FinSight AI</Link>
-      </nav>
       <h1 className="text-3xl font-bold">Méthodologie</h1>
 
       <section className={CARTE}>
@@ -97,9 +92,6 @@ export default function Methodologie() {
         </p>
       </section>
 
-      <footer className="border-t border-trait pt-4">
-        <Mention />
-      </footer>
     </main>
   );
 }

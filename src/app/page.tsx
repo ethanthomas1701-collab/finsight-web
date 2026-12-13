@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { Mention } from "@/components/Mention";
 
 export default function Accueil() {
   return (
@@ -23,7 +22,6 @@ export default function Accueil() {
           Méthodologie
         </Link>
       </p>
-      <Mention />
     </main>
   );
 }
