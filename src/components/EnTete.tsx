@@ -17,7 +17,7 @@ export function EnTete() {
         <nav aria-label="Navigation principale" className="sm:order-2">
           <LiensNav />
         </nav>
-        <div className="order-last w-full sm:order-1 sm:ml-auto sm:w-auto">
+        <div className="order-last w-full sm:order-1 sm:ml-auto sm:w-auto sm:py-1">
           <Recherche cibles={CIBLES} />
         </div>
       </div>
