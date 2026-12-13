@@ -1,0 +1,508 @@
+[
+  {
+    "slug": "apple",
+    "nom": "Apple",
+    "pays": "US",
+    "cik": "320193",
+    "devise": "USD",
+    "exercices": [
+      {
+        "annee": 2022,
+        "dateFin": "2022-09-24",
+        "accession": "0000320193-22-000108",
+        "chiffreAffaires": 394328000000,
+        "resultatNet": 99803000000,
+        "margeNette": 25.309640705199733,
+        "freeCashFlow": 111443000000,
+        "currentRatio": 0.8793560286267226
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-09-30",
+        "accession": "0000320193-23-000106",
+        "chiffreAffaires": 383285000000,
+        "resultatNet": 96995000000,
+        "margeNette": 25.30623426432028,
+        "freeCashFlow": 99584000000,
+        "currentRatio": 0.9880116717592975
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-09-28",
+        "accession": "0000320193-24-000123",
+        "chiffreAffaires": 391035000000,
+        "resultatNet": 93736000000,
+        "margeNette": 23.971255769943866,
+        "freeCashFlow": 108807000000,
+        "currentRatio": 0.8673125765340832
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-09-27",
+        "accession": "0000320193-25-000079",
+        "chiffreAffaires": 416161000000,
+        "resultatNet": 112010000000,
+        "margeNette": 26.91506412181824,
+        "freeCashFlow": 98767000000,
+        "currentRatio": 0.8932929222186667
+      },
+      {
+        "annee": 2026,
+        "dateFin": "2026-09-26",
+        "accession": "0000320193-26-000026",
+        "chiffreAffaires": 478834000000,
+        "resultatNet": 132175000000,
+        "margeNette": 27.603511864236875,
+        "freeCashFlow": 136056000000,
+        "currentRatio": 1.0231998352117235
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "microsoft",
+    "nom": "Microsoft",
+    "pays": "US",
+    "cik": "789019",
+    "devise": "USD",
+    "exercices": [
+      {
+        "annee": 2022,
+        "dateFin": "2022-06-30",
+        "accession": "0001564590-22-026876",
+        "chiffreAffaires": 198270000000,
+        "resultatNet": 72738000000,
+        "margeNette": 36.68633681343622,
+        "freeCashFlow": 65149000000,
+        "currentRatio": 1.7846069708251824
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-06-30",
+        "accession": "0000950170-23-035122",
+        "chiffreAffaires": 211915000000,
+        "resultatNet": 72361000000,
+        "margeNette": 34.14623787839464,
+        "freeCashFlow": 59475000000,
+        "currentRatio": 1.76916725076573
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-06-30",
+        "accession": "0000950170-24-087843",
+        "chiffreAffaires": 245122000000,
+        "resultatNet": 88136000000,
+        "margeNette": 35.955972944084984,
+        "freeCashFlow": 74071000000,
+        "currentRatio": 1.2749549031815206
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-06-30",
+        "accession": "0000950170-25-100235",
+        "chiffreAffaires": 281724000000,
+        "resultatNet": 101832000000,
+        "margeNette": 36.146015248967075,
+        "freeCashFlow": 71611000000,
+        "currentRatio": 1.3534464445042416
+      },
+      {
+        "annee": 2026,
+        "dateFin": "2026-06-30",
+        "accession": "0001193125-26-323660",
+        "chiffreAffaires": 331839000000,
+        "resultatNet": 133749000000,
+        "margeNette": 40.30538905915218,
+        "freeCashFlow": 66987000000,
+        "currentRatio": 1.2303272619576484
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "amazon",
+    "nom": "Amazon",
+    "pays": "US",
+    "cik": "1018724",
+    "devise": "USD",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": "0001018724-22-000005",
+        "chiffreAffaires": 469822000000,
+        "resultatNet": 33364000000,
+        "margeNette": 7.101412875514557,
+        "freeCashFlow": -14726000000,
+        "currentRatio": 1.1357597739445826
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": "0001018724-23-000004",
+        "chiffreAffaires": 513983000000,
+        "resultatNet": -2722000000,
+        "margeNette": -0.5295895000418301,
+        "freeCashFlow": -16893000000,
+        "currentRatio": 0.9446435811136924
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": "0001018724-24-000008",
+        "chiffreAffaires": 574785000000,
+        "resultatNet": 30425000000,
+        "margeNette": 5.293283575597832,
+        "freeCashFlow": 32217000000,
+        "currentRatio": 1.0450772206625152
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": "0001018724-25-000004",
+        "chiffreAffaires": 637959000000,
+        "resultatNet": 59248000000,
+        "margeNette": 9.287117197186653,
+        "freeCashFlow": 32878000000,
+        "currentRatio": 1.063734806137178
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": "0001018724-26-000004",
+        "chiffreAffaires": 716924000000,
+        "resultatNet": 77670000000,
+        "margeNette": 10.83378433418326,
+        "freeCashFlow": 7695000000,
+        "currentRatio": 1.0508153482718285
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "alphabet",
+    "nom": "Alphabet",
+    "pays": "US",
+    "cik": "1652044",
+    "devise": "USD",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": "0001652044-22-000019",
+        "chiffreAffaires": 257637000000,
+        "resultatNet": 76033000000,
+        "margeNette": 29.511677282377917,
+        "freeCashFlow": 67012000000,
+        "currentRatio": 2.928113424845146
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": "0001652044-23-000016",
+        "chiffreAffaires": 282836000000,
+        "resultatNet": 59972000000,
+        "margeNette": 21.203807153261963,
+        "freeCashFlow": 60010000000,
+        "currentRatio": 2.377994227994228
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": "0001652044-24-000022",
+        "chiffreAffaires": 307394000000,
+        "resultatNet": 73795000000,
+        "margeNette": 24.006649446638516,
+        "freeCashFlow": 69495000000,
+        "currentRatio": 2.096584936563424
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": "0001652044-25-000014",
+        "chiffreAffaires": 350018000000,
+        "resultatNet": 100118000000,
+        "margeNette": 28.603671811164,
+        "freeCashFlow": 72764000000,
+        "currentRatio": 1.8369313974102914
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": "0001652044-26-000018",
+        "chiffreAffaires": 402836000000,
+        "resultatNet": 132170000000,
+        "margeNette": 32.80987796522654,
+        "freeCashFlow": 73266000000,
+        "currentRatio": 2.005333592875566
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "lvmh",
+    "nom": "LVMH",
+    "pays": "FR",
+    "cik": "FR0000121014",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 64215000000,
+        "resultatNet": 12036000000,
+        "margeNette": 18.743284279373977,
+        "freeCashFlow": null,
+        "currentRatio": 1.2255171674586445
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 79184000000,
+        "resultatNet": 14084000000,
+        "margeNette": 17.786421499292786,
+        "freeCashFlow": null,
+        "currentRatio": 1.259867482484228
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 86153000000,
+        "resultatNet": 15174000000,
+        "margeNette": 17.612851554792055,
+        "freeCashFlow": null,
+        "currentRatio": 1.3187509428269724
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 84683000000,
+        "resultatNet": 12550000000,
+        "margeNette": 14.819975673984153,
+        "freeCashFlow": null,
+        "currentRatio": 1.4088022317188984
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 80807000000,
+        "resultatNet": 10878000000,
+        "margeNette": 13.461705050305047,
+        "freeCashFlow": null,
+        "currentRatio": 1.584001841136244
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "hermes",
+    "nom": "Hermès",
+    "pays": "FR",
+    "cik": "FR0000052292",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 8982000000,
+        "resultatNet": 2445000000,
+        "margeNette": 27.221108884435534,
+        "freeCashFlow": null,
+        "currentRatio": 3.4349514563106798
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 11602000000,
+        "resultatNet": 3367000000,
+        "margeNette": 29.020858472677126,
+        "freeCashFlow": null,
+        "currentRatio": 3.937416777629827
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 13427000000,
+        "resultatNet": 4311000000,
+        "margeNette": 32.10694868548447,
+        "freeCashFlow": null,
+        "currentRatio": 4.400879673264217
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 15170000000,
+        "resultatNet": 4603000000,
+        "margeNette": 30.342781806196438,
+        "freeCashFlow": null,
+        "currentRatio": 4.2645356847616425
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 16002000000,
+        "resultatNet": 4524000000,
+        "margeNette": 28.271466066741656,
+        "freeCashFlow": null,
+        "currentRatio": 4.994036409290646
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "loreal",
+    "nom": "L'Oréal",
+    "pays": "FR",
+    "cik": "FR0000120321",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 32287600000,
+        "resultatNet": 4597100000,
+        "margeNette": 14.23797371126996,
+        "freeCashFlow": null,
+        "currentRatio": 0.7281947995561774
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 38260600000,
+        "resultatNet": 5706600000,
+        "margeNette": 14.915082356262054,
+        "freeCashFlow": null,
+        "currentRatio": 1.0240531793929852
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 41182500000,
+        "resultatNet": 6184000000,
+        "margeNette": 15.01608693012809,
+        "freeCashFlow": null,
+        "currentRatio": 1.09568649033202
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 43486800000,
+        "resultatNet": 6408700000,
+        "margeNette": 14.737115630490171,
+        "freeCashFlow": null,
+        "currentRatio": 1.1255465974309922
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 44052000000,
+        "resultatNet": 6127200000,
+        "margeNette": 13.909016616725689,
+        "freeCashFlow": null,
+        "currentRatio": 1.44460352064556
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "schneider-electric",
+    "nom": "Schneider Electric",
+    "pays": "FR",
+    "cik": "FR0000121972",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 28905000000,
+        "resultatNet": 3204000000,
+        "margeNette": 11.084587441619096,
+        "freeCashFlow": null,
+        "currentRatio": 1.0845169455772747
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 34176000000,
+        "resultatNet": 3477000000,
+        "margeNette": 10.173806179775282,
+        "freeCashFlow": null,
+        "currentRatio": 0.8717253401772311
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 35902000000,
+        "resultatNet": 4003000000,
+        "margeNette": 11.149796668709264,
+        "freeCashFlow": null,
+        "currentRatio": 1.207832422586521
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 38153000000,
+        "resultatNet": 4269000000,
+        "margeNette": 11.189159437003642,
+        "freeCashFlow": null,
+        "currentRatio": 1.226020747100005
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 40152000000,
+        "resultatNet": 4163000000,
+        "margeNette": 10.36810121538155,
+        "freeCashFlow": null,
+        "currentRatio": 1.1908570193450774
+      }
+    ],
+    "anomalies": [
+      {
+        "annee": 2021,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2022,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2023,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2024,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2025,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      }
+    ]
+  }
+]

@@ -33,3 +33,9 @@ test("hauteur de barre bornée", () => {
   expect(hauteurBarre(null, 10)).toBe(0);
   expect(hauteurBarre(5, 0)).toBe(0);
 });
+
+test("montant en euros", () => {
+  expect(formaterMontant(79184000000, "EUR")).toBe("79,2 Md€");
+  expect(variationMontant(86153000000, 79184000000, "EUR")).toBe("+7,0 Md€");
+  expect(formaterMontant(null, "EUR")).toBe("—");
+});

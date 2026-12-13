@@ -1,0 +1,77 @@
+"use client";
+
+import Link from "next/link";
+import { useState } from "react";
+import { comparer, INDICATEURS, type CleIndicateur } from "@/lib/comparer";
+import type { Fiche } from "@/lib/entreprises";
+
+const CHAMP = "rounded-xs border border-trait bg-carte p-2";
+
+export function Comparateur({ fiches }: { fiches: Fiche[] }) {
+  const [a, setA] = useState(fiches[0].slug);
+  const [b, setB] = useState(fiches[1].slug);
+  const [cle, setCle] = useState<CleIndicateur>("chiffreAffaires");
+  const ficheA = fiches.find((f) => f.slug === a) ?? fiches[0];
+  const ficheB = fiches.find((f) => f.slug === b) ?? fiches[1];
+  const { lignes, devisesDifferentes } = comparer(ficheA, ficheB, cle);
+
+  const choix = (valeur: string, changer: (v: string) => void, nom: string) => (
+    <label className="flex flex-col gap-1 text-sm font-semibold">
+      {nom}
+      <select className={CHAMP} value={valeur} onChange={(e) => changer(e.target.value)}>
+        {fiches.map((f) => (
+          <option key={f.slug} value={f.slug}>{f.nom}</option>
+        ))}
+      </select>
+    </label>
+  );
+
+  return (
+    <div className="flex flex-col gap-3">
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+        {choix(a, setA, "Première entreprise")}
+        {choix(b, setB, "Seconde entreprise")}
+        <label className="flex flex-col gap-1 text-sm font-semibold">
+          Indicateur
+          <select className={CHAMP} value={cle} onChange={(e) => setCle(e.target.value as CleIndicateur)}>
+            {INDICATEURS.map((i) => (
+              <option key={i.cle} value={i.cle}>{i.titre}</option>
+            ))}
+          </select>
+        </label>
+      </div>
+      {a === b && <p className="text-sm text-doux">Choisissez deux entreprises différentes pour les comparer.</p>}
+      {devisesDifferentes && (
+        <p role="note" className="text-sm font-semibold text-doux">
+          Ces montants ne sont pas dans la même devise et ne sont pas convertis : comparez plutôt un taux (marge nette,
+          ratio de liquidité).
+        </p>
+      )}
+      <table className="w-full border border-trait bg-carte text-left font-mono tabular-nums">
+        <caption className="p-2 text-left font-sans text-sm text-doux">
+          {INDICATEURS.find((i) => i.cle === cle)?.titre}, par exercice
+        </caption>
+        <thead>
+          <tr className="border-b border-trait font-sans text-sm">
+            <th scope="col" className="p-2">Exercice</th>
+            <th scope="col" className="p-2">{ficheA.nom}</th>
+            <th scope="col" className="p-2">{ficheB.nom}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {lignes.map((l) => (
+            <tr key={l.annee} className="border-b border-trait last:border-0">
+              <th scope="row" className="p-2 font-normal">{l.annee}</th>
+              <td className="p-2">{l.a}</td>
+              <td className="p-2">{l.b}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p className="text-sm text-doux">
+        L&apos;exercice est l&apos;année fiscale de chaque entreprise : deux exercices d&apos;une même ligne ne se terminent pas
+        forcément à la même date. Voir la <Link className="underline" href="/methodologie">méthodologie</Link>.
+      </p>
+    </div>
+  );
+}

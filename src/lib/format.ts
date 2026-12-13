@@ -23,16 +23,19 @@ export function variationPoints(actuel: number | null, precedent: number | null)
   return `${signe}${formater(ecart)} ${Math.abs(ecart) >= 2 ? "points" : "point"}`;
 }
 
-// Montants affichés en milliards de dollars.
-export function formaterMontant(valeur: number | null): string {
-  return absent(valeur) ? ABSENT : `${formater(valeur / 1e9)} Md$`;
+// Montants affichés en milliards, dans la devise de l'entreprise.
+export type Devise = "USD" | "EUR";
+const SYMBOLE: Record<Devise, string> = { USD: "$", EUR: "€" };
+
+export function formaterMontant(valeur: number | null, devise: Devise = "USD"): string {
+  return absent(valeur) ? ABSENT : `${formater(valeur / 1e9)} Md${SYMBOLE[devise]}`;
 }
 
-export function variationMontant(actuel: number | null, precedent: number | null): string {
+export function variationMontant(actuel: number | null, precedent: number | null, devise: Devise = "USD"): string {
   if (absent(actuel) || absent(precedent)) return ABSENT;
   const ecart = actuel - precedent;
   const signe = Number((ecart / 1e9).toFixed(1)) > 0 ? "+" : "";
-  return signe + formaterMontant(ecart);
+  return signe + formaterMontant(ecart, devise);
 }
 
 // Hauteur en pourcentage du plus grand montant : une valeur absente ou négative n'a pas de barre.

@@ -1,11 +1,20 @@
-// Copie les données publiques d'une entreprise (CSV du pipeline) vers src/data.
+// Copie les données publiques des entreprises du forfait Découverte (CSV du pipeline) vers src/data.
 // Lancement : node scripts/importer-donnees.mjs ../finsight-ai/donnees_publiques
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 
 /** @type {Record<string, { slug: string, nom: string }>} */
-const ENTREPRISES = { 789019: { slug: "microsoft", nom: "Microsoft" } };
+const ENTREPRISES = {
+  789019: { slug: "microsoft", nom: "Microsoft", pays: "US" },
+  320193: { slug: "apple", nom: "Apple", pays: "US" },
+  1018724: { slug: "amazon", nom: "Amazon", pays: "US" },
+  1652044: { slug: "alphabet", nom: "Alphabet", pays: "US" },
+  FR0000121014: { slug: "lvmh", nom: "LVMH", pays: "FR" },
+  FR0000052292: { slug: "hermes", nom: "Hermès", pays: "FR" },
+  FR0000120321: { slug: "loreal", nom: "L'Oréal", pays: "FR" },
+  FR0000121972: { slug: "schneider-electric", nom: "Schneider Electric", pays: "FR" },
+};
 const NB_EXERCICES = 5; // forfait Découverte
 
 /** @param {string} texte @returns {Record<string, string>[]} */
@@ -78,7 +87,9 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   const dossier = process.argv[2];
   if (!dossier) throw new Error("Indiquer le dossier donnees_publiques");
   const lire = (fichier) => lireCsv(readFileSync(join(dossier, fichier), "utf8"));
-  const fiche = construireFiche(lire("indicateurs.csv"), lire("qualite.csv"), "789019");
-  writeFileSync(new URL("../src/data/microsoft.json", import.meta.url), JSON.stringify(fiche, null, 2) + "\n");
-  console.log(`${fiche.nom} : exercices ${fiche.exercices.map((e) => e.annee).join(", ")}`);
+  const indicateurs = lire("indicateurs.csv");
+  const qualite = lire("qualite.csv");
+  const fiches = Object.keys(ENTREPRISES).map((cik) => construireFiche(indicateurs, qualite, cik));
+  writeFileSync(new URL("../src/data/entreprises.json", import.meta.url), JSON.stringify(fiches, null, 2) + "\n");
+  for (const f of fiches) console.log(`${f.nom} : exercices ${f.exercices.map((e) => e.annee).join(", ")}`);
 }

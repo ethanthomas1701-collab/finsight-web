@@ -7,8 +7,20 @@ export default function Accueil() {
       <h1 className="text-4xl font-bold">FinSight AI</h1>
       <p>Les indicateurs financiers d&apos;entreprises cotées, expliqués en français et reliés à leurs rapports officiels.</p>
       <p>
+        <Link href="/entreprises" className="font-semibold text-c2 underline">
+          Voir les huit entreprises
+        </Link>{" "}
+        ·{" "}
         <Link href="/entreprises/microsoft" className="font-semibold text-c2 underline">
-          Voir la fiche de Microsoft
+          Exemple : la fiche de Microsoft
+        </Link>{" "}
+        ·{" "}
+        <Link href="/comparer" className="font-semibold text-c2 underline">
+          Comparer
+        </Link>{" "}
+        ·{" "}
+        <Link href="/methodologie" className="font-semibold text-c2 underline">
+          Méthodologie
         </Link>
       </p>
       <Mention />

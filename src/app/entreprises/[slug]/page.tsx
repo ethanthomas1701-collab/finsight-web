@@ -2,11 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Mention } from "@/components/Mention";
-import microsoft from "@/data/microsoft.json";
+import { ENTREPRISES, NOM_PAYS } from "@/lib/entreprises";
 import { formater, formaterMontant, hauteurBarre, variationMontant, variationPoints } from "@/lib/format";
 import { lienRapport } from "@/lib/rapports";
 
-const FICHES = [microsoft];
+const FICHES = ENTREPRISES;
+const SYMBOLE = { USD: "$", EUR: "€" } as const;
+const NOM_DEVISE = { USD: "dollars", EUR: "euros" } as const;
 const CARTE = "rounded-xs border border-trait bg-carte p-4";
 
 // Seules les fiches connues existent : toute autre adresse répond 404.
@@ -57,21 +59,21 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
 
       <header className={CARTE}>
         <h1 className="text-3xl font-bold">{fiche.nom}</h1>
-        <p>Exercice {dernier.annee}, clos le {dernier.dateFin.split("-").reverse().join("/")} · montants en dollars</p>
+        <p>Exercice {dernier.annee}, clos le {dernier.dateFin.split("-").reverse().join("/")} · montants en {NOM_DEVISE[fiche.devise]} · {NOM_PAYS[fiche.pays]}</p>
         <p className="text-sm text-doux">Variations par rapport à l&apos;exercice {dernier.annee - 1}.</p>
       </header>
 
       <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
         <Chiffre
           titre="Chiffre d'affaires"
-          valeur={formaterMontant(dernier.chiffreAffaires)}
-          variation={variationMontant(dernier.chiffreAffaires, precedent?.chiffreAffaires ?? null)}
+          valeur={formaterMontant(dernier.chiffreAffaires, fiche.devise)}
+          variation={variationMontant(dernier.chiffreAffaires, precedent?.chiffreAffaires ?? null, fiche.devise)}
           aide="Tout ce que l'entreprise a vendu sur l'exercice."
         />
         <Chiffre
           titre="Résultat net"
-          valeur={formaterMontant(dernier.resultatNet)}
-          variation={variationMontant(dernier.resultatNet, precedent?.resultatNet ?? null)}
+          valeur={formaterMontant(dernier.resultatNet, fiche.devise)}
+          variation={variationMontant(dernier.resultatNet, precedent?.resultatNet ?? null, fiche.devise)}
           aide="Ce qui reste après toutes les charges : bénéfice ou perte."
         />
         <Chiffre
@@ -82,27 +84,33 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
         />
         <Chiffre
           titre="Free cash flow"
-          valeur={formaterMontant(dernier.freeCashFlow)}
-          variation={variationMontant(dernier.freeCashFlow, precedent?.freeCashFlow ?? null)}
-          aide="L'argent dégagé après les investissements."
+          valeur={formaterMontant(dernier.freeCashFlow, fiche.devise)}
+          variation={variationMontant(dernier.freeCashFlow, precedent?.freeCashFlow ?? null, fiche.devise)}
+          aide={
+            dernier.freeCashFlow === null
+              ? "Non disponible pour cette entreprise dans nos données."
+              : "L'argent dégagé après les investissements."
+          }
         />
       </div>
 
       <section className={CARTE}>
         <h2 className="text-lg font-bold">
-          En {dernier.annee} : {formaterMontant(dernier.chiffreAffaires)} de chiffre d&apos;affaires, résultat net de{" "}
-          {formaterMontant(dernier.resultatNet)}
+          En {dernier.annee} : {formaterMontant(dernier.chiffreAffaires, fiche.devise)} de chiffre d&apos;affaires, résultat net de{" "}
+          {formaterMontant(dernier.resultatNet, fiche.devise)}
         </h2>
         <p className="mt-2 text-sm text-doux">
           <span className="mr-1 inline-block size-2.5 bg-c1" />
           Chiffre d&apos;affaires (au-dessus)
           <span className="mr-1 ml-3 inline-block size-2.5 bg-c2" />
-          Résultat net (en dessous) · Md$
+          Résultat net (en dessous) · Md{SYMBOLE[fiche.devise]}
         </p>
-        <p className="mt-1 text-sm text-doux">Chaque année renvoie au rapport annuel déposé à la SEC.</p>
+        {exercices.some((e) => lienRapport(fiche.cik, e.accession)) && (
+          <p className="mt-1 text-sm text-doux">Chaque année renvoie au rapport annuel déposé à la SEC.</p>
+        )}
         <ol
           className="mt-5 grid grid-cols-5 gap-2 sm:gap-5"
-          aria-label="Chiffre d'affaires et résultat net par exercice, en milliards de dollars"
+          aria-label={`Chiffre d'affaires et résultat net par exercice, en milliards d'${NOM_DEVISE[fiche.devise]}`}
         >
           {exercices.map((e) => (
             <li key={e.annee} className="flex flex-col items-center gap-1 font-mono text-xs tabular-nums sm:text-sm">
@@ -148,7 +156,7 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
           <p>Aucune anomalie détectée sur les exercices affichés.</p>
         ) : (
           <ul>
-            {(anomalies as { annee: number; controle: string; detail: string }[]).map((a) => (
+            {anomalies.map((a) => (
               <li key={`${a.annee}-${a.controle}`}>{a.annee} · {a.controle.replaceAll("_", " ")} : {a.detail}</li>
             ))}
           </ul>
@@ -156,12 +164,16 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
       </section>
 
       <p className={CARTE}>
-        <a
-          className="font-semibold text-c2 underline"
-          href={`https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${fiche.cik.padStart(10, "0")}&type=10-K`}
-        >
-          Liste des rapports annuels déposés à la SEC
-        </a>
+        {fiche.pays === "US" ? (
+          <a
+            className="font-semibold text-c2 underline"
+            href={`https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${fiche.cik.padStart(10, "0")}&type=10-K`}
+          >
+            Liste des rapports annuels déposés à la SEC
+          </a>
+        ) : (
+          <>Source : rapports annuels publiés au format ESEF (AMF). Les liens vers chaque rapport ne sont pas encore disponibles.</>
+        )}
       </p>
 
       <footer className="border-t border-trait pt-4">
