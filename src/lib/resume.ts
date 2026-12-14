@@ -13,7 +13,7 @@ const NOM_DEVISE = { USD: "dollars", EUR: "euros" } as const;
 const MAX_MOTS = 90;
 const MIN_PHRASES = 2;
 const MAX_PHRASES = 5;
-const MOTS_INTERDITS = ["acheter", "vendre", "recommand", "conseil", "investir", "opportunité", "sous-évalu", "sur-évalu"];
+export const MOTS_INTERDITS = ["acheter", "vendre", "recommand", "conseil", "investir", "opportunité", "sous-évalu", "sur-évalu"];
 const MOTS_ANGLAIS = /\b(the|and|of|revenue|net income|profit)\b/i;
 const NOMBRE = /\d{1,3}(?:[   ]\d{3})+(?:,\d+)?|\d+(?:,\d+)?/g;
 
@@ -51,7 +51,7 @@ export function construireFaits(fiche: Fiche): string[] {
   return faits;
 }
 
-function nombres(texte: string): string[] {
+export function nombres(texte: string): string[] {
   return (texte.match(NOMBRE) ?? []).map((n) => n.replace(/[   ]/g, ""));
 }
 

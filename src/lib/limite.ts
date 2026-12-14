@@ -5,6 +5,8 @@ type Limiteur = { limit(options: { key: string }): Promise<{ success: boolean }>
 declare global {
   interface CloudflareEnv {
     LIMITE_CONNEXION?: Limiteur;
+    LIMITE_QUESTION?: Limiteur;
+    ANTHROPIC_API_KEY?: string; // secret Cloudflare, jamais dans un fichier .env
   }
 }
 

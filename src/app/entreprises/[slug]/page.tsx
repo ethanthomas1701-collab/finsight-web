@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import cours from "@/data/cours.json";
 import resumes from "@/data/resumes.json";
 import { CoursBoursier } from "@/components/CoursBoursier";
+import { PoserQuestion } from "@/components/PoserQuestion";
 import { Resume } from "@/components/Resume";
 import { Signaux } from "@/components/Signaux";
 import { SommaireFiche } from "@/components/SommaireFiche";
@@ -182,6 +183,8 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
       <div id="signaux">
         <Signaux signaux={evaluerRisques(fiche)} devise={fiche.devise} />
       </div>
+
+      <PoserQuestion slug={fiche.slug} nom={fiche.nom} />
 
       <section id="qualite" className={CARTE}>
         <h2 className="text-lg font-bold">Qualité des données</h2>

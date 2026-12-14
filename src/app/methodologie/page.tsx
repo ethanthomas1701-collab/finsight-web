@@ -80,7 +80,16 @@ export default function Methodologie() {
           <li>Les mots de conseil (acheter, vendre, investir, recommander…), les textes trop longs et les textes en anglais sont refusés.</li>
           <li>Après trois réponses refusées, la fiche n&apos;a pas de résumé : mieux vaut rien qu&apos;un texte non vérifié.</li>
           <li>Le résumé ne parle ni de risque, ni de valorisation, ni de perspectives : les signaux de risque restent dans leur section.</li>
-          <li>Il est écrit une seule fois, hors du site, puis republié quand les chiffres changent : visiter le site n&apos;appelle aucune IA.</li>
+          <li>Il est écrit une seule fois, hors du site, puis republié quand les chiffres changent : lire une fiche n&apos;appelle aucune IA.</li>
+        </ul>
+      </section>
+
+      <section className={CARTE}>
+        <h2 className="text-lg font-bold">Questions à l&apos;IA et cours en bourse</h2>
+        <ul className="mt-2 list-disc pl-5">
+          <li>Les questions sont réservées aux comptes connectés. L&apos;IA ne voit que les chiffres de la fiche, jamais le reste du web.</li>
+          <li>Comme pour les résumés, tout nombre absent des chiffres de la fiche fait refuser la réponse, ainsi que tout conseil ou prévision.</li>
+          <li>Le cours est la clôture mensuelle sur cinq ans (source Yahoo Finance), mise à jour à la main : il peut avoir quelques semaines de retard. Il n&apos;entre dans aucun signal de risque.</li>
         </ul>
       </section>
 
