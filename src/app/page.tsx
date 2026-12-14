@@ -26,7 +26,7 @@ export default function Accueil() {
   const cartes = [...ENTREPRISES].filter((f) => A_LA_UNE.includes(f.slug)).sort((a, b) => a.nom.localeCompare(b.nom, "fr")).map(resumer);
 
   return (
-    <main className="mx-auto flex w-full max-w-5xl flex-col gap-14 px-4 py-8 sm:py-12">
+    <main className="mx-auto flex w-full max-w-[1760px] flex-col gap-14 px-[var(--gut)] py-8 sm:py-12">
       <section className="grid items-center gap-8 lg:grid-cols-2">
         <div className="flex flex-col gap-5">
           <h1 className="text-4xl font-bold leading-tight sm:text-5xl">Comprenez une entreprise cotée en deux minutes.</h1>

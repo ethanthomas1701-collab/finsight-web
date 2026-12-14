@@ -1,4 +1,4 @@
-// Liens de la navigation commune. Aucun lien vers une page indisponible (pas de connexion tant que les comptes sont fermés).
+// Liens de la navigation commune. Connexion et inscription sont dans le bandeau (Bandeau.tsx).
 
 export const LIENS = [
   { href: "/entreprises", libelle: "Entreprises" },

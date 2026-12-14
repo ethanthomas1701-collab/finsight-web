@@ -18,9 +18,9 @@ export function Signaux({ signaux, devise }: { signaux: Signal[]; devise: Devise
         </Link>
         .
       </p>
-      <ul className="mt-3 divide-y divide-trait">
+      <ul className="mt-3 grid gap-x-10 lg:grid-cols-2">
         {lignes.map((l) => (
-          <li key={l.cle} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 py-2">
+          <li key={l.cle} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-b border-trait py-2">
             <div className="min-w-0">
               <p className="font-semibold">{l.titre}</p>
               <p className="text-sm text-doux">Seuil : {l.seuil}</p>

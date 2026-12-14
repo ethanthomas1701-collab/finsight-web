@@ -1,5 +1,6 @@
 import { getCloudflareContext } from "@opennextjs/cloudflare";
 import { headers } from "next/headers";
+import Link from "next/link";
 import { redirect } from "next/navigation";
 import { connecter } from "@/lib/acces";
 import { avecDelai } from "@/lib/delai";
@@ -51,6 +52,9 @@ export default async function Connexion({ searchParams }: { searchParams: Promis
         </label>
         <button type="submit" className="rounded border p-2 font-semibold">Se connecter</button>
       </form>
+      <p className="text-sm text-doux">
+        Pas encore de compte ? <Link href="/inscription" className="font-semibold text-c2 underline">Créer un compte</Link>
+      </p>
     </main>
   );
 }

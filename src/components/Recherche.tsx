@@ -45,7 +45,7 @@ export function Recherche({ cibles }: { cibles: Cible[] }) {
 
   return (
     <div
-      className="relative w-full sm:w-64"
+      className="relative w-full"
       onBlur={(e) => {
         if (!e.currentTarget.contains(e.relatedTarget)) setOuvert(false);
       }}

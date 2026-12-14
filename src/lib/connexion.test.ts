@@ -14,3 +14,17 @@ test.each([
 ])("%s", async (_nom, erreur, attendu) => {
   expect(await connecter(faux(erreur), "a@b.fr", "x")).toBe(attendu);
 });
+
+import { inscrire } from "./acces";
+
+const fauxInscription = (error: unknown) =>
+  ({ auth: { signUp: async () => ({ error }) } }) as unknown as SupabaseClient;
+
+test.each([
+  ["inscription acceptée", null, "ok"],
+  ["mot de passe trop faible ou adresse refusée", { name: "AuthApiError", status: 422 }, "refuse"],
+  ["trop de demandes", { name: "AuthApiError", status: 429 }, "trop"],
+  ["service injoignable", { name: "AuthRetryableFetchError", status: 0 }, "indisponible"],
+])("inscription : %s", async (_nom, erreur, attendu) => {
+  expect(await inscrire(fauxInscription(erreur), "a@b.fr", "motdepasse1")).toBe(attendu);
+});

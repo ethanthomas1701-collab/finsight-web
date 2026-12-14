@@ -11,6 +11,10 @@
   --c2: #0b6e5a;
   --vert: #0b6e3f;
   --rouge: #b3261e;
+  --bande: #0b3d33;
+  --bande-txt: #e3efeb;
+  --teinte: #e4efeb;
+  --gut: clamp(16px, 3vw, 48px);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -24,6 +28,9 @@
     --c2: #3fd1ab;
     --vert: #5fdc8f;
     --rouge: #ff7b72;
+    --bande: #06100e;
+    --bande-txt: #c9d9d4;
+    --teinte: #16231f;
   }
 }
 
@@ -37,6 +44,9 @@
   --color-c2: var(--c2);
   --color-vert: var(--vert);
   --color-rouge: var(--rouge);
+  --color-bande: var(--bande);
+  --color-bande-txt: var(--bande-txt);
+  --color-teinte: var(--teinte);
   --font-sans: var(--font-plex-sans), system-ui, sans-serif;
   --font-mono: var(--font-plex-mono), monospace;
 }

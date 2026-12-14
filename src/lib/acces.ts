@@ -31,3 +31,16 @@ export async function connecter(client: SupabaseClient, email: string, motDePass
     return "indisponible";
   }
 }
+
+// Inscription : une adresse déjà inscrite répond comme une nouvelle (Supabase ne signale rien), pour ne pas révéler qui a un compte.
+export async function inscrire(client: SupabaseClient, email: string, motDePasse: string): Promise<"ok" | "refuse" | "trop" | "indisponible"> {
+  try {
+    const { error } = await client.auth.signUp({ email, password: motDePasse });
+    if (!error) return "ok";
+    if (error.status === 429) return "trop";
+    if (estUnePanne(error)) return "indisponible";
+    return "refuse";
+  } catch {
+    return "indisponible";
+  }
+}
