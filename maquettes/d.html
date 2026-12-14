@@ -1,0 +1,230 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FinSight, maquette d (pleine largeur)</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&family=IBM+Plex+Mono:wght@400;600;700&display=swap"><style>
+:root{--fond:#eef1f0;--carte:#fff;--encre:#101816;--doux:#55635f;--trait:#cbd5d2;--c1:#a9c9c0;--c2:#0b6e5a;--vert:#0b6e3f;--rouge:#b3261e;--bande:#0b3d33;--bande-txt:#e3efeb;--teinte:#e4efeb;--rond:2px}
+@media(prefers-color-scheme:dark){:root{--fond:#0a0f0e;--carte:#121a18;--encre:#e3efeb;--doux:#8fa39d;--trait:#26332f;--c1:#244a40;--c2:#3fd1ab;--vert:#5fdc8f;--rouge:#ff7b72;--bande:#06100e;--bande-txt:#c9d9d4;--teinte:#16231f}}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:5.5rem;scroll-behavior:smooth}
+body{background:var(--fond);color:var(--encre);font:400 1rem/1.5 "IBM Plex Sans",system-ui,sans-serif;color-scheme:light dark}
+::selection{background:var(--c2);color:var(--fond)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--c2);outline-offset:2px}
+.mono,.num,.val,.bv,.bn{font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums}
+.u{color:var(--doux);font-size:.78rem;font-weight:400}
+
+/* Bandeau compte, pleine largeur */
+.bandeau{background:var(--bande);color:var(--bande-txt);font-size:.8125rem}
+.bandeau .in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:40px;padding:0 var(--gut)}
+.bandeau p{opacity:.85}
+.bandeau .acces{display:flex;align-items:center;gap:6px}
+.bandeau a{display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border-radius:var(--rond);text-decoration:none;font-weight:600}
+.bandeau a.lien:hover{text-decoration:underline;text-underline-offset:4px}
+.bandeau a.cta{background:var(--c2);color:#fff}
+@media(prefers-color-scheme:dark){.bandeau a.cta{color:#04120e}}
+.bandeau a.cta:hover{filter:brightness(1.1)}
+
+:root{--gut:clamp(16px,3vw,48px)}
+.tete{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--fond) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--trait)}
+.tete .in{display:flex;align-items:center;gap:clamp(12px,2.5vw,40px);min-height:56px;padding:0 var(--gut)}
+.logo{font-weight:700;font-size:1.125rem;text-decoration:none;white-space:nowrap}
+.rech{flex:1;max-width:640px;position:relative}
+.rech input{width:100%;min-height:40px;padding:0 12px 0 38px;border:1px solid var(--trait);border-radius:var(--rond);background:var(--carte);color:inherit;font:inherit;font-size:.9375rem}
+.rech input::placeholder{color:var(--doux)}
+.rech svg{position:absolute;left:12px;top:11px;width:18px;height:18px;stroke:var(--doux);fill:none;stroke-width:1.8}
+.nav{display:flex;gap:4px;margin-left:auto;font-size:.9375rem;font-weight:600}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none}
+.nav a:hover{color:var(--c2)}.nav a[aria-current]{color:var(--c2);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:10px}
+
+/* Page */
+.page{padding:20px var(--gut) 56px;display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+.fil{font-size:.8125rem;color:var(--doux)}.fil a{color:var(--c2)}
+.carte{background:var(--carte);border:1px solid var(--trait);border-radius:var(--rond);padding:clamp(14px,1.6vw,22px)}
+h1{font-size:clamp(1.75rem,3vw,2.5rem);line-height:1.1;letter-spacing:-.01em}
+h2{font-size:1.125rem;line-height:1.25}
+h2+*{margin-top:12px}
+
+.id{display:grid;gap:18px}
+.id-haut{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:16px 32px}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.badge{display:inline-flex;align-items:center;min-height:26px;padding:0 10px;border:1px solid var(--trait);border-radius:999px;font-size:.8125rem;font-weight:600;color:var(--doux)}
+.badge.fort{background:var(--teinte);border-color:transparent;color:var(--c2)}
+.cours-haut{text-align:right}
+.cours-haut .prix{font:700 1.5rem "IBM Plex Mono",monospace;font-variant-numeric:tabular-nums}
+.cours-haut .var{font-size:.875rem;font-weight:600}
+.haut{color:var(--vert)}.bas{color:var(--rouge)}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;justify-content:flex-end}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border:1px solid var(--trait);border-radius:var(--rond);background:var(--carte);font:600 .875rem "IBM Plex Sans";text-decoration:none;color:inherit;cursor:pointer}
+.btn:hover{border-color:var(--c2);color:var(--c2)}
+.btn.plein{background:var(--c2);border-color:var(--c2);color:#fff}.btn.plein:hover{color:#fff;filter:brightness(1.1)}
+@media(prefers-color-scheme:dark){.btn.plein,.btn.plein:hover{color:#04120e}}
+.btn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8}
+.btn small{font-weight:400;color:var(--doux)}
+dl.carac{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));border-top:1px solid var(--trait);border-left:1px solid var(--trait)}
+dl.carac>div{padding:10px 14px;border-right:1px solid var(--trait);border-bottom:1px solid var(--trait)}
+dl.carac dt{font-size:.8125rem;color:var(--doux)}
+dl.carac dd{font-weight:600;overflow-wrap:anywhere}
+dl.carac dd.mono{font-size:.9375rem}
+
+.corps{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+.somm{display:none}
+.col{display:grid;gap:20px;align-content:start;min-width:0;grid-template-columns:minmax(0,1fr)}
+.cote{display:grid;gap:20px;align-content:start;grid-template-columns:minmax(0,1fr);min-width:0}
+
+/* Tableau des comptes */
+.defile{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.9375rem}
+th,td{padding:9px 12px;border-bottom:1px solid var(--trait);white-space:nowrap}
+thead th{font-size:.8125rem;color:var(--doux);font-weight:600;text-align:right}
+thead th:first-child{text-align:left}
+tbody th{text-align:left;font-weight:400}
+td.num,th.num{text-align:right}
+td.last,th.last{background:var(--teinte);font-weight:700}
+td.var{font-size:.8125rem;font-weight:600}
+tbody tr:hover td,tbody tr:hover th{background:var(--teinte)}
+
+/* Barres */
+.legende{font-size:.8125rem;color:var(--doux)}.legende i{display:inline-block;width:10px;height:10px;margin:0 6px 0 12px}.legende i:first-child{margin-left:0}
+.barres{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(8px,3vw,48px);margin-top:16px}
+.barres li{display:flex;flex-direction:column;align-items:center;gap:4px}
+.zone{position:relative;width:100%;height:200px;display:flex;align-items:flex-end}
+.zone .ca{position:absolute;inset:auto 0 0 0;background:var(--c1)}.zone .rn{position:absolute;inset:auto 0 0 0;background:var(--c2)}
+.bv{font-weight:700;font-size:.875rem}.bn{font-weight:700;font-size:.875rem;color:var(--c2)}
+.barres a{font-size:.8125rem;color:var(--doux)}
+
+/* Cours */
+.courbe{display:block;width:100%;height:220px;margin-top:14px;overflow:visible}
+.courbe polyline{fill:none;stroke:var(--c2);stroke-width:2.5;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.courbe polygon{fill:var(--c2);opacity:.1}
+.axe{display:flex;justify-content:space-between;font:.75rem "IBM Plex Mono",monospace;color:var(--doux);margin-top:6px}
+.note{font-size:.8125rem;color:var(--doux)}
+
+/* Signaux */
+.sigs{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));column-gap:32px}
+.sigs li{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--trait)}
+.sigs b{display:block;font-weight:600;font-size:.9375rem}.sigs div span{font-size:.8125rem;color:var(--doux)}
+.sigs .val{font-size:.875rem}
+.etat{display:inline-flex;align-items:center;gap:6px;font-size:.8125rem;font-weight:600;min-width:104px}
+.etat i{width:8px;height:8px;border-radius:50%;background:var(--doux)}
+.bilan{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.bilan strong{font:700 1.5rem "IBM Plex Mono",monospace}
+
+/* Colonne droite */
+.ia p{font-size:.9375rem}
+.ia .meta{margin-top:10px;font-size:.8125rem;color:var(--doux)}
+.q{display:flex;gap:8px;margin-top:12px}
+.q input{flex:1;min-width:0;min-height:40px;padding:0 12px;border:1px solid var(--trait);border-radius:var(--rond);background:var(--fond);color:inherit;font:inherit;font-size:.9375rem}
+.q input::placeholder{color:var(--doux)}
+.sugg{list-style:none;padding:0;display:flex;flex-direction:column;gap:2px;margin-top:10px;font-size:.875rem}
+.sugg button{all:unset;cursor:pointer;color:var(--c2);padding:4px 0;text-decoration:underline;text-underline-offset:3px}
+.pairs{list-style:none;padding:0;display:grid}
+.pairs li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--trait);font-size:.9375rem}
+.pairs li:last-child{border-bottom:0}.pairs a{font-weight:600;color:var(--c2)}.pairs span{color:var(--doux);font:.8125rem "IBM Plex Mono",monospace}
+.verrou{display:flex;gap:10px;align-items:flex-start;font-size:.875rem;color:var(--doux)}
+.verrou svg{flex:none;width:18px;height:18px;margin-top:2px;stroke:var(--c2);fill:none;stroke-width:1.8}
+
+footer{border-top:1px solid var(--trait);padding:20px var(--gut);font-size:.8125rem;color:var(--doux)}
+
+/* Tailles : le contenu suit la largeur de l'écran */
+@media(min-width:1100px){
+  .corps{grid-template-columns:minmax(0,1fr) 340px}
+}
+@media(min-width:1500px){
+  .corps{grid-template-columns:200px minmax(0,1fr) 360px}
+  .somm{display:block;position:sticky;top:76px;align-self:start}
+}
+.somm ul{list-style:none;padding:0;display:grid;gap:2px;font-size:.9375rem}
+.somm a{display:flex;align-items:center;min-height:36px;padding:0 12px;border-radius:var(--rond);text-decoration:none;color:var(--doux)}
+.somm a:hover{background:var(--teinte);color:var(--encre)}
+.somm a[aria-current]{background:var(--teinte);color:var(--c2);font-weight:600}
+@media(max-width:760px){
+  .bandeau p{display:none}.bandeau .in{justify-content:flex-end}
+  .tete .in{flex-wrap:wrap;padding-bottom:8px}.rech{order:3;flex:1 1 100%;max-width:none}.nav{margin-left:auto}
+  .cours-haut{text-align:left}.actions{justify-content:flex-start}
+  .sigs{grid-template-columns:1fr}.sigs li{grid-template-columns:1fr auto}.etat{grid-column:1 / -1}
+}
+</style></head><body>
+<div class="bandeau"><div class="in">
+  <p>Donn&eacute;es publiques SEC et AMF &middot; 40 entreprises &middot; cours au 12/2026</p>
+  <div class="acces"><a class="lien" href="#">Connexion</a><a class="cta" href="#">Cr&eacute;er un compte</a></div>
+</div></div>
+<header class="tete"><div class="in">
+  <a class="logo" href="#">FinSight AI</a>
+  <form class="rech" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" placeholder="Entreprise, symbole ou code ISIN" aria-label="Chercher une entreprise"></form>
+  <nav class="nav" aria-label="Navigation principale"><a href="#" aria-current="page">Entreprises</a><a href="#">Comparer</a><a href="#">M&eacute;thodologie</a></nav>
+</div></header>
+
+<main class="page">
+  <p class="fil"><a href="#">Entreprises</a> / <a href="#">France</a> / Herm&egrave;s</p>
+
+  <section class="carte id" aria-label="Identit&eacute; de l&rsquo;entreprise">
+    <div class="id-haut">
+      <div>
+        <h1>Herm&egrave;s International</h1>
+        <div class="badges"><span class="badge fort">France</span><span class="badge">CAC&nbsp;40</span><span class="badge">Euronext Paris</span><span class="badge">Luxe et maroquinerie</span></div>
+      </div>
+      <div class="cours-haut">
+        <p class="prix">1&#8239;230,00&nbsp;&euro;</p>
+        <p class="var bas"><span aria-hidden="true">▼ </span>−6,7&nbsp;% depuis 12/2021</p>
+        <div class="actions">
+          <a class="btn" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M12 4v16" transform="rotate(45 12 12)"/></svg>Comparer</a>
+          <a class="btn" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>Exporter en CSV <small>compte requis</small></a>
+          <a class="btn plein" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17V11a6 6 0 1 1 12 0v6l1.5 2h-15zM10 21h4"/></svg>Suivre</a>
+        </div>
+      </div>
+    </div>
+    <dl class="carac">
+      <div><dt>Symbole</dt><dd class="mono">RMS.PA</dd></div>
+      <div><dt>Code ISIN</dt><dd class="mono">FR0000052292</dd></div>
+      <div><dt>Si&egrave;ge</dt><dd>Paris, France</dd></div>
+      <div><dt>Devise des comptes</dt><dd>Euro</dd></div>
+      <div><dt>Dernier exercice clos</dt><dd class="mono">31/12/2025</dd></div>
+      <div><dt>Source des comptes</dt><dd><a href="#" style="color:var(--c2)">Rapport d&eacute;pos&eacute; &agrave; l&rsquo;AMF</a></dd></div>
+    </dl>
+  </section>
+
+  <div class="corps">
+    <nav class="somm" aria-label="Sommaire de la fiche"><ul>
+      <li><a href="#resume" aria-current="true">R&eacute;sum&eacute;</a></li><li><a href="#comptes">Comptes</a></li><li><a href="#evolution">&Eacute;volution</a></li><li><a href="#cours">Cours en bourse</a></li><li><a href="#signaux">Signaux de risque</a></li><li><a href="#qualite">Qualit&eacute; des donn&eacute;es</a></li><li><a href="#sources">Sources</a></li>
+    </ul></nav>
+
+    <div class="col">
+      <section class="carte" id="comptes"><h2>Comptes sur 5 exercices</h2>
+        <div class="defile"><table><thead><tr><th scope="col">Indicateur</th><th scope="col" class="num">2021</th><th scope="col" class="num">2022</th><th scope="col" class="num">2023</th><th scope="col" class="num">2024</th><th scope="col" class="num last">2025</th><th scope="col" class="num">&Eacute;cart 2025/2024</th></tr></thead><tbody><tr><th scope="row">Chiffre d’affaires <span class=u>Md€</span></th><td class="num">9,0</td><td class="num">11,6</td><td class="num">13,4</td><td class="num">15,2</td><td class="num last">16,0</td><td class="num var haut">+5,5 %</td></tr><tr><th scope="row">Croissance du chiffre d’affaires</th><td class="num">40,6 %</td><td class="num">29,2 %</td><td class="num">15,7 %</td><td class="num">13,0 %</td><td class="num last">5,5 %</td><td class="num var bas">−7,5 pt</td></tr><tr><th scope="row">Résultat net <span class=u>Md€</span></th><td class="num">2,4</td><td class="num">3,4</td><td class="num">4,3</td><td class="num">4,6</td><td class="num last">4,5</td><td class="num var bas">−1,7 %</td></tr><tr><th scope="row">Marge nette</th><td class="num">27,2 %</td><td class="num">29,0 %</td><td class="num">32,1 %</td><td class="num">30,3 %</td><td class="num last">28,3 %</td><td class="num var bas">−2,1 pt</td></tr><tr><th scope="row">Free cash flow <span class=u>Md€</span></th><td class="num">2,9</td><td class="num">3,7</td><td class="num">3,5</td><td class="num">4,1</td><td class="num last">4,2</td><td class="num var haut">+3,5 %</td></tr><tr><th scope="row">Liquidité (current ratio)</th><td class="num">3,43</td><td class="num">3,94</td><td class="num">4,40</td><td class="num">4,26</td><td class="num last">4,99</td><td class="num var haut">+0,73</td></tr><tr><th scope="row">Passif / capitaux propres</th><td class="num">0,47</td><td class="num">0,40</td><td class="num">0,34</td><td class="num">0,33</td><td class="num last">0,29</td><td class="num var bas">−0,04</td></tr></tbody></table></div>
+        <p class="note" style="margin-top:12px">Chaque ann&eacute;e renvoie au rapport officiel. Une donn&eacute;e absente s&rsquo;affiche &laquo;&nbsp;&mdash;&nbsp;&raquo;, jamais z&eacute;ro.</p>
+      </section>
+
+      <section class="carte" id="evolution"><h2>Chiffre d&rsquo;affaires et r&eacute;sultat net, en milliards d&rsquo;euros</h2>
+        <p class="legende"><i style="background:var(--c1)"></i>Chiffre d&rsquo;affaires<i style="background:var(--c2)"></i>R&eacute;sultat net</p>
+        <ol class="barres" aria-label="Chiffre d&rsquo;affaires et r&eacute;sultat net par exercice"><li><span class="bv">9,0</span><div class="zone" aria-hidden="true"><div class="ca" style="height:56.1%"></div><div class="rn" style="height:15.3%"></div></div><span class="bn">2,4</span><a href="#">2021</a></li><li><span class="bv">11,6</span><div class="zone" aria-hidden="true"><div class="ca" style="height:72.5%"></div><div class="rn" style="height:21.0%"></div></div><span class="bn">3,4</span><a href="#">2022</a></li><li><span class="bv">13,4</span><div class="zone" aria-hidden="true"><div class="ca" style="height:83.9%"></div><div class="rn" style="height:26.9%"></div></div><span class="bn">4,3</span><a href="#">2023</a></li><li><span class="bv">15,2</span><div class="zone" aria-hidden="true"><div class="ca" style="height:94.8%"></div><div class="rn" style="height:28.8%"></div></div><span class="bn">4,6</span><a href="#">2024</a></li><li><span class="bv">16,0</span><div class="zone" aria-hidden="true"><div class="ca" style="height:100.0%"></div><div class="rn" style="height:28.3%"></div></div><span class="bn">4,5</span><a href="#">2025</a></li></ol>
+      </section>
+
+      <section class="carte" id="cours"><h2>Cours en bourse sur 5 ans</h2>
+        <svg class="courbe" viewBox="0 0 900 220" preserveAspectRatio="none" role="img" aria-label="Cours mensuel d&rsquo;Herm&egrave;s de 12/2021 &agrave; 12/2026"><polygon points="0,220 0.0,186.9 15.0,196.9 30.0,190.4 45.0,204.3 60.0,214.3 75.0,220.0 90.0,184.8 105.0,191.6 120.0,200.2 135.0,187.9 150.0,157.4 165.0,170.2 180.0,134.7 195.0,134.6 210.0,115.0 225.0,101.5 240.0,110.0 255.0,98.4 270.0,94.9 285.0,110.2 300.0,132.7 315.0,128.8 330.0,109.7 345.0,107.8 360.0,102.6 375.0,55.9 390.0,48.9 405.0,64.0 420.0,73.9 435.0,78.6 450.0,94.1 465.0,74.8 480.0,70.0 495.0,87.3 510.0,88.5 525.0,54.7 540.0,1.7 555.0,0.0 570.0,42.9 585.0,45.6 600.0,40.7 615.0,57.7 630.0,77.2 645.0,85.1 660.0,86.2 675.0,77.5 690.0,83.9 705.0,81.0 720.0,93.3 735.0,90.6 750.0,148.6 765.0,146.7 780.0,147.1 795.0,150.0 810.0,158.8 825.0,152.3 840.0,184.5 855.0,190.2 870.0,193.4 885.0,198.5 900.0,198.5 900,220"/><polyline points="0.0,186.9 15.0,196.9 30.0,190.4 45.0,204.3 60.0,214.3 75.0,220.0 90.0,184.8 105.0,191.6 120.0,200.2 135.0,187.9 150.0,157.4 165.0,170.2 180.0,134.7 195.0,134.6 210.0,115.0 225.0,101.5 240.0,110.0 255.0,98.4 270.0,94.9 285.0,110.2 300.0,132.7 315.0,128.8 330.0,109.7 345.0,107.8 360.0,102.6 375.0,55.9 390.0,48.9 405.0,64.0 420.0,73.9 435.0,78.6 450.0,94.1 465.0,74.8 480.0,70.0 495.0,87.3 510.0,88.5 525.0,54.7 540.0,1.7 555.0,0.0 570.0,42.9 585.0,45.6 600.0,40.7 615.0,57.7 630.0,77.2 645.0,85.1 660.0,86.2 675.0,77.5 690.0,83.9 705.0,81.0 720.0,93.3 735.0,90.6 750.0,148.6 765.0,146.7 780.0,147.1 795.0,150.0 810.0,158.8 825.0,152.3 840.0,184.5 855.0,190.2 870.0,193.4 885.0,198.5 900.0,198.5"/></svg>
+        <div class="axe"><span>12/2021</span><span>12/2026</span></div>
+        <p class="note" style="margin-top:10px">Cl&ocirc;tures mensuelles, source Yahoo Finance. Le cours ne dit rien de la solidit&eacute; de l&rsquo;entreprise.</p>
+      </section>
+
+      <section class="carte" id="signaux"><h2>Signaux de risque &middot; exercice 2025</h2>
+        <p class="bilan" style="margin-top:8px"><strong>0 sur 7</strong><span class="note">signal d&eacute;clench&eacute;. Des rep&egrave;res calcul&eacute;s sur les comptes, pas un avis.</span></p>
+        <ul class="sigs"><li><div><b>Endettement élevé (passif total ÷ capitaux propres)</b><span>Seuil : supérieur à 3</span></div><span class="val">0,29</span><span class="etat"><i></i>Non signalé</span></li><li><div><b>Liquidité faible (current ratio)</b><span>Seuil : inférieur à 1</span></div><span class="val">4,99</span><span class="etat"><i></i>Non signalé</span></li><li><div><b>Capitaux propres négatifs</b><span>Seuil : inférieurs à 0</span></div><span class="val">18,8 Md€</span><span class="etat"><i></i>Non signalé</span></li><li><div><b>Perte (résultat net)</b><span>Seuil : résultat net inférieur à 0</span></div><span class="val">4,5 Md€</span><span class="etat"><i></i>Non signalé</span></li><li><div><b>Baisse du chiffre d’affaires</b><span>Seuil : recul de plus de 5 %</span></div><span class="val">+5,5 %</span><span class="etat"><i></i>Non signalé</span></li><li><div><b>Baisse de la marge nette</b><span>Seuil : recul de plus de 5 points</span></div><span class="val">−2,1 points</span><span class="etat"><i></i>Non signalé</span></li><li><div><b>Free cash flow négatif</b><span>Seuil : inférieur à 0</span></div><span class="val">4,2 Md€</span><span class="etat"><i></i>Non signalé</span></li></ul>
+      </section>
+
+      <section class="carte" id="qualite"><h2>Qualit&eacute; des donn&eacute;es</h2><p>Aucune anomalie d&eacute;tect&eacute;e sur les exercices affich&eacute;s.</p></section>
+    </div>
+
+    <aside class="cote" aria-label="Aide &agrave; la lecture">
+      <section class="carte ia" id="resume"><h2>R&eacute;sum&eacute;</h2>
+        <p>Le chiffre d&rsquo;affaires atteint 16,0&nbsp;Md&euro; en 2025, en hausse de 5,5&nbsp;%. Le r&eacute;sultat net s&rsquo;&eacute;tablit &agrave; 4,5&nbsp;Md&euro; et la marge nette &agrave; 28,3&nbsp;%, contre 30,3&nbsp;% un an plus t&ocirc;t.</p>
+        <p class="meta">R&eacute;dig&eacute; par IA &agrave; partir des chiffres de cette fiche, v&eacute;rifi&eacute; automatiquement. <em>(Texte d&rsquo;exemple.)</em></p>
+      </section>
+      <section class="carte ia"><h2>Poser une question sur Herm&egrave;s</h2>
+        <form class="q" onsubmit="return false"><input placeholder="Votre question" aria-label="Votre question"><button class="btn plein" type="submit">Demander</button></form>
+        <ul class="sugg"><li><button type="button">Comment &eacute;volue la marge nette&nbsp;?</button></li><li><button type="button">Que montre le free cash flow&nbsp;?</button></li></ul>
+        <p class="verrou" style="margin-top:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span><a href="#" style="color:var(--c2);font-weight:600">Connectez-vous</a> pour poser vos questions. L&rsquo;IA ne r&eacute;pond qu&rsquo;avec les chiffres de la fiche.</span></p>
+      </section>
+      <section class="carte"><h2>Entreprises voisines</h2>
+        <ul class="pairs"><li><a href="#">LVMH</a><span>CA 80,8 Md€</span></li><li><a href="#">Kering</a><span>CA 14,7 Md€</span></li><li><a href="#">L'Or&eacute;al</a><span>CA 44,1 Md€</span></li></ul>
+        <a class="btn" href="#" style="margin-top:10px">Comparer avec Herm&egrave;s</a>
+      </section>
+    </aside>
+  </div>
+</main>
+<footer>Projet p&eacute;dagogique. Ce n&rsquo;est pas un conseil en investissement. Sources&nbsp;: SEC, AMF, Yahoo Finance.</footer>
+</body></html>
