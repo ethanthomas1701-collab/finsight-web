@@ -228,6 +228,169 @@
     "anomalies": []
   },
   {
+    "slug": "nvidia",
+    "nom": "NVIDIA",
+    "pays": "US",
+    "financier": false,
+    "cik": "1045810",
+    "devise": "USD",
+    "exercices": [
+      {
+        "annee": 2022,
+        "dateFin": "2022-01-30",
+        "accession": "0001045810-22-000036",
+        "chiffreAffaires": 26914000000,
+        "resultatNet": 9752000000,
+        "margeNette": 36.23393029649996,
+        "freeCashFlow": 8132000000,
+        "currentRatio": 6.650288350634371,
+        "capitauxPropres": 26612000000,
+        "passifSurCapitaux": 0.6604163535247257,
+        "croissanceCa": 61.403298350824585
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-01-29",
+        "accession": "0001045810-23-000017",
+        "chiffreAffaires": 26974000000,
+        "resultatNet": 4368000000,
+        "margeNette": 16.193371394676355,
+        "freeCashFlow": 3808000000,
+        "currentRatio": 3.515617857687033,
+        "capitauxPropres": 22101000000,
+        "passifSurCapitaux": 0.8633545993393964,
+        "croissanceCa": 0.22293230289069932
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-01-28",
+        "accession": "0001045810-24-000029",
+        "chiffreAffaires": 60922000000,
+        "resultatNet": 29760000000,
+        "margeNette": 48.84934834706674,
+        "freeCashFlow": 27021000000,
+        "currentRatio": 4.171291505973097,
+        "capitauxPropres": 42978000000,
+        "passifSurCapitaux": 0.529340592861464,
+        "croissanceCa": 125.85452658115224
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-01-26",
+        "accession": "0001045810-25-000023",
+        "chiffreAffaires": 130497000000,
+        "resultatNet": 72880000000,
+        "margeNette": 55.848027157712444,
+        "freeCashFlow": 60853000000,
+        "currentRatio": 4.439851498864077,
+        "capitauxPropres": 79327000000,
+        "passifSurCapitaux": 0.4068476054811098,
+        "croissanceCa": 114.20340763599354
+      },
+      {
+        "annee": 2026,
+        "dateFin": "2026-01-25",
+        "accession": "0001045810-26-000021",
+        "chiffreAffaires": 215938000000,
+        "resultatNet": 120067000000,
+        "margeNette": 55.60253406070261,
+        "freeCashFlow": 96676000000,
+        "currentRatio": 3.905263812455306,
+        "capitauxPropres": 157293000000,
+        "passifSurCapitaux": 0.3147628947251308,
+        "croissanceCa": 65.47353579009479
+      }
+    ],
+    "anomalies": [
+      {
+        "annee": 2024,
+        "controle": "croissance_aberrante",
+        "detail": "CA +126%"
+      },
+      {
+        "annee": 2025,
+        "controle": "croissance_aberrante",
+        "detail": "CA +114%"
+      }
+    ]
+  },
+  {
+    "slug": "meta",
+    "nom": "Meta Platforms",
+    "pays": "US",
+    "financier": false,
+    "cik": "1326801",
+    "devise": "USD",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": "0001326801-22-000018",
+        "chiffreAffaires": 117929000000,
+        "resultatNet": 39370000000,
+        "margeNette": 33.38449405998525,
+        "freeCashFlow": 38993000000,
+        "currentRatio": 3.154293825408091,
+        "capitauxPropres": 124879000000,
+        "passifSurCapitaux": 0.3291826488040423,
+        "croissanceCa": 37.182574303495606
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": "0001326801-23-000013",
+        "chiffreAffaires": 116609000000,
+        "resultatNet": 23200000000,
+        "margeNette": 19.895548371051976,
+        "freeCashFlow": 19289000000,
+        "currentRatio": 2.203396729075705,
+        "capitauxPropres": 125713000000,
+        "passifSurCapitaux": 0.4773889732963178,
+        "croissanceCa": -1.1193175554782941
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": "0001326801-24-000012",
+        "chiffreAffaires": 134902000000,
+        "resultatNet": 39098000000,
+        "margeNette": 28.982520644616095,
+        "freeCashFlow": 44068000000,
+        "currentRatio": 2.6709949937421777,
+        "capitauxPropres": 153168000000,
+        "passifSurCapitaux": 0.49915778752742085,
+        "croissanceCa": 15.687468377226455
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": "0001326801-25-000017",
+        "chiffreAffaires": 164501000000,
+        "resultatNet": 62360000000,
+        "margeNette": 37.90858414234564,
+        "freeCashFlow": 54072000000,
+        "currentRatio": 2.9778842719371355,
+        "capitauxPropres": 182637000000,
+        "passifSurCapitaux": 0.5114900047635473,
+        "croissanceCa": 21.941112807816054
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": "0001628280-26-003942",
+        "chiffreAffaires": 200966000000,
+        "resultatNet": 60458000000,
+        "margeNette": 30.08369574952977,
+        "freeCashFlow": 46109000000,
+        "currentRatio": 2.5987666124868536,
+        "capitauxPropres": 217243000000,
+        "passifSurCapitaux": 0.6848460019425252,
+        "croissanceCa": 22.167038498246217
+      }
+    ],
+    "anomalies": []
+  },
+  {
     "slug": "alphabet",
     "nom": "Alphabet",
     "pays": "US",
@@ -603,6 +766,2416 @@
         "capitauxPropres": 24455000000,
         "passifSurCapitaux": 1.5558781435289306,
         "croissanceCa": 5.239430713181137
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "totalenergies",
+    "nom": "TotalEnergies",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0000120271",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 205863000000,
+        "resultatNet": 16032000000,
+        "margeNette": 7.787703472697863,
+        "freeCashFlow": null,
+        "currentRatio": 1.1685979264368782,
+        "capitauxPropres": 114999000000,
+        "passifSurCapitaux": 1.5518308854859608,
+        "croissanceCa": 46.32903294594306
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 280999000000,
+        "resultatNet": 20526000000,
+        "margeNette": 7.304652329723593,
+        "freeCashFlow": null,
+        "currentRatio": 1.145256790978156,
+        "capitauxPropres": 114570000000,
+        "passifSurCapitaux": 1.6522126211050012,
+        "croissanceCa": 36.49805938901114
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 237128000000,
+        "resultatNet": 21384000000,
+        "margeNette": 9.017914375358457,
+        "freeCashFlow": null,
+        "currentRatio": 1.12101143211128,
+        "capitauxPropres": 119453000000,
+        "passifSurCapitaux": 1.3746075862473106,
+        "croissanceCa": -15.612511076551872
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 214550000000,
+        "resultatNet": 15758000000,
+        "margeNette": 7.3446749009554875,
+        "freeCashFlow": null,
+        "currentRatio": 1.0978967712596635,
+        "capitauxPropres": 120255000000,
+        "passifSurCapitaux": 1.3740135545299572,
+        "croissanceCa": -9.521439897439354
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 201196000000,
+        "resultatNet": 13127000000,
+        "margeNette": 6.524483588142906,
+        "freeCashFlow": null,
+        "currentRatio": 0.9665741170878213,
+        "capitauxPropres": 117523000000,
+        "passifSurCapitaux": 1.4765790526109783,
+        "croissanceCa": -6.224190165462595
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "air-liquide",
+    "nom": "Air Liquide",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0000120073",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 23334800000,
+        "resultatNet": 2572200000,
+        "margeNette": 11.023021410082794,
+        "freeCashFlow": null,
+        "currentRatio": 0.8928681875490639,
+        "capitauxPropres": 21998800000,
+        "passifSurCapitaux": 1.1266205429387057,
+        "croissanceCa": 13.910530529357779
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 29934000000,
+        "resultatNet": 2758800000,
+        "margeNette": 9.216275806774906,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 24572000000,
+        "passifSurCapitaux": 1.0152205762656683,
+        "croissanceCa": 28.280508082349098
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 27607600000,
+        "resultatNet": 3078000000,
+        "margeNette": 11.149103869948854,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 25043100000,
+        "passifSurCapitaux": 0.9299687339027517,
+        "croissanceCa": -7.7717645486737545
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 27057800000,
+        "resultatNet": 3306100000,
+        "margeNette": 12.218657836187717,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 27621300000,
+        "passifSurCapitaux": 0.8778080684109727,
+        "croissanceCa": -1.9914806067894308
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 26940200000,
+        "resultatNet": 3517900000,
+        "margeNette": 13.058180711353293,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 26947200000,
+        "passifSurCapitaux": 0.9264858686616791,
+        "croissanceCa": -0.43462513582035456
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "safran",
+    "nom": "Safran",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0000073272",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 15133000000,
+        "resultatNet": 43000000,
+        "margeNette": 0.28414722791250907,
+        "freeCashFlow": null,
+        "currentRatio": 1.0380774662094008,
+        "capitauxPropres": 13270000000,
+        "passifSurCapitaux": 2.143632253202713,
+        "croissanceCa": -9.007275569719198
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 19523000000,
+        "resultatNet": -2459000000,
+        "margeNette": -12.595400297085488,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 10866000000,
+        "passifSurCapitaux": 3.3095895453708817,
+        "croissanceCa": 29.009449547346854
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 23651000000,
+        "resultatNet": 3444000000,
+        "margeNette": 14.561752145786647,
+        "freeCashFlow": null,
+        "currentRatio": 0.9479481430938688,
+        "capitauxPropres": 12088000000,
+        "passifSurCapitaux": 3.1750496360026474,
+        "croissanceCa": 21.144291348665668
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 28154000000,
+        "resultatNet": -667000000,
+        "margeNette": -2.3691127370888685,
+        "freeCashFlow": null,
+        "currentRatio": 0.84196047008547,
+        "capitauxPropres": 10725000000,
+        "passifSurCapitaux": 4.12932400932401,
+        "croissanceCa": 19.039364086085154
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 31656000000,
+        "resultatNet": 7177000000,
+        "margeNette": 22.671847359110437,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 15461000000,
+        "passifSurCapitaux": 2.9980596339175993,
+        "croissanceCa": 12.438729843006314
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "bnp-paribas",
+    "nom": "BNP Paribas",
+    "pays": "FR",
+    "financier": true,
+    "cik": "FR0000131104",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": 9488000000,
+        "margeNette": null,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 121077000000,
+        "passifSurCapitaux": 20.74868885089654,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": 9848000000,
+        "margeNette": null,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 126010000000,
+        "passifSurCapitaux": 20.139179430203953,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": 10975000000,
+        "margeNette": null,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 128867000000,
+        "passifSurCapitaux": 19.10987296980608,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": 11688000000,
+        "margeNette": null,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 134141000000,
+        "passifSurCapitaux": 19.164662556563616,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": 12225000000,
+        "margeNette": null,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 132173000000,
+        "passifSurCapitaux": 20.13125222246601,
+        "croissanceCa": null
+      }
+    ],
+    "anomalies": [
+      {
+        "annee": 2021,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2022,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2023,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2024,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2025,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      }
+    ]
+  },
+  {
+    "slug": "sanofi",
+    "nom": "Sanofi",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0000120578",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": 6223000000,
+        "margeNette": null,
+        "freeCashFlow": 8479000000,
+        "currentRatio": null,
+        "capitauxPropres": 69031000000,
+        "passifSurCapitaux": 0.7418551085744086,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": 8371000000,
+        "margeNette": null,
+        "freeCashFlow": 8423000000,
+        "currentRatio": 1.4228330691582547,
+        "capitauxPropres": 75152000000,
+        "passifSurCapitaux": 0.686209282520758,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": 5400000000,
+        "margeNette": null,
+        "freeCashFlow": 7352000000,
+        "currentRatio": 1.2669888875118767,
+        "capitauxPropres": 74353000000,
+        "passifSurCapitaux": 0.700859413877046,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": 5560000000,
+        "margeNette": null,
+        "freeCashFlow": 5886000000,
+        "currentRatio": 1.4603936629860779,
+        "capitauxPropres": 77857000000,
+        "passifSurCapitaux": 0.7056655149825963,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": 7813000000,
+        "margeNette": null,
+        "freeCashFlow": 7212000000,
+        "currentRatio": 1.09197389310284,
+        "capitauxPropres": 71710000000,
+        "passifSurCapitaux": 0.7683028866266909,
+        "croissanceCa": null
+      }
+    ],
+    "anomalies": [
+      {
+        "annee": 2021,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2022,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2023,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2024,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2025,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      }
+    ]
+  },
+  {
+    "slug": "axa",
+    "nom": "AXA",
+    "pays": "FR",
+    "financier": true,
+    "cik": "FR0000120628",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 99931000000,
+        "resultatNet": 7294000000,
+        "margeNette": 7.299036335071199,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 55587000000,
+        "passifSurCapitaux": 12.15507222911832,
+        "croissanceCa": 3.316687861211909
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 83384000000,
+        "resultatNet": 5061000000,
+        "margeNette": 6.0695097380792475,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 49090000000,
+        "passifSurCapitaux": 12.003809329802404,
+        "croissanceCa": -16.558425313466294
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 82072000000,
+        "resultatNet": 7189000000,
+        "margeNette": 8.759382006043474,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 52398000000,
+        "passifSurCapitaux": 11.297893049353029,
+        "croissanceCa": -1.5734433464453579
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 87303000000,
+        "resultatNet": 7886000000,
+        "margeNette": 9.032908376573543,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 52478000000,
+        "passifSurCapitaux": 11.457829947787644,
+        "croissanceCa": 6.37367189784579
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 91139000000,
+        "resultatNet": 9797000000,
+        "margeNette": 10.749514477885427,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 49557000000,
+        "passifSurCapitaux": 11.824404221401618,
+        "croissanceCa": 4.393892535193511
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "vinci",
+    "nom": "Vinci",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0000125486",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 49982000000,
+        "resultatNet": 2597000000,
+        "margeNette": 5.195870513384818,
+        "freeCashFlow": null,
+        "currentRatio": 0.8406972319984781,
+        "capitauxPropres": 24771000000,
+        "passifSurCapitaux": 3.069920471519115,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 62265000000,
+        "resultatNet": 4259000000,
+        "margeNette": 6.84011884686421,
+        "freeCashFlow": null,
+        "currentRatio": 0.8567137403783975,
+        "capitauxPropres": 29409000000,
+        "passifSurCapitaux": 2.808051956883947,
+        "croissanceCa": 24.574846944900173
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 69619000000,
+        "resultatNet": 4702000000,
+        "margeNette": 6.75390338844281,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 32040000000,
+        "passifSurCapitaux": 2.7003121098626717,
+        "croissanceCa": 11.810808640488247
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 72459000000,
+        "resultatNet": 4863000000,
+        "margeNette": 6.711381608909867,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 34032000000,
+        "passifSurCapitaux": 2.804977668077104,
+        "croissanceCa": 4.079346155503516
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 75372000000,
+        "resultatNet": 4903000000,
+        "margeNette": 6.505068195085709,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 34328000000,
+        "passifSurCapitaux": 2.8762817525052435,
+        "croissanceCa": 4.020204529458038
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "essilorluxottica",
+    "nom": "EssilorLuxottica",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0000121667",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 19820000000,
+        "resultatNet": 1448000000,
+        "margeNette": 7.305751765893037,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 35875000000,
+        "passifSurCapitaux": 0.6561672473867596,
+        "croissanceCa": 37.36225656663663
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 24494000000,
+        "resultatNet": 2152000000,
+        "margeNette": 8.785825100024496,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 38147000000,
+        "passifSurCapitaux": 0.5875691404304402,
+        "croissanceCa": 23.582240161453072
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 25395000000,
+        "resultatNet": 2289000000,
+        "margeNette": 9.013585351447135,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 38891000000,
+        "passifSurCapitaux": 0.5562212337044561,
+        "croissanceCa": 3.678451865763055
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 26508000000,
+        "resultatNet": 2359000000,
+        "margeNette": 8.899200241436548,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 41001000000,
+        "passifSurCapitaux": 0.5677422501890198,
+        "croissanceCa": 4.382752510336685
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 28491000000,
+        "resultatNet": 2315000000,
+        "margeNette": 8.125372924783266,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 39493000000,
+        "passifSurCapitaux": 0.6178816499126427,
+        "croissanceCa": 7.480760525124497
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "societe-generale",
+    "nom": "Société Générale",
+    "pays": "FR",
+    "financier": true,
+    "cik": "FR0000130809",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": 5641000000,
+        "margeNette": null,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 70909000000,
+        "passifSurCapitaux": 19.640158513023735,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": 1825000000,
+        "margeNette": null,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 73326000000,
+        "passifSurCapitaux": 19.250661429779342,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": 2493000000,
+        "margeNette": null,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 76247000000,
+        "passifSurCapitaux": 19.381719936522092,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": 4200000000,
+        "margeNette": null,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 79588000000,
+        "passifSurCapitaux": 18.771133839272252,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": 6002000000,
+        "margeNette": null,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 79527000000,
+        "passifSurCapitaux": 18.4479987928628,
+        "croissanceCa": null
+      }
+    ],
+    "anomalies": [
+      {
+        "annee": 2021,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2022,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2023,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2024,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2025,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      }
+    ]
+  },
+  {
+    "slug": "engie",
+    "nom": "Engie",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0010208488",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 57866000000,
+        "resultatNet": 3661000000,
+        "margeNette": 6.326685791310959,
+        "freeCashFlow": 1323000000,
+        "currentRatio": 1.1357202243761775,
+        "capitauxPropres": 41980000000,
+        "passifSurCapitaux": 4.367627441638875,
+        "croissanceCa": 30.60533562045773
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 93865000000,
+        "resultatNet": 216000000,
+        "margeNette": 0.23011772226069357,
+        "freeCashFlow": 2207000000,
+        "currentRatio": 1.1086715434323615,
+        "capitauxPropres": 39285000000,
+        "passifSurCapitaux": 4.994399898179967,
+        "croissanceCa": 62.21097017246742
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 82565000000,
+        "resultatNet": 2208000000,
+        "margeNette": 2.6742566462786894,
+        "freeCashFlow": 5789000000,
+        "currentRatio": 0.994607179028503,
+        "capitauxPropres": 35724000000,
+        "passifSurCapitaux": 4.448438024857239,
+        "croissanceCa": -12.038566025675168
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 73812000000,
+        "resultatNet": 4106000000,
+        "margeNette": 5.562781119601149,
+        "freeCashFlow": 3759000000,
+        "currentRatio": 1.0888398002305033,
+        "capitauxPropres": 41458000000,
+        "passifSurCapitaux": 3.5719523373052247,
+        "croissanceCa": -10.601344395324897
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 71944000000,
+        "resultatNet": 3827000000,
+        "margeNette": 5.319415100633827,
+        "freeCashFlow": null,
+        "currentRatio": 1.0847854356306892,
+        "capitauxPropres": 40830000000,
+        "passifSurCapitaux": 3.1452118540289002,
+        "croissanceCa": -2.530753806969055
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "danone",
+    "nom": "Danone",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0000120644",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 24281000000,
+        "resultatNet": 1924000000,
+        "margeNette": 7.923891108273959,
+        "freeCashFlow": 2431000000,
+        "currentRatio": 1.0882830835890955,
+        "capitauxPropres": 17375000000,
+        "passifSurCapitaux": 1.6141007194244605,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 27661000000,
+        "resultatNet": 959000000,
+        "margeNette": 3.4669751635877226,
+        "freeCashFlow": 2091000000,
+        "currentRatio": 1.001896125309151,
+        "capitauxPropres": 17992000000,
+        "passifSurCapitaux": 1.5167296576256113,
+        "croissanceCa": 13.920349244265061
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 27619000000,
+        "resultatNet": 881000000,
+        "margeNette": 3.1898330859191137,
+        "freeCashFlow": 2595000000,
+        "currentRatio": 0.9237591188671148,
+        "capitauxPropres": 16222000000,
+        "passifSurCapitaux": 1.7423252373320182,
+        "croissanceCa": -0.15183832833230992
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 27376000000,
+        "resultatNet": 2021000000,
+        "margeNette": 7.382378725891292,
+        "freeCashFlow": 2908000000,
+        "currentRatio": 0.9311098164870376,
+        "capitauxPropres": 17853000000,
+        "passifSurCapitaux": 1.5369405702122894,
+        "croissanceCa": -0.8798291031536287
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 27283000000,
+        "resultatNet": 1825000000,
+        "margeNette": 6.689147087930213,
+        "freeCashFlow": 2724000000,
+        "currentRatio": 0.9046153846153846,
+        "capitauxPropres": 16970000000,
+        "passifSurCapitaux": 1.6559222156747202,
+        "croissanceCa": -0.33971361776738984
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "legrand",
+    "nom": "Legrand",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0010307819",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 6994200000,
+        "resultatNet": 904500000,
+        "margeNette": 12.932143776271769,
+        "freeCashFlow": 972800000,
+        "currentRatio": 1.9836864079171177,
+        "capitauxPropres": 5720300000,
+        "passifSurCapitaux": 1.4521091551142422,
+        "croissanceCa": 14.668415443888838
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 8339400000,
+        "resultatNet": 999500000,
+        "margeNette": 11.985274720003837,
+        "freeCashFlow": 1058600000,
+        "currentRatio": 2.0446732641532113,
+        "capitauxPropres": 6642800000,
+        "passifSurCapitaux": 1.170048774613115,
+        "croissanceCa": 19.23307883675045
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 8416900000,
+        "resultatNet": 1148500000,
+        "margeNette": 13.645166272618184,
+        "freeCashFlow": null,
+        "currentRatio": 1.984212802768166,
+        "capitauxPropres": 6734700000,
+        "passifSurCapitaux": 1.2037210269202785,
+        "croissanceCa": 0.9293234525265648
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 8648900000,
+        "resultatNet": 1166400000,
+        "margeNette": 13.486108059984506,
+        "freeCashFlow": null,
+        "currentRatio": 1.9261114346728792,
+        "capitauxPropres": 7548100000,
+        "passifSurCapitaux": 1.1296750175540864,
+        "croissanceCa": 2.7563592296451223
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 9480600000,
+        "resultatNet": 1244600000,
+        "margeNette": 13.127861105837182,
+        "freeCashFlow": null,
+        "currentRatio": 1.930936449051763,
+        "capitauxPropres": 7334000000,
+        "passifSurCapitaux": 1.3988001090809927,
+        "croissanceCa": 9.616251777682706
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "saint-gobain",
+    "nom": "Saint-Gobain",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0000125007",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 44160000000,
+        "resultatNet": 2521000000,
+        "margeNette": 5.7087862318840585,
+        "freeCashFlow": 2998000000,
+        "currentRatio": 1.355460244143847,
+        "capitauxPropres": 21126000000,
+        "passifSurCapitaux": 1.4417305689671496,
+        "croissanceCa": 15.820394460763755
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 51197000000,
+        "resultatNet": 3003000000,
+        "margeNette": 5.865578061214524,
+        "freeCashFlow": 3822000000,
+        "currentRatio": 1.2354431837816047,
+        "capitauxPropres": 23154000000,
+        "passifSurCapitaux": 1.3916817828452968,
+        "croissanceCa": 15.935235507246382
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 47944000000,
+        "resultatNet": 2669000000,
+        "margeNette": 5.566911396629401,
+        "freeCashFlow": 4064000000,
+        "currentRatio": 1.3408912741964663,
+        "capitauxPropres": 23758000000,
+        "passifSurCapitaux": 1.4117770856132672,
+        "croissanceCa": -6.353887923120494
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 46571000000,
+        "resultatNet": 2844000000,
+        "margeNette": 6.106804663846599,
+        "freeCashFlow": 3486000000,
+        "currentRatio": 1.345002108814846,
+        "capitauxPropres": 25648000000,
+        "passifSurCapitaux": 1.4063474734872115,
+        "croissanceCa": -2.86375771733689
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 46483000000,
+        "resultatNet": 2883000000,
+        "margeNette": 6.202267495643569,
+        "freeCashFlow": 3464000000,
+        "currentRatio": 1.2681073379244836,
+        "capitauxPropres": 25109000000,
+        "passifSurCapitaux": 1.4228762595085427,
+        "croissanceCa": -0.18895879409933647
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "orange",
+    "nom": "Orange",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0000133308",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 42522000000,
+        "resultatNet": 233000000,
+        "margeNette": 0.5479516485583933,
+        "freeCashFlow": null,
+        "currentRatio": 0.947133010705382,
+        "capitauxPropres": 35361000000,
+        "passifSurCapitaux": 2.056220129521224,
+        "croissanceCa": 0.5961674946770801
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 39127000000,
+        "resultatNet": 2146000000,
+        "margeNette": 5.484703657321031,
+        "freeCashFlow": null,
+        "currentRatio": 0.9171885158950142,
+        "capitauxPropres": 34956000000,
+        "passifSurCapitaux": 2.1368005492619293,
+        "croissanceCa": -7.984102347020361
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 39678000000,
+        "resultatNet": 2440000000,
+        "margeNette": 6.1495035032007666,
+        "freeCashFlow": null,
+        "currentRatio": 0.8268688986437791,
+        "capitauxPropres": 35098000000,
+        "passifSurCapitaux": 2.135563279958972,
+        "croissanceCa": 1.4082347228256742
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 40260000000,
+        "resultatNet": 2350000000,
+        "margeNette": 5.837059115747641,
+        "freeCashFlow": null,
+        "currentRatio": 0.920703740862835,
+        "capitauxPropres": 35162000000,
+        "passifSurCapitaux": 1.9541550537512087,
+        "croissanceCa": 1.4668078028126308
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 40396000000,
+        "resultatNet": 538000000,
+        "margeNette": 1.331815031191207,
+        "freeCashFlow": null,
+        "currentRatio": 1.1141182820572133,
+        "capitauxPropres": 33154000000,
+        "passifSurCapitaux": 2.2398805573988056,
+        "croissanceCa": 0.3378042722304908
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "michelin",
+    "nom": "Michelin",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR001400AJ45",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 23795000000,
+        "resultatNet": 1844000000,
+        "margeNette": 7.749527211599075,
+        "freeCashFlow": 1427000000,
+        "currentRatio": 1.684804696319711,
+        "capitauxPropres": 14971000000,
+        "passifSurCapitaux": 1.3073942956382338,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 28590000000,
+        "resultatNet": 2001000000,
+        "margeNette": 6.998950682056663,
+        "freeCashFlow": -110000000,
+        "currentRatio": 1.667846868776278,
+        "capitauxPropres": 17116000000,
+        "passifSurCapitaux": 1.0650853003038092,
+        "croissanceCa": 20.151292288295863
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 28343000000,
+        "resultatNet": 1983000000,
+        "margeNette": 6.996436509896624,
+        "freeCashFlow": 3019000000,
+        "currentRatio": 1.76510847107438,
+        "capitauxPropres": 17958000000,
+        "passifSurCapitaux": 0.9598507628911905,
+        "croissanceCa": -0.8639384400139893
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 27193000000,
+        "resultatNet": 1884000000,
+        "margeNette": 6.9282535946751,
+        "freeCashFlow": 2086000000,
+        "currentRatio": 1.7610792192881746,
+        "capitauxPropres": 18634000000,
+        "passifSurCapitaux": 1.0045078888054095,
+        "croissanceCa": -4.057439226616799
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 25992000000,
+        "resultatNet": 1665000000,
+        "margeNette": 6.405817174515235,
+        "freeCashFlow": 1802000000,
+        "currentRatio": 1.9020391843262694,
+        "capitauxPropres": 18076000000,
+        "passifSurCapitaux": 0.9372648816109759,
+        "croissanceCa": -4.41657779575626
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "publicis",
+    "nom": "Publicis Groupe",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0000130577",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 11738000000,
+        "resultatNet": 1027000000,
+        "margeNette": 8.749361049582552,
+        "freeCashFlow": null,
+        "currentRatio": 0.9396499698249849,
+        "capitauxPropres": 8555000000,
+        "passifSurCapitaux": 2.839392168322618,
+        "croissanceCa": 8.806080830552476
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 14196000000,
+        "resultatNet": 1222000000,
+        "margeNette": 8.608058608058608,
+        "freeCashFlow": null,
+        "currentRatio": 0.9371229584579921,
+        "capitauxPropres": 9600000000,
+        "passifSurCapitaux": 2.739375,
+        "croissanceCa": 20.940535014482876
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 14802000000,
+        "resultatNet": 1312000000,
+        "margeNette": 8.863667072017295,
+        "freeCashFlow": null,
+        "currentRatio": 0.9413704653719311,
+        "capitauxPropres": 9748000000,
+        "passifSurCapitaux": 2.766516208453016,
+        "croissanceCa": 4.268808114961953
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 16030000000,
+        "resultatNet": 1660000000,
+        "margeNette": 10.355583281347473,
+        "freeCashFlow": null,
+        "currentRatio": 0.9120915574722176,
+        "capitauxPropres": 11036000000,
+        "passifSurCapitaux": 2.61127220007249,
+        "croissanceCa": 8.296176192406435
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 17399000000,
+        "resultatNet": 1653000000,
+        "margeNette": 9.500546008391286,
+        "freeCashFlow": null,
+        "currentRatio": 0.9655129117314695,
+        "capitauxPropres": 10424000000,
+        "passifSurCapitaux": 2.8382578664620106,
+        "croissanceCa": 8.540237055520894
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "thales",
+    "nom": "Thales",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0000121329",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2020,
+        "dateFin": "2020-12-31",
+        "accession": null,
+        "chiffreAffaires": 15371000000,
+        "resultatNet": 483400000,
+        "margeNette": 3.144883221651161,
+        "freeCashFlow": 776000000,
+        "currentRatio": 1.0146020249538592,
+        "capitauxPropres": 5338900000,
+        "passifSurCapitaux": 4.956245668583416,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 16192000000,
+        "resultatNet": 1088800000,
+        "margeNette": 6.724308300395257,
+        "freeCashFlow": 2255900000,
+        "currentRatio": 1.061164698215738,
+        "capitauxPropres": 6718700000,
+        "passifSurCapitaux": 3.887106136603807,
+        "croissanceCa": 5.341226985882508
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 17568800000,
+        "resultatNet": 1120600000,
+        "margeNette": 6.378352534037612,
+        "freeCashFlow": 2490800000,
+        "currentRatio": 1.013060079257181,
+        "capitauxPropres": 7381500000,
+        "passifSurCapitaux": 3.6630766104450316,
+        "croissanceCa": 8.50296442687748
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 18428400000,
+        "resultatNet": 1023400000,
+        "margeNette": 5.553384992728614,
+        "freeCashFlow": 970800000,
+        "currentRatio": 0.8940163883671489,
+        "capitauxPropres": 6969000000,
+        "passifSurCapitaux": 4.56546132874157,
+        "croissanceCa": 4.89276444606348
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 20576600000,
+        "resultatNet": 1419500000,
+        "margeNette": 6.898612987568403,
+        "freeCashFlow": 2014700000,
+        "currentRatio": 0.8300132129229402,
+        "capitauxPropres": 7558100000,
+        "passifSurCapitaux": 4.2909858297720325,
+        "croissanceCa": 11.657007662086771
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "veolia",
+    "nom": "Veolia",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0000124141",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 28508100000,
+        "resultatNet": 404300000,
+        "margeNette": 1.4181934257281263,
+        "freeCashFlow": null,
+        "currentRatio": 0.9843553838725253,
+        "capitauxPropres": 12770000000,
+        "passifSurCapitaux": 3.1564056382145655,
+        "croissanceCa": 9.60480432450721
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 42885000000,
+        "resultatNet": 716000000,
+        "margeNette": 1.6695814387314913,
+        "freeCashFlow": null,
+        "currentRatio": 0.9832214765100671,
+        "capitauxPropres": 14867000000,
+        "passifSurCapitaux": 3.930651779108092,
+        "croissanceCa": 50.43093015669231
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 45351000000,
+        "resultatNet": 937000000,
+        "margeNette": 2.0661065908138743,
+        "freeCashFlow": null,
+        "currentRatio": 0.929466249083761,
+        "capitauxPropres": 14702000000,
+        "passifSurCapitaux": 3.935791048836893,
+        "croissanceCa": 5.7502623294858335
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 44692000000,
+        "resultatNet": 1098000000,
+        "margeNette": 2.456815537456368,
+        "freeCashFlow": null,
+        "currentRatio": 0.9067166612324747,
+        "capitauxPropres": 15306000000,
+        "passifSurCapitaux": 3.7666928002090683,
+        "croissanceCa": -1.4531101850014383
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 44396000000,
+        "resultatNet": 1217000000,
+        "margeNette": 2.7412379493648076,
+        "freeCashFlow": null,
+        "currentRatio": 0.8610140151136856,
+        "capitauxPropres": 13264000000,
+        "passifSurCapitaux": 4.328030759951749,
+        "croissanceCa": -0.6623109281303163
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "kering",
+    "nom": "Kering",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0000121485",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 17645000000,
+        "resultatNet": 3176000000,
+        "margeNette": 17.99943326721451,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 13715000000,
+        "passifSurCapitaux": 1.2652570178636529,
+        "croissanceCa": 34.69260011297537
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 20351000000,
+        "resultatNet": 3614000000,
+        "margeNette": 17.758341113458798,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 14783000000,
+        "passifSurCapitaux": 1.295948048434012,
+        "croissanceCa": 15.335789175403791
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 19566000000,
+        "resultatNet": 2983000000,
+        "margeNette": 15.245834611060003,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 16010000000,
+        "passifSurCapitaux": 1.5838226108682074,
+        "croissanceCa": -3.857304309370546
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 16874000000,
+        "resultatNet": 1133000000,
+        "margeNette": 6.7144719687092564,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 15730000000,
+        "passifSurCapitaux": 1.7556261919898284,
+        "croissanceCa": -13.758560768680361
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 14675000000,
+        "resultatNet": 72000000,
+        "margeNette": 0.4906303236797274,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 15515000000,
+        "passifSurCapitaux": 1.654334514985498,
+        "croissanceCa": -13.031883370866426
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "capgemini",
+    "nom": "Capgemini",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0000125338",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 18160000000,
+        "resultatNet": 1157000000,
+        "margeNette": 6.37114537444934,
+        "freeCashFlow": 2315000000,
+        "currentRatio": 1.38085008439466,
+        "capitauxPropres": 8479000000,
+        "passifSurCapitaux": 1.834414435664583,
+        "croissanceCa": 14.588591620393743
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 21995000000,
+        "resultatNet": 1547000000,
+        "margeNette": 7.033416685610367,
+        "freeCashFlow": 2227000000,
+        "currentRatio": 1.2823310601363918,
+        "capitauxPropres": 9743000000,
+        "passifSurCapitaux": 1.6151082828697527,
+        "croissanceCa": 21.11784140969164
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 22522000000,
+        "resultatNet": 1663000000,
+        "margeNette": 7.383891306278306,
+        "freeCashFlow": 2266000000,
+        "currentRatio": 1.3441854048834323,
+        "capitauxPropres": 10473000000,
+        "passifSurCapitaux": 1.3584455265921895,
+        "croissanceCa": 2.3959990907024276
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 22096000000,
+        "resultatNet": 1671000000,
+        "margeNette": 7.562454742939899,
+        "freeCashFlow": 2211000000,
+        "currentRatio": 1.2074198988195615,
+        "capitauxPropres": 11797000000,
+        "passifSurCapitaux": 1.1751292701534288,
+        "croissanceCa": -1.8914838824260705
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 22465000000,
+        "resultatNet": 1601000000,
+        "margeNette": 7.126641442243489,
+        "freeCashFlow": 2195000000,
+        "currentRatio": 1.2089115213239974,
+        "capitauxPropres": 11672000000,
+        "passifSurCapitaux": 1.4897189856065798,
+        "croissanceCa": 1.6699855177407574
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "credit-agricole",
+    "nom": "Crédit Agricole",
+    "pays": "FR",
+    "financier": true,
+    "cik": "FR0000045072",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": 5844000000,
+        "margeNette": null,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 75818000000,
+        "passifSurCapitaux": 26.35438814001952,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": 5437000000,
+        "margeNette": null,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 75775000000,
+        "passifSurCapitaux": 27.216245463543384,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": 6348000000,
+        "margeNette": null,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 79919000000,
+        "passifSurCapitaux": 26.395212652810972,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": 7087000000,
+        "margeNette": null,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 83311000000,
+        "passifSurCapitaux": 26.724814250219058,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": 7074000000,
+        "margeNette": null,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 85864000000,
+        "passifSurCapitaux": 26.65194959470791,
+        "croissanceCa": null
+      }
+    ],
+    "anomalies": [
+      {
+        "annee": 2021,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2022,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2023,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2024,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2025,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      }
+    ]
+  },
+  {
+    "slug": "dassault-systemes",
+    "nom": "Dassault Systèmes",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0014003TT8",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 4860100000,
+        "resultatNet": 773700000,
+        "margeNette": 15.91942552622374,
+        "freeCashFlow": 1509400000,
+        "currentRatio": 1.3598247990087313,
+        "capitauxPropres": 6211000000,
+        "passifSurCapitaux": 1.289277089035582,
+        "croissanceCa": 9.16176272404654
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 5665300000,
+        "resultatNet": 931500000,
+        "margeNette": 16.44220076606711,
+        "freeCashFlow": 1392900000,
+        "currentRatio": 1.681464769177369,
+        "capitauxPropres": 7324800000,
+        "passifSurCapitaux": 0.9469610091743119,
+        "croissanceCa": 16.567560338264652
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 5951400000,
+        "resultatNet": 1050900000,
+        "margeNette": 17.658030043351143,
+        "freeCashFlow": 1419900000,
+        "currentRatio": 1.623167649536647,
+        "capitauxPropres": 7846100000,
+        "passifSurCapitaux": 0.8636647506404456,
+        "croissanceCa": 5.050041480592382
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 6213600000,
+        "resultatNet": 1200200000,
+        "margeNette": 19.315694605381744,
+        "freeCashFlow": 1466400000,
+        "currentRatio": 1.8650007099247479,
+        "capitauxPropres": 9080700000,
+        "passifSurCapitaux": 0.7119715440439613,
+        "croissanceCa": 4.405686057062197
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 6235800000,
+        "resultatNet": 1196000000,
+        "margeNette": 19.179575996664422,
+        "freeCashFlow": 1469300000,
+        "currentRatio": 1.6044026198188825,
+        "capitauxPropres": 8797900000,
+        "passifSurCapitaux": 0.711703929346776,
+        "croissanceCa": 0.35728080339898494
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "pernod-ricard",
+    "nom": "Pernod Ricard",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0000120693",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2022,
+        "dateFin": "2022-06-30",
+        "accession": null,
+        "chiffreAffaires": 10701000000,
+        "resultatNet": 1996000000,
+        "margeNette": 18.652462386692832,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 16253000000,
+        "passifSurCapitaux": 1.2157140220267029,
+        "croissanceCa": 21.271532184950125
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-06-30",
+        "accession": null,
+        "chiffreAffaires": 12137000000,
+        "resultatNet": 2262000000,
+        "margeNette": 18.63722501441872,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 16715000000,
+        "passifSurCapitaux": 1.2540233323362249,
+        "croissanceCa": 13.419306606859172
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-06-30",
+        "accession": null,
+        "chiffreAffaires": 11598000000,
+        "resultatNet": 1476000000,
+        "margeNette": 12.726332126228659,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 16797000000,
+        "passifSurCapitaux": 1.332857057807942,
+        "croissanceCa": -4.440965642250971
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-06-30",
+        "accession": null,
+        "chiffreAffaires": 10959000000,
+        "resultatNet": 1626000000,
+        "margeNette": 14.837120175198468,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 16226000000,
+        "passifSurCapitaux": 1.2852212498459263,
+        "croissanceCa": -5.509570615623383
+      },
+      {
+        "annee": 2026,
+        "dateFin": "2026-06-30",
+        "accession": null,
+        "chiffreAffaires": 9404000000,
+        "resultatNet": 1203000000,
+        "margeNette": 12.792428753721822,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 16540000000,
+        "passifSurCapitaux": 1.2549576783555019,
+        "croissanceCa": -14.189250844055113
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "carrefour",
+    "nom": "Carrefour",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0000120172",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 70462000000,
+        "resultatNet": 1072000000,
+        "margeNette": 1.5213874144929183,
+        "freeCashFlow": 2076000000,
+        "currentRatio": 0.8029345372460497,
+        "capitauxPropres": 11830000000,
+        "passifSurCapitaux": 3.029416737109045,
+        "croissanceCa": -0.3634101160932657
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 81385000000,
+        "resultatNet": 1348000000,
+        "margeNette": 1.6563248755913251,
+        "freeCashFlow": 2337000000,
+        "currentRatio": 0.889545471438659,
+        "capitauxPropres": 13186000000,
+        "passifSurCapitaux": 3.2892461701804945,
+        "croissanceCa": 15.501972694501998
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 83270000000,
+        "resultatNet": 1659000000,
+        "margeNette": 1.9923141587606579,
+        "freeCashFlow": 2800000000,
+        "currentRatio": 0.9258469556977019,
+        "capitauxPropres": 13387000000,
+        "passifSurCapitaux": 3.1959363561664302,
+        "croissanceCa": 2.316151624992324
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 83454000000,
+        "resultatNet": 723000000,
+        "margeNette": 0.8663455316701416,
+        "freeCashFlow": 2428000000,
+        "currentRatio": 0.8770953837085068,
+        "capitauxPropres": 12484000000,
+        "passifSurCapitaux": 3.5949214995193848,
+        "croissanceCa": 0.22096793563108896
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 84025000000,
+        "resultatNet": 319000000,
+        "margeNette": 0.3796489140136864,
+        "freeCashFlow": null,
+        "currentRatio": 0.8746071893921974,
+        "capitauxPropres": 11669000000,
+        "passifSurCapitaux": 3.73159653783529,
+        "croissanceCa": 0.6842092649842924
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "unibail-rodamco-westfield",
+    "nom": "Unibail-Rodamco-Westfield",
+    "pays": "FR",
+    "financier": true,
+    "cik": "FR0013326246",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": -972100000,
+        "margeNette": null,
+        "freeCashFlow": null,
+        "currentRatio": 1.0482601607735118,
+        "capitauxPropres": 22373700000,
+        "passifSurCapitaux": 1.45464094003227,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": 178200000,
+        "margeNette": null,
+        "freeCashFlow": 1531400000,
+        "currentRatio": 1.6604595732002532,
+        "capitauxPropres": 22948200000,
+        "passifSurCapitaux": 1.3808403273459355,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": -1629100000,
+        "margeNette": null,
+        "freeCashFlow": 875500000,
+        "currentRatio": 1.8130098251283522,
+        "capitauxPropres": 20767300000,
+        "passifSurCapitaux": 1.5799261338739268,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": 146200000,
+        "margeNette": null,
+        "freeCashFlow": 881900000,
+        "currentRatio": 1.3763309950335285,
+        "capitauxPropres": 21037700000,
+        "passifSurCapitaux": 1.545221198134777,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": null,
+        "resultatNet": 1268200000,
+        "margeNette": null,
+        "freeCashFlow": 1151600000,
+        "currentRatio": 1.2700457000415455,
+        "capitauxPropres": 21696900000,
+        "passifSurCapitaux": 1.2899123837967637,
+        "croissanceCa": null
+      }
+    ],
+    "anomalies": [
+      {
+        "annee": 2021,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2022,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2023,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2024,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      },
+      {
+        "annee": 2025,
+        "controle": "donnee_manquante",
+        "detail": "chiffre_affaires"
+      }
+    ]
+  },
+  {
+    "slug": "bureau-veritas",
+    "nom": "Bureau Veritas",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0006174348",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 4981100000,
+        "resultatNet": 420900000,
+        "margeNette": 8.449940776133785,
+        "freeCashFlow": null,
+        "currentRatio": 1.7376582278481012,
+        "capitauxPropres": 1707100000,
+        "passifSurCapitaux": 2.955655790521938,
+        "croissanceCa": 8.26124755487938
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 5650600000,
+        "resultatNet": 466700000,
+        "margeNette": 8.259299897356033,
+        "freeCashFlow": null,
+        "currentRatio": 1.5116435477091215,
+        "capitauxPropres": 1928000000,
+        "passifSurCapitaux": 2.6925311203319504,
+        "croissanceCa": 13.440806247615988
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 5867800000,
+        "resultatNet": 503700000,
+        "margeNette": 8.584137155322267,
+        "freeCashFlow": null,
+        "currentRatio": 1.6715605146548502,
+        "capitauxPropres": 1993800000,
+        "passifSurCapitaux": 2.3325308456214264,
+        "croissanceCa": 3.8438395922556934
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 6240900000,
+        "resultatNet": 569400000,
+        "margeNette": 9.123684084026342,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 2035800000,
+        "passifSurCapitaux": 2.534188034188034,
+        "croissanceCa": 6.358430757694533
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 6466400000,
+        "resultatNet": 588000000,
+        "margeNette": 9.093158480762094,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 1753200000,
+        "passifSurCapitaux": 3.0288615103810175,
+        "croissanceCa": 3.6132609078818767
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "bouygues",
+    "nom": "Bouygues",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0000120503",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 37589000000,
+        "resultatNet": 1125000000,
+        "margeNette": 2.992896858123387,
+        "freeCashFlow": null,
+        "currentRatio": 1.0359111030806758,
+        "capitauxPropres": 12789000000,
+        "passifSurCapitaux": 2.4906560325279536,
+        "croissanceCa": 8.344382313944765
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 44322000000,
+        "resultatNet": 973000000,
+        "margeNette": 2.1952980461170526,
+        "freeCashFlow": null,
+        "currentRatio": 0.9848246816191463,
+        "capitauxPropres": 13932000000,
+        "passifSurCapitaux": 3.3493396497272467,
+        "croissanceCa": 17.912155151773135
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 56017000000,
+        "resultatNet": 1040000000,
+        "margeNette": 1.8565792527268508,
+        "freeCashFlow": null,
+        "currentRatio": 0.9538821359159337,
+        "capitauxPropres": 14112000000,
+        "passifSurCapitaux": 3.304563492063492,
+        "croissanceCa": 26.386444655024597
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 56752000000,
+        "resultatNet": 1058000000,
+        "margeNette": 1.8642514801240486,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 14512000000,
+        "passifSurCapitaux": 3.3470231532524806,
+        "croissanceCa": 1.3121016834175325
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 56877000000,
+        "resultatNet": 1138000000,
+        "margeNette": 2.000808762768782,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 14851000000,
+        "passifSurCapitaux": 3.317487037909905,
+        "croissanceCa": 0.22025655483506323
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "accor",
+    "nom": "Accor",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0000120404",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 2204000000,
+        "resultatNet": 85000000,
+        "margeNette": 3.856624319419238,
+        "freeCashFlow": null,
+        "currentRatio": null,
+        "capitauxPropres": 4586000000,
+        "passifSurCapitaux": 1.3482337549062364,
+        "croissanceCa": 35.965453423812455
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 4224000000,
+        "resultatNet": 402000000,
+        "margeNette": 9.517045454545455,
+        "freeCashFlow": null,
+        "currentRatio": 1.2273972602739727,
+        "capitauxPropres": 5456000000,
+        "passifSurCapitaux": 1.1468108504398826,
+        "croissanceCa": 91.65154264972777
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 5056000000,
+        "resultatNet": 633000000,
+        "margeNette": 12.519778481012658,
+        "freeCashFlow": 415000000,
+        "currentRatio": 0.9830328738069989,
+        "capitauxPropres": 5311000000,
+        "passifSurCapitaux": 1.1214460553568066,
+        "croissanceCa": 19.696969696969703
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 5606000000,
+        "resultatNet": 610000000,
+        "margeNette": 10.88119871566179,
+        "freeCashFlow": 440000000,
+        "currentRatio": 1.0535650940049663,
+        "capitauxPropres": 5469000000,
+        "passifSurCapitaux": 1.2046077893582008,
+        "croissanceCa": 10.878164556962023
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 5639000000,
+        "resultatNet": 449000000,
+        "margeNette": 7.96240468168115,
+        "freeCashFlow": null,
+        "currentRatio": 1.0476018752253877,
+        "capitauxPropres": 4717000000,
+        "passifSurCapitaux": 1.4897180411278355,
+        "croissanceCa": 0.5886550124866163
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "eiffage",
+    "nom": "Eiffage",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0000130452",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 19197000000,
+        "resultatNet": 753000000,
+        "margeNette": 3.922487888732615,
+        "freeCashFlow": null,
+        "currentRatio": 1.0474114009355426,
+        "capitauxPropres": 6641000000,
+        "passifSurCapitaux": 4.0739346483963255,
+        "croissanceCa": null
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 20867000000,
+        "resultatNet": 896000000,
+        "margeNette": 4.293861120429386,
+        "freeCashFlow": null,
+        "currentRatio": 0.9715983691520973,
+        "capitauxPropres": 7424000000,
+        "passifSurCapitaux": 3.8755387931034484,
+        "croissanceCa": 8.699275928530504
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 22369000000,
+        "resultatNet": 1013000000,
+        "margeNette": 4.528588671822612,
+        "freeCashFlow": null,
+        "currentRatio": 1.0045011252813203,
+        "capitauxPropres": 7941000000,
+        "passifSurCapitaux": 3.7632539982369977,
+        "croissanceCa": 7.197968083576933
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 24013000000,
+        "resultatNet": 1039000000,
+        "margeNette": 4.326822970890768,
+        "freeCashFlow": null,
+        "currentRatio": 0.962843200658475,
+        "capitauxPropres": 8073000000,
+        "passifSurCapitaux": 3.992320079276601,
+        "croissanceCa": 7.349456837587742
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 26119000000,
+        "resultatNet": 1022000000,
+        "margeNette": 3.9128603698457063,
+        "freeCashFlow": null,
+        "currentRatio": 0.9542042042042042,
+        "capitauxPropres": 8890000000,
+        "passifSurCapitaux": 3.6044994375703037,
+        "croissanceCa": 8.770249448215539
+      }
+    ],
+    "anomalies": []
+  },
+  {
+    "slug": "renault",
+    "nom": "Renault",
+    "pays": "FR",
+    "financier": false,
+    "cik": "FR0000131906",
+    "devise": "EUR",
+    "exercices": [
+      {
+        "annee": 2021,
+        "dateFin": "2021-12-31",
+        "accession": null,
+        "chiffreAffaires": 41659000000,
+        "resultatNet": 888000000,
+        "margeNette": 2.131592212967186,
+        "freeCashFlow": -277000000,
+        "currentRatio": 1.0749944266924278,
+        "capitauxPropres": 27894000000,
+        "passifSurCapitaux": 3.077579407757941,
+        "croissanceCa": -4.174909141095828
+      },
+      {
+        "annee": 2022,
+        "dateFin": "2022-12-31",
+        "accession": null,
+        "chiffreAffaires": 46328000000,
+        "resultatNet": -354000000,
+        "margeNette": -0.7641167328613365,
+        "freeCashFlow": null,
+        "currentRatio": 1.1193100143747006,
+        "capitauxPropres": 29690000000,
+        "passifSurCapitaux": 2.9842371168743687,
+        "croissanceCa": 11.207662209846614
+      },
+      {
+        "annee": 2023,
+        "dateFin": "2023-12-31",
+        "accession": null,
+        "chiffreAffaires": 52376000000,
+        "resultatNet": 2198000000,
+        "margeNette": 4.19657858561173,
+        "freeCashFlow": null,
+        "currentRatio": 1.10778489215095,
+        "capitauxPropres": 30634000000,
+        "passifSurCapitaux": 2.979663119409806,
+        "croissanceCa": 13.054740113969942
+      },
+      {
+        "annee": 2024,
+        "dateFin": "2024-12-31",
+        "accession": null,
+        "chiffreAffaires": 56232000000,
+        "resultatNet": 752000000,
+        "margeNette": 1.3373168302745768,
+        "freeCashFlow": 4111000000,
+        "currentRatio": 1.0451073958104657,
+        "capitauxPropres": 31102000000,
+        "passifSurCapitaux": 3.159410970355604,
+        "croissanceCa": 7.362150603329765
+      },
+      {
+        "annee": 2025,
+        "dateFin": "2025-12-31",
+        "accession": null,
+        "chiffreAffaires": 57922000000,
+        "resultatNet": -10931000000,
+        "margeNette": -18.871931217844686,
+        "freeCashFlow": -705000000,
+        "currentRatio": 1.0253184587388242,
+        "capitauxPropres": 22296000000,
+        "passifSurCapitaux": 4.427430929314675,
+        "croissanceCa": 3.0054061744202665
       }
     ],
     "anomalies": []

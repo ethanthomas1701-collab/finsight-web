@@ -8,10 +8,12 @@ import { ENTREPRISES } from "@/lib/entreprises";
 const BOUTON = "inline-flex min-h-11 items-center justify-center rounded-xs px-5 font-semibold";
 
 const ETAPES = [
-  { titre: "Choisir une entreprise", texte: "Cherchez-la par son nom ou parcourez les huit entreprises en accès libre." },
+  { titre: "Choisir une entreprise", texte: `Cherchez-la par son nom ou parcourez les ${ENTREPRISES.length} entreprises couvertes.` },
   { titre: "Lire les chiffres et les signaux", texte: "Chiffre d'affaires, marge, trésorerie, liquidité : sur cinq exercices, avec sept signaux de risque expliqués." },
   { titre: "Vérifier à la source", texte: "Chaque année renvoie au rapport officiel. Les anomalies sont signalées, jamais masquées." },
 ];
+
+const A_LA_UNE = ["apple", "microsoft", "amazon", "alphabet", "lvmh", "hermes", "loreal", "schneider-electric"];
 
 const GARANTIES = [
   { titre: "Des sources officielles", texte: "Rapports annuels déposés à la SEC pour les États-Unis et à l'AMF pour la France." },
@@ -21,7 +23,7 @@ const GARANTIES = [
 
 export default function Accueil() {
   const apercu = donneesApercu(ENTREPRISES.find((f) => f.slug === "hermes") ?? ENTREPRISES[0]);
-  const cartes = [...ENTREPRISES].sort((a, b) => a.nom.localeCompare(b.nom, "fr")).map(resumer);
+  const cartes = [...ENTREPRISES].filter((f) => A_LA_UNE.includes(f.slug)).sort((a, b) => a.nom.localeCompare(b.nom, "fr")).map(resumer);
 
   return (
     <main className="mx-auto flex w-full max-w-5xl flex-col gap-14 px-4 py-8 sm:py-12">
@@ -41,11 +43,11 @@ export default function Accueil() {
         <ApercuFiche apercu={apercu} />
       </section>
 
-      <section aria-labelledby="les-huit" className="flex flex-col gap-4">
+      <section aria-labelledby="a-la-une" className="flex flex-col gap-4">
         <div className="flex flex-wrap items-baseline justify-between gap-2">
-          <h2 id="les-huit" className="text-2xl font-bold">Les 8 entreprises en accès libre</h2>
+          <h2 id="a-la-une" className="text-2xl font-bold">Quelques entreprises à découvrir</h2>
           <Link href="/entreprises" className="text-sm font-semibold text-c2 underline underline-offset-4">
-            Voir la liste
+            Voir les {ENTREPRISES.length} entreprises
           </Link>
         </div>
         <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">

@@ -39,6 +39,6 @@ test("donnée absente : « — », jamais zéro", () => {
 test("aucune chaîne rassurante sur aucune des entreprises", () => {
   for (const f of fiches) {
     const texte = JSON.stringify(resumer(f)).toLowerCase();
-    expect(texte).not.toMatch(/aucun risque|sans risque|\bsain/);
+    expect(texte).not.toMatch(/aucun risque|sans risque|\bsaine?s?\b/);
   }
 });

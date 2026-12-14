@@ -1,4 +1,4 @@
-// Copie les données publiques des entreprises du forfait Découverte (CSV du pipeline) vers src/data.
+// Copie les données publiques des entreprises suivies (CSV du pipeline) vers src/data.
 // Lancement : node scripts/importer-donnees.mjs ../finsight-ai/donnees_publiques
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -14,8 +14,40 @@ const ENTREPRISES = {
   FR0000052292: { slug: "hermes", nom: "Hermès", pays: "FR" },
   FR0000120321: { slug: "loreal", nom: "L'Oréal", pays: "FR" },
   FR0000121972: { slug: "schneider-electric", nom: "Schneider Electric", pays: "FR" },
+  1045810: { slug: "nvidia", nom: "NVIDIA", pays: "US" },
+  1326801: { slug: "meta", nom: "Meta Platforms", pays: "US" },
+  FR0000120271: { slug: "totalenergies", nom: "TotalEnergies", pays: "FR" },
+  FR0000120073: { slug: "air-liquide", nom: "Air Liquide", pays: "FR" },
+  FR0000073272: { slug: "safran", nom: "Safran", pays: "FR" },
+  FR0000131104: { slug: "bnp-paribas", nom: "BNP Paribas", pays: "FR", financier: true },
+  FR0000120578: { slug: "sanofi", nom: "Sanofi", pays: "FR" },
+  FR0000120628: { slug: "axa", nom: "AXA", pays: "FR", financier: true },
+  FR0000125486: { slug: "vinci", nom: "Vinci", pays: "FR" },
+  FR0000121667: { slug: "essilorluxottica", nom: "EssilorLuxottica", pays: "FR" },
+  FR0000130809: { slug: "societe-generale", nom: "Société Générale", pays: "FR", financier: true },
+  FR0010208488: { slug: "engie", nom: "Engie", pays: "FR" },
+  FR0000120644: { slug: "danone", nom: "Danone", pays: "FR" },
+  FR0010307819: { slug: "legrand", nom: "Legrand", pays: "FR" },
+  FR0000125007: { slug: "saint-gobain", nom: "Saint-Gobain", pays: "FR" },
+  FR0000133308: { slug: "orange", nom: "Orange", pays: "FR" },
+  FR001400AJ45: { slug: "michelin", nom: "Michelin", pays: "FR" },
+  FR0000130577: { slug: "publicis", nom: "Publicis Groupe", pays: "FR" },
+  FR0000121329: { slug: "thales", nom: "Thales", pays: "FR" },
+  FR0000124141: { slug: "veolia", nom: "Veolia", pays: "FR" },
+  FR0000121485: { slug: "kering", nom: "Kering", pays: "FR" },
+  FR0000125338: { slug: "capgemini", nom: "Capgemini", pays: "FR" },
+  FR0000045072: { slug: "credit-agricole", nom: "Crédit Agricole", pays: "FR", financier: true },
+  FR0014003TT8: { slug: "dassault-systemes", nom: "Dassault Systèmes", pays: "FR" },
+  FR0000120693: { slug: "pernod-ricard", nom: "Pernod Ricard", pays: "FR" },
+  FR0000120172: { slug: "carrefour", nom: "Carrefour", pays: "FR" },
+  FR0013326246: { slug: "unibail-rodamco-westfield", nom: "Unibail-Rodamco-Westfield", pays: "FR", financier: true },
+  FR0006174348: { slug: "bureau-veritas", nom: "Bureau Veritas", pays: "FR" },
+  FR0000120503: { slug: "bouygues", nom: "Bouygues", pays: "FR" },
+  FR0000120404: { slug: "accor", nom: "Accor", pays: "FR" },
+  FR0000130452: { slug: "eiffage", nom: "Eiffage", pays: "FR" },
+  FR0000131906: { slug: "renault", nom: "Renault", pays: "FR" },
 };
-const NB_EXERCICES = 5; // forfait Découverte
+const NB_EXERCICES = 5;
 
 /** @param {string} texte @returns {Record<string, string>[]} */
 export function lireCsv(texte) {
@@ -79,8 +111,8 @@ export function construireFiche(indicateurs, anomalies, cik) {
 
   return {
     ...entreprise,
-    // Banques et assurances : leurs ratios trompent (aucune dans les 8 entreprises gratuites).
-    financier: false,
+    // Banques et assurances : leurs ratios trompent, les signaux de risque sont désactivés.
+    financier: entreprise.financier ?? false,
     cik,
     devise: lignes[lignes.length - 1].devise,
     exercices,

@@ -80,7 +80,7 @@ export function Recherche({ cibles }: { cibles: Cible[] }) {
         >
           {resultats.length === 0 ? (
             <p role="status" className="p-3 text-sm text-doux">
-              Aucune entreprise ne correspond. Nous couvrons 8 entreprises en accès libre.
+              Aucune entreprise ne correspond. Nous couvrons les entreprises de la liste.
             </p>
           ) : (
             <ul role="listbox" aria-label="Entreprises">
