@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import cours from "@/data/cours.json";
 import resumes from "@/data/resumes.json";
+import { CoursBoursier } from "@/components/CoursBoursier";
 import { Resume } from "@/components/Resume";
 import { Signaux } from "@/components/Signaux";
 import { SommaireFiche } from "@/components/SommaireFiche";
+import type { Cours } from "@/lib/cours";
 import { ENTREPRISES, NOM_PAYS } from "@/lib/entreprises";
 import { formater, formaterMontant, hauteurBarre, variationMontant, variationPoints } from "@/lib/format";
 import { lienRapport } from "@/lib/rapports";
@@ -14,6 +17,7 @@ import { voisines } from "@/lib/voisines";
 
 const FICHES = ENTREPRISES;
 const RESUMES = resumes as Resumes;
+const COURS = cours as unknown as Record<string, Cours>;
 const SYMBOLE = { USD: "$", EUR: "€" } as const;
 const NOM_DEVISE = { USD: "dollars", EUR: "euros" } as const;
 const CARTE = "rounded-xs border border-trait bg-carte p-4";
@@ -160,6 +164,8 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
           ))}
         </ol>
       </section>
+
+      {COURS[fiche.slug] && <CoursBoursier cours={COURS[fiche.slug]} />}
 
       <section className={CARTE}>
         <p className="text-sm font-bold text-doux">Liquidité</p>
