@@ -50,22 +50,22 @@ export function Comparateur({ fiches }: { fiches: Fiche[] }) {
         </p>
       )}
       <table className="verre w-full border-separate border-spacing-0 overflow-hidden text-left font-mono tabular-nums">
-        <caption className="p-2 text-left font-sans text-sm text-doux">
+        <caption className="px-4 py-3 text-left font-sans text-sm text-doux">
           {INDICATEURS.find((i) => i.cle === cle)?.titre}, par exercice
         </caption>
         <thead>
-          <tr className="border-b border-trait font-sans text-sm">
-            <th scope="col" className="p-2">Exercice</th>
-            <th scope="col" className="p-2">{ficheA.nom}</th>
-            <th scope="col" className="p-2">{ficheB.nom}</th>
+          <tr className="font-sans text-sm [&>*]:border-b [&>*]:border-trait">
+            <th scope="col" className="px-4 py-3">Exercice</th>
+            <th scope="col" className="px-4 py-3">{ficheA.nom}</th>
+            <th scope="col" className="px-4 py-3">{ficheB.nom}</th>
           </tr>
         </thead>
         <tbody>
           {lignes.map((l) => (
-            <tr key={l.annee} className="border-b border-trait last:border-0">
-              <th scope="row" className="p-2 font-normal">{l.annee}</th>
-              <td className="p-2">{l.a}</td>
-              <td className="p-2">{l.b}</td>
+            <tr key={l.annee} className="[&>*]:border-b [&>*]:border-trait last:[&>*]:border-0">
+              <th scope="row" className="px-4 py-3 font-normal">{l.annee}</th>
+              <td className="px-4 py-3">{l.a}</td>
+              <td className="px-4 py-3">{l.b}</td>
             </tr>
           ))}
         </tbody>
