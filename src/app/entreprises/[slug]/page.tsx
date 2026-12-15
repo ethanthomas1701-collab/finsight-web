@@ -22,12 +22,12 @@ const RESUMES = resumes as Resumes;
 const COURS = cours as unknown as Record<string, Cours>;
 const SYMBOLE = { USD: "$", EUR: "€" } as const;
 const NOM_DEVISE = { USD: "dollars", EUR: "euros" } as const;
-const CARTE = "rounded-xs border border-trait bg-carte p-4";
-const BOUTON = "inline-flex min-h-10 items-center rounded-xs border border-trait px-3.5 text-sm font-semibold hover:border-c2 hover:text-c2";
+const CARTE = "verre p-4 sm:p-5";
+const BOUTON = "btn";
 
 function Fait({ titre, valeur, mono = false }: { titre: string; valeur: string; mono?: boolean }) {
   return (
-    <div className="border-b border-r border-trait px-3.5 py-2.5">
+    <div className="fait">
       <dt className="text-doux">{titre}</dt>
       <dd className={`font-semibold [overflow-wrap:anywhere] ${mono ? "font-mono" : ""}`}>{valeur}</dd>
     </div>
@@ -80,19 +80,19 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
       <header className={`${CARTE} flex flex-col gap-5 sm:p-5`}>
         <div className="flex flex-wrap items-start justify-between gap-x-8 gap-y-4">
           <div>
-            <h1 className="text-3xl font-bold sm:text-4xl">{fiche.nom}</h1>
-            <ul className="mt-3 flex flex-wrap gap-1.5 text-[0.8125rem] font-semibold">
-              <li className="rounded-full bg-teinte px-2.5 py-1 text-c2">{NOM_PAYS[fiche.pays]}</li>
-              <li className="rounded-full border border-trait px-2.5 py-1 text-doux">Montants en {NOM_DEVISE[fiche.devise]}</li>
+            <h1 className="text-3xl font-bold tracking-tight sm:text-5xl">{fiche.nom}</h1>
+            <ul className="mt-3 flex flex-wrap gap-2">
+              <li className="pastille pastille-forte">{NOM_PAYS[fiche.pays]}</li>
+              <li className="pastille">Montants en {NOM_DEVISE[fiche.devise]}</li>
               {fiche.financier && (
-                <li className="rounded-full border border-trait px-2.5 py-1 text-doux">Signaux de risque non évaluables</li>
+                <li className="pastille">Signaux de risque non évaluables</li>
               )}
             </ul>
           </div>
           <div className="sm:text-right">
             {coursFiche && dernierCours && variationBourse !== null && (
               <>
-                <p className="font-mono text-2xl font-bold tabular-nums">
+                <p className="font-mono text-3xl font-bold tabular-nums tracking-tight">
                   {formater(dernierCours[1], 2)} {SYMBOLE[coursFiche.devise]}
                 </p>
                 <p className={`text-sm font-semibold ${variationBourse >= 0 ? "text-vert" : "text-rouge"}`}>
@@ -110,12 +110,12 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
             </div>
           </div>
         </div>
-        <dl className="grid grid-cols-[repeat(auto-fit,minmax(10.5rem,1fr))] border-l border-t border-trait text-sm">
+        <dl className="grid grid-cols-[repeat(auto-fit,minmax(10.5rem,1fr))] gap-2.5 text-sm">
           {coursFiche && <Fait titre="Symbole" valeur={coursFiche.ticker} mono />}
           <Fait titre={fiche.pays === "US" ? "Identifiant SEC (CIK)" : "Code ISIN"} valeur={fiche.cik} mono />
           <Fait titre="Dernier exercice clos" valeur={dernier.dateFin.split("-").reverse().join("/")} mono />
           <Fait titre="Variations" valeur={`par rapport à ${dernier.annee - 1}`} />
-          <div className="border-b border-r border-trait px-3.5 py-2.5">
+          <div className="fait">
             <dt className="text-doux">Source des comptes</dt>
             <dd>
               <a className="font-semibold text-c2 underline" href={sourceHref}>{fiche.pays === "US" ? "Dépôts à la SEC" : "Dépôts à l'AMF"}</a>
@@ -138,9 +138,9 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
           {formaterMontant(dernier.resultatNet, fiche.devise)}
         </h2>
         <p className="mt-2 text-sm text-doux">
-          <span className="mr-1 inline-block size-2.5 bg-c1" />
+          <span className="mr-1.5 inline-block size-2.5 rounded-full bg-white/40" />
           Chiffre d&apos;affaires (au-dessus)
-          <span className="mr-1 ml-3 inline-block size-2.5 bg-c2" />
+          <span className="mr-1.5 ml-3 inline-block size-2.5 rounded-full bg-c2" />
           Résultat net (en dessous) · Md{SYMBOLE[fiche.devise]}
         </p>
         {exercices.some((e) => lienRapport(fiche.cik, e.accession)) && (
@@ -154,8 +154,8 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
             <li key={e.annee} className="flex flex-col items-center gap-1 font-mono text-xs tabular-nums sm:text-sm">
               <span className="font-bold"><span className="sr-only">Chiffre d&apos;affaires </span>{milliards(e.chiffreAffaires)}</span>
               <div className="relative h-48 w-full" aria-hidden="true">
-                <div className="absolute inset-x-0 bottom-0 bg-c1" style={{ height: `${hauteurBarre(e.chiffreAffaires, max)}%` }} />
-                <div className="absolute inset-x-0 bottom-0 bg-c2" style={{ height: `${hauteurBarre(e.resultatNet, max)}%` }} />
+                <div className="absolute inset-x-0 bottom-0 rounded-t-2xl rounded-b-md border border-white/20 bg-gradient-to-b from-white/30 to-white/10 shadow-[inset_0_1px_0_rgba(255,255,255,0.4)]" style={{ height: `${hauteurBarre(e.chiffreAffaires, max)}%` }} />
+                <div className="absolute inset-x-0 bottom-0 rounded-t-2xl rounded-b-md bg-gradient-to-b from-[#6cf0cb] to-[#1f9c7b] shadow-[0_6px_14px_-6px_rgba(0,0,0,0.6),inset_0_1px_0_rgba(255,255,255,0.5)]" style={{ height: `${hauteurBarre(e.resultatNet, max)}%` }} />
               </div>
               <span className="font-bold text-c2"><span className="sr-only">Résultat net </span>{milliards(e.resultatNet)}</span>
               {lienRapport(fiche.cik, e.accession) ? (

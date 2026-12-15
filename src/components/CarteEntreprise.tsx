@@ -7,7 +7,7 @@ export function CarteEntreprise({ resume }: { resume: Resume }) {
   return (
     <Link
       href={`/entreprises/${resume.slug}`}
-      className="group flex h-full flex-col gap-3 rounded-xs border border-trait bg-carte p-4 shadow-sm hover:border-c2 hover:shadow-md"
+      className="group flex h-full flex-col gap-3 verre p-5 hover:bg-white/10"
     >
       <span className="flex items-baseline justify-between gap-2">
         <span className="text-lg font-bold group-hover:text-c2">{resume.nom}</span>

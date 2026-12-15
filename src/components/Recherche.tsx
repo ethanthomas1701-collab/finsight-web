@@ -71,12 +71,12 @@ export function Recherche({ cibles }: { cibles: Cible[] }) {
         }}
         onFocus={() => setOuvert(true)}
         onKeyDown={touche}
-        className="min-h-11 w-full rounded-xs border border-trait bg-carte px-3 text-sm placeholder:text-doux"
+        className="champ min-h-11 w-full px-4 text-sm"
       />
       {afficher && (
         <div
           id={`${id}-liste`}
-          className="absolute left-0 right-0 top-full z-30 mt-1 overflow-hidden rounded-xs border border-trait bg-carte shadow-lg"
+          className="absolute left-0 right-0 top-full z-30 mt-1 overflow-hidden rounded-2xl border border-bord bg-carte shadow-lg"
         >
           {resultats.length === 0 ? (
             <p role="status" className="p-3 text-sm text-doux">
@@ -94,7 +94,7 @@ export function Recherche({ cibles }: { cibles: Cible[] }) {
                   onClick={() => aller(c)}
                   onMouseEnter={() => setActif(i)}
                   className={`flex min-h-11 cursor-pointer items-center justify-between gap-3 px-3 text-sm ${
-                    i === actif ? "bg-c1/40" : ""
+                    i === actif ? "bg-white/10" : ""
                   }`}
                 >
                   <span className="font-semibold">{c.nom}</span>

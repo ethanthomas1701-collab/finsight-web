@@ -5,7 +5,7 @@ import { donneesApercu } from "@/lib/accueil";
 import { resumer } from "@/lib/apercu";
 import { ENTREPRISES } from "@/lib/entreprises";
 
-const BOUTON = "inline-flex min-h-11 items-center justify-center rounded-xs px-5 font-semibold";
+const BOUTON = "btn justify-center";
 
 const ETAPES = [
   { titre: "Choisir une entreprise", texte: `Cherchez-la par son nom ou parcourez les ${ENTREPRISES.length} entreprises couvertes.` },
@@ -32,10 +32,10 @@ export default function Accueil() {
           <h1 className="text-4xl font-bold leading-tight sm:text-5xl">Comprenez une entreprise cotée en deux minutes.</h1>
           <p className="text-lg text-doux">Chaque chiffre renvoie à son rapport officiel.</p>
           <div className="flex flex-col gap-3 sm:flex-row">
-            <Link href="/entreprises" className={`${BOUTON} bg-c2 text-white hover:opacity-90 dark:text-black`}>
+            <Link href="/entreprises" className={`${BOUTON} btn-plein`}>
               Voir les entreprises
             </Link>
-            <Link href="/comparer" className={`${BOUTON} border border-trait bg-carte hover:border-c2`}>
+            <Link href="/comparer" className={`${BOUTON}`}>
               Comparer deux entreprises
             </Link>
           </div>
@@ -63,8 +63,8 @@ export default function Accueil() {
         <h2 id="comment" className="text-2xl font-bold">Comment ça marche</h2>
         <ol className="grid gap-3 sm:grid-cols-3">
           {ETAPES.map((e, i) => (
-            <li key={e.titre} className="flex flex-col gap-2 rounded-xs border border-trait bg-carte p-4">
-              <span aria-hidden="true" className="flex size-8 items-center justify-center rounded-full bg-c1 font-mono font-bold text-black">
+            <li key={e.titre} className="flex flex-col gap-2 verre p-5">
+              <span aria-hidden="true" className="flex size-8 items-center justify-center rounded-full border border-bord bg-c1 font-mono font-bold text-encre">
                 {i + 1}
               </span>
               <h3 className="text-lg font-bold">{e.titre}</h3>
@@ -78,7 +78,7 @@ export default function Accueil() {
         <h2 id="confiance" className="text-2xl font-bold">Pourquoi se fier aux chiffres</h2>
         <ul className="grid gap-3 sm:grid-cols-3">
           {GARANTIES.map((g) => (
-            <li key={g.titre} className="flex flex-col gap-1 border-l-4 border-c2 pl-4">
+            <li key={g.titre} className="flex flex-col gap-1 border-l-2 border-c2 pl-4">
               <h3 className="font-bold">{g.titre}</h3>
               <p className="text-sm text-doux">{g.texte}</p>
             </li>

@@ -6,7 +6,7 @@ import { useState } from "react";
 import { choisirInitial, comparer, INDICATEURS, type CleIndicateur } from "@/lib/comparer";
 import type { Fiche } from "@/lib/entreprises";
 
-const CHAMP = "rounded-xs border border-trait bg-carte p-2";
+const CHAMP = "champ min-h-11 px-4";
 
 export function Comparateur({ fiches }: { fiches: Fiche[] }) {
   const depart = choisirInitial(fiches.map((f) => f.slug), useSearchParams().get("a"));
@@ -49,7 +49,7 @@ export function Comparateur({ fiches }: { fiches: Fiche[] }) {
           ratio de liquidité).
         </p>
       )}
-      <table className="w-full border border-trait bg-carte text-left font-mono tabular-nums">
+      <table className="verre w-full border-separate border-spacing-0 overflow-hidden text-left font-mono tabular-nums">
         <caption className="p-2 text-left font-sans text-sm text-doux">
           {INDICATEURS.find((i) => i.cle === cle)?.titre}, par exercice
         </caption>

@@ -4,7 +4,7 @@ import { SEUILS } from "@/lib/risques";
 
 export const metadata: Metadata = { title: "Méthodologie · FinSight AI" };
 
-const CARTE = "rounded-xs border border-trait bg-carte p-4";
+const CARTE = "verre p-4 sm:p-5";
 
 export default function Methodologie() {
   return (

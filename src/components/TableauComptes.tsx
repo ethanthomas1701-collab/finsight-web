@@ -7,13 +7,13 @@ export function TableauComptes({ fiche }: { fiche: Fiche }) {
   const { annees, lignes } = lignesComptes(fiche);
   const derniere = annees[annees.length - 1];
   return (
-    <section id="comptes" className="rounded-xs border border-trait bg-carte p-4 sm:p-5">
+    <section id="comptes" className="verre p-5">
       <h2 className="text-lg font-bold">Comptes sur {annees.length} exercices</h2>
       <div className="mt-3 overflow-x-auto">
         <table className="w-full min-w-[32rem] border-collapse text-[0.9375rem]">
           <thead>
             <tr className="text-sm text-doux">
-              <th scope="col" className="sticky left-0 bg-carte px-3 py-2 text-left font-semibold">Indicateur</th>
+              <th scope="col" className="sticky left-0 bg-carte px-3 py-2 text-left font-semibold sm:bg-transparent">Indicateur</th>
               {fiche.exercices.map((e) => {
                 const lien = lienRapport(fiche.cik, e.accession);
                 return (
@@ -34,7 +34,7 @@ export function TableauComptes({ fiche }: { fiche: Fiche }) {
           <tbody>
             {lignes.map((l) => (
               <tr key={l.cle} className="border-t border-trait">
-                <th scope="row" className="sticky left-0 min-w-36 bg-carte px-3 py-2 text-left font-normal sm:min-w-0">
+                <th scope="row" className="sticky left-0 min-w-36 bg-carte px-3 py-2 text-left font-normal sm:min-w-0 sm:bg-transparent">
                   {l.libelle}
                   {l.unite && <span className="ml-1.5 text-xs text-doux">{l.unite}</span>}
                   <span className="hidden max-w-xs whitespace-normal text-xs text-doux sm:block">{l.aide}</span>

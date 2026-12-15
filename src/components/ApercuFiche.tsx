@@ -9,7 +9,7 @@ export function ApercuFiche({ apercu }: { apercu: Apercu }) {
   return (
     <section
       aria-labelledby="apercu-titre"
-      className="flex flex-col gap-4 rounded-xs border border-trait bg-carte p-5 shadow-md"
+      className="flex flex-col gap-4 verre p-5"
     >
       <header>
         <p className="text-xs font-semibold uppercase tracking-wide text-doux">Aperçu d&apos;une fiche</p>
@@ -28,7 +28,7 @@ export function ApercuFiche({ apercu }: { apercu: Apercu }) {
             <li key={b.annee} className="flex h-full flex-col justify-end gap-1 text-center">
               <span className="font-bold">{b.valeur}</span>
               <span
-                className="block w-full rounded-t-xs bg-c1"
+                className="block w-full rounded-t-xl bg-c1"
                 style={{ height: `${Math.max(b.hauteur, b.valeur === "—" ? 0 : 3)}%` }}
                 aria-hidden="true"
               />

@@ -44,13 +44,13 @@ export default async function Connexion({ searchParams }: { searchParams: Promis
       <form action={seConnecter} className="flex flex-col gap-3">
         <label className="flex flex-col gap-1">
           Adresse e-mail
-          <input name="email" type="email" required autoComplete="email" className="rounded border p-2" />
+          <input name="email" type="email" required autoComplete="email" className="champ min-h-11 px-4" />
         </label>
         <label className="flex flex-col gap-1">
           Mot de passe
-          <input name="mot_de_passe" type="password" required autoComplete="current-password" className="rounded border p-2" />
+          <input name="mot_de_passe" type="password" required autoComplete="current-password" className="champ min-h-11 px-4" />
         </label>
-        <button type="submit" className="rounded border p-2 font-semibold">Se connecter</button>
+        <button type="submit" className="btn btn-plein justify-center">Se connecter</button>
       </form>
       <p className="text-sm text-doux">
         Pas encore de compte ? <Link href="/inscription" className="font-semibold text-c2 underline">Créer un compte</Link>

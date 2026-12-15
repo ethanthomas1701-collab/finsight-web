@@ -1,37 +1,23 @@
 @import "tailwindcss";
 
-/* Couleurs de la maquette B. */
+/* Style « liquid glass » sombre, vert menthe uniquement (maquette e). Le site est toujours sombre. */
 :root {
-  --fond: #eef1f0;
-  --carte: #ffffff;
-  --encre: #101816;
-  --doux: #55635f;
-  --trait: #cbd5d2;
-  --c1: #a9c9c0;
-  --c2: #0b6e5a;
-  --vert: #0b6e3f;
-  --rouge: #b3261e;
-  --bande: #0b3d33;
-  --bande-txt: #e3efeb;
-  --teinte: #e4efeb;
+  --fond: #05080a;
+  --carte: #0d1715; /* fond plein, pour les cellules collantes et les menus */
+  --encre: #f2f7f5;
+  --doux: #9fb2ac;
+  --trait: rgba(255, 255, 255, 0.1);
+  --c1: rgba(255, 255, 255, 0.22);
+  --c2: #4fe0b8;
+  --vert: #6bf0a0;
+  --rouge: #ff8a80;
+  --bande: transparent;
+  --bande-txt: #9fb2ac;
+  --teinte: rgba(79, 224, 184, 0.12);
+  --verre-fort: rgba(255, 255, 255, 0.1);
+  --bord: rgba(255, 255, 255, 0.14);
+  --reflet: rgba(255, 255, 255, 0.3);
   --gut: clamp(16px, 3vw, 48px);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --fond: #0a0f0e;
-    --carte: #121a18;
-    --encre: #e3efeb;
-    --doux: #8fa39d;
-    --trait: #26332f;
-    --c1: #244a40;
-    --c2: #3fd1ab;
-    --vert: #5fdc8f;
-    --rouge: #ff7b72;
-    --bande: #06100e;
-    --bande-txt: #c9d9d4;
-    --teinte: #16231f;
-  }
 }
 
 @theme inline {
@@ -47,24 +33,158 @@
   --color-bande: var(--bande);
   --color-bande-txt: var(--bande-txt);
   --color-teinte: var(--teinte);
-  --font-sans: var(--font-plex-sans), system-ui, sans-serif;
+  --color-bord: var(--bord);
+  --font-sans: var(--font-inter), -apple-system, system-ui, sans-serif;
   --font-mono: var(--font-plex-mono), monospace;
 }
 
-body {
+html {
   background: var(--fond);
-  color: var(--encre);
-  font-family: var(--font-plex-sans), system-ui, sans-serif;
-  color-scheme: light dark;
+  color-scheme: dark;
+  scroll-padding-top: 7rem;
 }
 
-html {
-  scroll-padding-top: 6.5rem;
+body {
+  background: transparent;
+  color: var(--encre);
+  font-family: var(--font-inter), -apple-system, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Lumières vert menthe derrière le verre : discrètes, fixes. */
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  z-index: -1;
+  border-radius: 50%;
+  filter: blur(90px);
+  pointer-events: none;
+}
+body::before {
+  width: 70vw;
+  height: 70vw;
+  left: -10vw;
+  top: -28vw;
+  background: radial-gradient(circle, #12b58f 0%, transparent 62%);
+  opacity: 0.38;
+}
+body::after {
+  width: 60vw;
+  height: 60vw;
+  right: -14vw;
+  top: -10vw;
+  background: radial-gradient(circle, #0e8f72 0%, transparent 62%);
+  opacity: 0.28;
+}
+
+::selection {
+  background: var(--c2);
+  color: #04120e;
 }
 
 :focus-visible {
   outline: 3px solid var(--c2);
-  outline-offset: 2px;
+  outline-offset: 3px;
+  border-radius: 12px;
+}
+
+@layer components {
+  /* Matière verre : cartes, barre flottante. */
+  .verre {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.035));
+    -webkit-backdrop-filter: blur(28px) saturate(180%);
+    backdrop-filter: blur(28px) saturate(180%);
+    border: 1px solid var(--bord);
+    border-radius: 1.625rem;
+    box-shadow: inset 0 1px 0 var(--reflet), inset 0 -1px 0 rgba(255, 255, 255, 0.04), 0 18px 50px -18px rgba(0, 0, 0, 0.7);
+  }
+
+  /* Champ de saisie en creux. */
+  .champ {
+    border: 1px solid var(--bord);
+    border-radius: 999px;
+    background: rgba(0, 0, 0, 0.28);
+    box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.35);
+    color: inherit;
+  }
+  .champ::placeholder {
+    color: var(--doux);
+  }
+
+  /* Boutons en pilule. */
+  .btn {
+    display: inline-flex;
+    min-height: 2.625rem;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1.25rem;
+    border: 1px solid var(--bord);
+    border-radius: 999px;
+    background: var(--verre-fort);
+    box-shadow: inset 0 1px 0 var(--reflet);
+    font-size: 0.875rem;
+    font-weight: 600;
+    transition: background-color 0.15s, transform 0.15s;
+  }
+  .btn:hover {
+    background: rgba(255, 255, 255, 0.17);
+  }
+  .btn:active {
+    transform: scale(0.97);
+  }
+  .btn-plein {
+    background: linear-gradient(180deg, #6cf0cb, #2fc79c);
+    border-color: rgba(255, 255, 255, 0.35);
+    color: #04120e;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 6px 16px -6px rgba(0, 0, 0, 0.6);
+  }
+  .btn-plein:hover {
+    background: linear-gradient(180deg, #6cf0cb, #2fc79c);
+    filter: brightness(1.07);
+  }
+  .btn-plein:disabled {
+    opacity: 0.6;
+  }
+
+  /* Pastille d'information. */
+  .pastille {
+    display: inline-flex;
+    min-height: 1.875rem;
+    align-items: center;
+    padding: 0.25rem 0.875rem;
+    border: 1px solid var(--bord);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--doux);
+    font-size: 0.8125rem;
+    font-weight: 500;
+  }
+  .pastille-forte {
+    background: rgba(79, 224, 184, 0.14);
+    border-color: rgba(79, 224, 184, 0.35);
+    color: var(--c2);
+  }
+
+  /* Case de caractéristique, en creux. */
+  .fait {
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 1.125rem;
+    background: rgba(0, 0, 0, 0.22);
+    padding: 0.75rem 1rem;
+  }
+
+  /* Le sommaire devient une carte de verre sur les très grands écrans. */
+  @media (min-width: 1536px) {
+    .verre-2xl {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.035));
+      -webkit-backdrop-filter: blur(28px) saturate(180%);
+      backdrop-filter: blur(28px) saturate(180%);
+      border: 1px solid var(--bord);
+      border-radius: 1.625rem;
+      box-shadow: inset 0 1px 0 var(--reflet), 0 18px 50px -18px rgba(0, 0, 0, 0.7);
+    }
+  }
 }
 
 a,
@@ -87,5 +207,21 @@ input {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+}
+
+/* Sans flou ou transparence réduite : fond plein et lisible. */
+@supports not (backdrop-filter: blur(1px)) {
+  .verre,
+  .verre-2xl {
+    background: #12201c;
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .verre,
+  .verre-2xl {
+    background: #12201c;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
   }
 }

@@ -28,7 +28,7 @@ export function PoserQuestion({ slug, nom }: { slug: string; nom: string }) {
   }
 
   return (
-    <section id="question" className="rounded-xs border border-trait bg-carte p-4" aria-labelledby="titre-question">
+    <section id="question" className="verre p-5" aria-labelledby="titre-question">
       <h2 id="titre-question" className="text-lg font-bold">Poser une question sur {nom}</h2>
       <p className="mt-1 text-sm text-doux">L&apos;IA répond uniquement à partir des chiffres de cette fiche, sans conseil ni prévision.</p>
       <form
@@ -47,16 +47,16 @@ export function PoserQuestion({ slug, nom }: { slug: string; nom: string }) {
           minLength={5}
           required
           placeholder="Votre question"
-          className="min-h-11 flex-1 rounded-xs border border-trait bg-transparent px-3"
+          className="champ min-h-11 min-w-0 flex-1 px-4"
         />
-        <button type="submit" disabled={etat.etat === "attente"} className="min-h-11 rounded-xs bg-c2 px-5 font-semibold text-black disabled:opacity-60">
+        <button type="submit" disabled={etat.etat === "attente"} className="btn btn-plein justify-center">
           {etat.etat === "attente" ? "Réponse en cours…" : "Demander"}
         </button>
       </form>
       <ul className="mt-2 flex flex-wrap gap-2 text-sm">
         {EXEMPLES.map((ex) => (
           <li key={ex}>
-            <button type="button" className="underline text-doux" onClick={() => setQuestion(ex)}>{ex}</button>
+            <button type="button" className="rounded-full border border-bord bg-white/5 px-3.5 py-2 text-doux hover:bg-white/10 hover:text-encre" onClick={() => setQuestion(ex)}>{ex}</button>
           </li>
         ))}
       </ul>

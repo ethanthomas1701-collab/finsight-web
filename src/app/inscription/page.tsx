@@ -51,13 +51,13 @@ export default async function Inscription({ searchParams }: { searchParams: Prom
           <form action={sInscrire} className="flex flex-col gap-3">
             <label className="flex flex-col gap-1">
               Adresse e-mail
-              <input name="email" type="email" required autoComplete="email" className="min-h-11 rounded-xs border border-trait bg-carte px-3" />
+              <input name="email" type="email" required autoComplete="email" className="champ min-h-11 px-4" />
             </label>
             <label className="flex flex-col gap-1">
               Mot de passe (8 caractères au moins)
-              <input name="mot_de_passe" type="password" required minLength={8} autoComplete="new-password" className="min-h-11 rounded-xs border border-trait bg-carte px-3" />
+              <input name="mot_de_passe" type="password" required minLength={8} autoComplete="new-password" className="champ min-h-11 px-4" />
             </label>
-            <button type="submit" className="min-h-11 rounded-xs bg-c2 px-4 font-semibold text-white dark:text-[#04120e]">Créer mon compte</button>
+            <button type="submit" className="btn btn-plein justify-center">Créer mon compte</button>
           </form>
         </>
       )}

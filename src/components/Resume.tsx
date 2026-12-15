@@ -2,7 +2,7 @@
 
 export function Resume({ texte, genereLe }: { texte: string; genereLe: string }) {
   return (
-    <section id="resume" className="rounded-xs border border-trait bg-carte p-4">
+    <section id="resume" className="verre p-5">
       <h2 className="text-lg font-bold">Résumé</h2>
       <p className="mt-2">{texte}</p>
       <p className="mt-2 text-sm text-doux">

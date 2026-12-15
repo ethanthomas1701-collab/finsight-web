@@ -26,7 +26,7 @@ export default async function Compte() {
       <h1 className="text-2xl font-bold">Mon compte</h1>
       <p>{acces.etat === "ok" ? acces.texte : "Service momentanément indisponible. Réessayez dans quelques minutes."}</p>
       <form action={seDeconnecter}>
-        <button type="submit" className="rounded border p-2 font-semibold">Se déconnecter</button>
+        <button type="submit" className="btn">Se déconnecter</button>
       </form>
     </main>
   );

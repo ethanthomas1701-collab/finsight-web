@@ -12,10 +12,10 @@ export function EnTete() {
   return (
     <>
     <Bandeau />
-    <header className="z-20 border-b border-trait bg-fond/95 backdrop-blur sm:sticky sm:top-0">
-      <div className="mx-auto flex w-full max-w-[1760px] flex-wrap items-center justify-between gap-x-2 px-[var(--gut)] pb-2 sm:min-h-14 sm:gap-x-4 sm:pb-0">
-        <Link href="/" className="inline-flex min-h-11 items-center text-base font-bold sm:text-lg">
-          FinSight AI
+    <header className="z-20 mt-3 px-[var(--gut)] sm:sticky sm:top-3">
+      <div className="verre mx-auto flex w-full max-w-[1760px] flex-wrap items-center justify-between gap-x-2 rounded-[1.75rem] px-4 pb-3 sm:min-h-[3.75rem] sm:gap-x-4 sm:rounded-full sm:py-0 sm:pl-6 sm:pr-2.5 sm:pb-0">
+        <Link href="/" className="inline-flex min-h-11 items-center text-base font-bold tracking-tight sm:text-lg">
+          FinSight <span className="ml-1 text-c2">AI</span>
         </Link>
         <nav aria-label="Navigation principale" className="sm:order-2 sm:ml-auto">
           <LiensNav />
