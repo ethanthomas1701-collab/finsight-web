@@ -1,0 +1,57 @@
+name: Cours en bourse
+
+on:
+  schedule:
+    - cron: "30 22 * * 1-5" # après la clôture de Paris et de New York (heure UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cours
+
+jobs:
+  mise-a-jour:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      NEXT_PUBLIC_SUPABASE_URL: ${{ vars.NEXT_PUBLIC_SUPABASE_URL }}
+      NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: ${{ vars.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Importer les cours
+        run: node scripts/importer-cours.mjs
+      - name: Vérifier les données
+        run: npm test
+      - name: Enregistrer
+        id: commit
+        run: |
+          if git diff --quiet -- src/data/cours.json; then
+            echo "Aucun changement."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Cours : mise à jour automatique" -- src/data/cours.json
+          git push
+          echo "change=oui" >> "$GITHUB_OUTPUT"
+      - name: Mettre en ligne
+        if: steps.commit.outputs.change == 'oui' || github.event_name == 'workflow_dispatch'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          # Sans les variables Supabase, le site partirait avec la connexion cassée : on ne publie pas.
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$NEXT_PUBLIC_SUPABASE_URL" ] || [ -z "$NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY" ]; then
+            echo "::warning::Mise en ligne non configurée (voir README)."
+            exit 0
+          fi
+          npm run deploy

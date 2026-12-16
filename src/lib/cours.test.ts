@@ -1,6 +1,6 @@
 import { expect, test } from "vitest";
 import { HAUTEUR, LARGEUR, libelleDernierCours, trace, variationCours, type Point } from "./cours";
-import { lireCours } from "../../scripts/importer-cours.mjs";
+import { importer, lireCours } from "../../scripts/importer-cours.mjs";
 
 const pts: Point[] = [["2024-01", 100], ["2024-02", 150], ["2024-03", 50]];
 
@@ -38,4 +38,16 @@ test("mois terminé ou date inconnue : clôture mensuelle", () => {
 test("lecture Yahoo : un seul point par mois (le plus récent) et la date du dernier cours", () => {
   const rep = { chart: { result: [{ meta: { currency: "USD", regularMarketTime: 1710432000 }, timestamp: [1709251200, 1710432000], indicators: { quote: [{ close: [11, 12] }] } }] } };
   expect(lireCours(rep)).toEqual({ devise: "USD", points: [["2024-03", 12]], releve: "2024-03-14" });
+});
+
+test("import : une entreprise en échec garde ses anciens cours", async () => {
+  const ancien = { a: { ticker: "A", devise: "USD", points: [["2024-01", 1]] } };
+  const neuf = { devise: "USD", points: [["2024-02", 2]] };
+  const lire = async (ticker: string) => {
+    if (ticker === "B") return neuf;
+    throw new Error("HTTP 429");
+  };
+  const { sortie, echecs } = await importer({ a: "A", b: "B", c: "C" }, ancien, lire);
+  expect(sortie).toEqual({ a: ancien.a, b: { ticker: "B", ...neuf } });
+  expect(echecs).toEqual(["a : HTTP 429", "c : HTTP 429"]);
 });

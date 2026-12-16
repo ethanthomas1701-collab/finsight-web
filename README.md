@@ -23,6 +23,23 @@ que des variables `NEXT_PUBLIC_`. Un secret va dans `.dev.vars` en local et se d
 - Toute nouvelle table : `revoke all ... from anon, authenticated`, puis `grant` explicite,
   RLS activée et règles d'accès.
 
+## Cours en bourse
+
+`.github/workflows/cours.yml` les met à jour chaque soir de semaine : import depuis Yahoo Finance,
+tests, commit sur `main`, puis mise en ligne. À lancer à la main depuis l'onglet Actions.
+
+La mise en ligne demande, dans les réglages du dépôt (Secrets and variables, Actions) :
+
+| Nom | Type |
+|---|---|
+| `CLOUDFLARE_API_TOKEN` | secret (modèle « Edit Cloudflare Workers ») |
+| `CLOUDFLARE_ACCOUNT_ID` | variable |
+| `NEXT_PUBLIC_SUPABASE_URL` | variable |
+| `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | variable |
+
+Sans eux, les cours sont committés mais le site n'est pas republié.
+Avant de travailler en local : `git pull`.
+
 ## Vérifications
 
 | Commande | Rôle |

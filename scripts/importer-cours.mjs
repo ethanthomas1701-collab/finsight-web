@@ -1,6 +1,6 @@
 // Récupère 5 ans de cours de clôture mensuels (Yahoo Finance, API publique non officielle) vers src/data/cours.json.
 // Lancement : node scripts/importer-cours.mjs
-import { writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 
 export const TICKERS = {
   apple: "AAPL", microsoft: "MSFT", amazon: "AMZN", alphabet: "GOOGL", nvidia: "NVDA", meta: "META",
@@ -35,19 +35,43 @@ export function lireCours(reponse) {
   return { devise: r.meta.currency, points, releve: t ? jour(t) : undefined };
 }
 
-if (import.meta.url === new URL(process.argv[1] ?? "", "file:///").href || process.argv[1]?.endsWith("importer-cours.mjs")) {
+async function lireYahoo(ticker) {
+  const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(ticker)}?range=5y&interval=1mo`;
+  const rep = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0" } });
+  if (!rep.ok) throw new Error(`HTTP ${rep.status}`);
+  await new Promise((r) => setTimeout(r, 400));
+  return lireCours(await rep.json());
+}
+
+/**
+ * Importe chaque entreprise ; celle qui échoue garde ses anciens cours.
+ * @param {Record<string, string>} tickers
+ * @param {Record<string, any>} ancien
+ * @param {(ticker: string) => Promise<any>} [lire]
+ */
+export async function importer(tickers, ancien, lire = lireYahoo) {
   const sortie = {};
-  for (const [slug, ticker] of Object.entries(TICKERS)) {
-    const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(ticker)}?range=5y&interval=1mo`;
+  const echecs = [];
+  for (const [slug, ticker] of Object.entries(tickers)) {
     try {
-      const rep = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0" } });
-      if (!rep.ok) throw new Error(`HTTP ${rep.status}`);
-      sortie[slug] = { ticker, ...lireCours(await rep.json()) };
-      console.log(`${slug} : ${sortie[slug].points.length} points (${sortie[slug].devise})`);
+      sortie[slug] = { ticker, ...(await lire(ticker)) };
+      if (sortie[slug].points.length === 0) throw new Error("aucun cours");
     } catch (e) {
-      console.error(`${slug} : échec (${e.message})`);
+      echecs.push(`${slug} : ${e.message}`);
+      if (ancien[slug]) sortie[slug] = ancien[slug];
+      else delete sortie[slug];
     }
-    await new Promise((r) => setTimeout(r, 400));
   }
-  writeFileSync(new URL("../src/data/cours.json", import.meta.url), JSON.stringify(sortie) + "\n");
+  return { sortie, echecs };
+}
+
+if (process.argv[1]?.endsWith("importer-cours.mjs")) {
+  const fichier = new URL("../src/data/cours.json", import.meta.url);
+  const total = Object.keys(TICKERS).length;
+  const { sortie, echecs } = await importer(TICKERS, JSON.parse(readFileSync(fichier, "utf8")));
+  for (const e of echecs) console.log(`::warning::Cours non mis à jour, ${e}`);
+  console.log(`${total - echecs.length}/${total} entreprises à jour.`);
+  writeFileSync(fichier, JSON.stringify(sortie) + "\n");
+  // Panne générale : sortie en erreur, pour que GitHub prévienne.
+  if (echecs.length > total / 2) process.exit(1);
 }
