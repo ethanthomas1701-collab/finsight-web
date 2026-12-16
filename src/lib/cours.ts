@@ -1,5 +1,5 @@
 export type Point = [mois: string, cloture: number];
-export type Cours = { ticker: string; devise: "USD" | "EUR"; points: Point[] };
+export type Cours = { ticker: string; devise: "USD" | "EUR"; points: Point[]; releve?: string };
 
 export const LARGEUR = 600;
 export const HAUTEUR = 200;
@@ -29,4 +29,11 @@ export function trace(points: Point[]): string {
 export function moisFr(mois: string): string {
   const [a, m] = mois.split("-");
   return `${m}/${a}`;
+}
+
+/** Légende du dernier cours : tant que son mois n'est pas fini, ce n'est pas une clôture mensuelle. */
+export function libelleDernierCours({ points, releve }: Pick<Cours, "points" | "releve">): string {
+  const mois = points[points.length - 1][0];
+  if (!releve?.startsWith(mois)) return `Dernière clôture mensuelle (${moisFr(mois)})`;
+  return `Cours du ${releve.split("-").reverse().join("/")}`;
 }

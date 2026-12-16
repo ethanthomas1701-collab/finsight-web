@@ -14,6 +14,8 @@ export const TICKERS = {
   eiffage: "FGR.PA", renault: "RNO.PA",
 };
 
+const jour = (t) => new Date(t * 1000).toISOString().slice(0, 10);
+
 /** Extrait [[AAAA-MM, clôture], ...] de la réponse Yahoo ; les mois sans cours sont ignorés. */
 export function lireCours(reponse) {
   const r = reponse?.chart?.result?.[0];
@@ -23,9 +25,14 @@ export function lireCours(reponse) {
   const points = [];
   dates.forEach((t, i) => {
     const c = clotures[i];
-    if (typeof c === "number" && Number.isFinite(c)) points.push([new Date(t * 1000).toISOString().slice(0, 7), Math.round(c * 100) / 100]);
+    if (typeof c !== "number" || !Number.isFinite(c)) return;
+    const mois = jour(t).slice(0, 7);
+    // Yahoo ajoute parfois le cours du moment après la barre du mois en cours : on garde le plus récent.
+    if (points.at(-1)?.[0] === mois) points.pop();
+    points.push([mois, Math.round(c * 100) / 100]);
   });
-  return { devise: r.meta.currency, points };
+  const t = r.meta.regularMarketTime;
+  return { devise: r.meta.currency, points, releve: t ? jour(t) : undefined };
 }
 
 if (import.meta.url === new URL(process.argv[1] ?? "", "file:///").href || process.argv[1]?.endsWith("importer-cours.mjs")) {

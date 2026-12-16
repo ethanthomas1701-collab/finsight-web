@@ -9,7 +9,7 @@ import { Resume } from "@/components/Resume";
 import { Signaux } from "@/components/Signaux";
 import { SommaireFiche } from "@/components/SommaireFiche";
 import { TableauComptes } from "@/components/TableauComptes";
-import { moisFr, variationCours, type Cours } from "@/lib/cours";
+import { libelleDernierCours, moisFr, variationCours, type Cours } from "@/lib/cours";
 import { ENTREPRISES, NOM_PAYS } from "@/lib/entreprises";
 import { formater, formaterMontant, hauteurBarre } from "@/lib/format";
 import { lienRapport } from "@/lib/rapports";
@@ -99,7 +99,7 @@ export default async function Fiche({ params }: PageProps<"/entreprises/[slug]">
                   <span aria-hidden="true">{variationBourse >= 0 ? "▲ " : "▼ "}</span>
                   {variationBourse >= 0 ? "+" : "−"}{formater(Math.abs(variationBourse), 1)} % depuis {moisFr(coursFiche.points[0][0])}
                 </p>
-                <p className="text-xs text-doux">Dernière clôture mensuelle ({moisFr(dernierCours[0])})</p>
+                <p className="text-xs text-doux">{libelleDernierCours(coursFiche)}</p>
               </>
             )}
             <div className="mt-3 flex flex-wrap gap-2 sm:justify-end">

@@ -2,7 +2,7 @@
 // Évolution du cours de clôture mensuel : tracé SVG à la taille réelle de la carte, périodes au choix,
 // lecture d'un mois au survol, au toucher ou aux flèches du clavier.
 import { useEffect, useMemo, useRef, useState } from "react";
-import { moisFr, type Cours } from "@/lib/cours";
+import { libelleDernierCours, moisFr, type Cours } from "@/lib/cours";
 import { formater } from "@/lib/format";
 
 const SYMBOLE = { USD: "$", EUR: "€" } as const;
@@ -216,7 +216,7 @@ export function CoursBoursier({ cours }: { cours: Cours }) {
       </dl>
       <p className="mt-3 text-sm text-doux">
         Plus haut : {prixLibelle(valeurs[imx])} ({moisFr(serie[imx][0])}) · plus bas : {prixLibelle(valeurs[imn])} ({moisFr(serie[imn][0])}).
-        Clôtures mensuelles ({ticker}), source Yahoo Finance. Le cours ne dit rien de la solidité de l&apos;entreprise.
+        Clôtures mensuelles ({ticker}), source Yahoo Finance. Dernier point : {libelleDernierCours(cours).toLowerCase()}. Le cours ne dit rien de la solidité de l&apos;entreprise.
       </p>
     </section>
   );

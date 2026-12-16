@@ -1,5 +1,5 @@
 import { expect, test } from "vitest";
-import { HAUTEUR, LARGEUR, trace, variationCours, type Point } from "./cours";
+import { HAUTEUR, LARGEUR, libelleDernierCours, trace, variationCours, type Point } from "./cours";
 import { lireCours } from "../../scripts/importer-cours.mjs";
 
 const pts: Point[] = [["2024-01", 100], ["2024-02", 150], ["2024-03", 50]];
@@ -24,4 +24,18 @@ test("lecture de la réponse Yahoo : les mois sans cours sont écartés", () => 
   const rep = { chart: { result: [{ meta: { currency: "EUR" }, timestamp: [1704067200, 1706745600, 1709251200], indicators: { quote: [{ close: [10.123, null, 12] }] } }] } };
   expect(lireCours(rep)).toEqual({ devise: "EUR", points: [["2024-01", 10.12], ["2024-03", 12]] });
   expect(() => lireCours({})).toThrow();
+});
+
+test("mois en cours : on donne la date du cours, pas une clôture mensuelle", () => {
+  expect(libelleDernierCours({ points: pts, releve: "2024-03-14" })).toBe("Cours du 14/03/2024");
+});
+
+test("mois terminé ou date inconnue : clôture mensuelle", () => {
+  expect(libelleDernierCours({ points: pts, releve: "2024-04-02" })).toBe("Dernière clôture mensuelle (03/2024)");
+  expect(libelleDernierCours({ points: pts })).toBe("Dernière clôture mensuelle (03/2024)");
+});
+
+test("lecture Yahoo : un seul point par mois (le plus récent) et la date du dernier cours", () => {
+  const rep = { chart: { result: [{ meta: { currency: "USD", regularMarketTime: 1710432000 }, timestamp: [1709251200, 1710432000], indicators: { quote: [{ close: [11, 12] }] } }] } };
+  expect(lireCours(rep)).toEqual({ devise: "USD", points: [["2024-03", 12]], releve: "2024-03-14" });
 });
