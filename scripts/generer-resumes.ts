@@ -32,6 +32,7 @@ const appeler: Appeler = async (faits, problemes) => {
     body: JSON.stringify({
       model: MODELE,
       max_tokens: 400,
+      thinking: { type: "disabled" },
       system: CONSIGNE,
       messages: [{ role: "user", content: message }],
     }),

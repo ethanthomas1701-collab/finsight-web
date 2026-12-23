@@ -4,7 +4,7 @@
 import { getCloudflareContext } from "@opennextjs/cloudflare";
 import { ENTREPRISES } from "@/lib/entreprises";
 import { autoriserQuestion } from "@/lib/limite";
-import { CONSIGNE_QUESTION, nettoyerQuestion, repondre, type Appeler } from "@/lib/question";
+import { corpsRequete, nettoyerQuestion, repondre, type Appeler } from "@/lib/question";
 import { MODELE, construireFaits } from "@/lib/resume";
 
 const json = (corps: object, status: number) => Response.json(corps, { status });
@@ -34,7 +34,7 @@ export async function POST(requete: Request) {
     const rep = await fetch("https://api.anthropic.com/v1/messages", {
       method: "POST",
       headers: { "x-api-key": cle, "anthropic-version": "2023-06-01", "content-type": "application/json" },
-      body: JSON.stringify({ model: MODELE, max_tokens: 400, system: CONSIGNE_QUESTION, messages: [{ role: "user", content: message }] }),
+      body: JSON.stringify(corpsRequete(message)),
     });
     if (!rep.ok) throw new Error(`API ${rep.status}`);
     const corps = (await rep.json()) as { content?: { type: string; text?: string }[] };

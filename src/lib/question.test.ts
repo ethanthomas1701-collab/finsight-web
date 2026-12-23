@@ -1,5 +1,5 @@
 import { expect, test } from "vitest";
-import { nettoyerQuestion, repondre, validerReponse } from "./question";
+import { corpsRequete, nettoyerQuestion, repondre, validerReponse } from "./question";
 
 const faits = ["Entreprise : Hermès. Montants en euros.", "2025 : chiffre d'affaires 15,2 Md€ ; marge nette 30,1 %"];
 
@@ -34,4 +34,10 @@ test("repondre : corrige au second essai en renvoyant les problèmes au modèle"
 test("repondre : échec après les essais, rien n'est publié", async () => {
   const r = await repondre(faits, "Marge ?", async () => "Marge de 99 %.", 2);
   expect(r).toEqual({ echec: ["nombre absent des faits : 99"] });
+});
+
+test("requête à Claude : réflexion désactivée, elle compterait dans les 400 tokens de la réponse", () => {
+  const corps = corpsRequete("Faits : …");
+  expect(corps.thinking).toEqual({ type: "disabled" });
+  expect(corps.messages).toEqual([{ role: "user", content: "Faits : …" }]);
 });

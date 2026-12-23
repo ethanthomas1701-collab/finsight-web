@@ -1,7 +1,7 @@
 // Questions posées à l'IA sur une fiche : le modèle ne voit que les faits de la fiche, et sa réponse est contrôlée.
 // Même règle d'or que les résumés : aucun nombre de la réponse ne peut être absent des faits.
 
-import { MOTS_INTERDITS, nombres } from "./resume.ts";
+import { MODELE, MOTS_INTERDITS, nombres } from "./resume.ts";
 
 export const LONGUEUR_MIN = 5;
 export const LONGUEUR_MAX = 300;
@@ -18,6 +18,17 @@ export const CONSIGNE_QUESTION = [
 ].join(" ");
 
 export type Appeler = (faits: string[], question: string, problemes: string[]) => Promise<string>;
+
+/** Corps de l'appel à Claude. Réflexion désactivée : elle compte dans `max_tokens` et couperait la réponse. */
+export function corpsRequete(message: string) {
+  return {
+    model: MODELE,
+    max_tokens: 400,
+    thinking: { type: "disabled" },
+    system: CONSIGNE_QUESTION,
+    messages: [{ role: "user", content: message }],
+  };
+}
 
 /** Question nettoyée, ou null si elle est vide, trop courte ou trop longue. */
 export function nettoyerQuestion(brute: unknown): string | null {
