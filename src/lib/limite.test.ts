@@ -1,5 +1,5 @@
 import { expect, test } from "vitest";
-import { autoriserTentative } from "./limite";
+import { autoriserQuestion, autoriserTentative } from "./limite";
 
 // Limiteur en mémoire : au plus `max` tentatives par clé.
 function limiteur(max: number) {
@@ -30,4 +30,33 @@ test("limiteur absent ou en panne : la connexion reste possible (Supabase garde 
   expect(await autoriserTentative(undefined, "1.1.1.1", "a@b.fr")).toBe(true);
   const enPanne = { limit: async () => { throw new Error("panne"); } };
   expect(await autoriserTentative(enPanne, null, "a@b.fr")).toBe(true);
+});
+
+test("questions : un même réseau est bloqué, sans bloquer les autres", async () => {
+  const parIp = limiteur(2);
+  expect(await autoriserQuestion(parIp, limiteur(10), "1.1.1.1")).toBe(true);
+  expect(await autoriserQuestion(parIp, limiteur(10), "1.1.1.1")).toBe(true);
+  expect(await autoriserQuestion(parIp, limiteur(10), "1.1.1.1")).toBe(false);
+  expect(await autoriserQuestion(parIp, limiteur(10), "2.2.2.2")).toBe(true);
+});
+
+test("questions : la limite globale bloque même des réseaux différents", async () => {
+  const globale = limiteur(2);
+  await autoriserQuestion(limiteur(5), globale, "1.1.1.1");
+  await autoriserQuestion(limiteur(5), globale, "2.2.2.2");
+  expect(await autoriserQuestion(limiteur(5), globale, "3.3.3.3")).toBe(false);
+});
+
+test("questions : un réseau bloqué ne consomme pas la limite globale", async () => {
+  const parIp = limiteur(1);
+  const globale = limiteur(2);
+  for (let i = 0; i < 5; i++) await autoriserQuestion(parIp, globale, "1.1.1.1");
+  expect(await autoriserQuestion(parIp, globale, "2.2.2.2")).toBe(true);
+});
+
+test("questions : limiteur en panne refuse (accès public payant), limiteur absent laisse passer (développement)", async () => {
+  const enPanne = { limit: async () => { throw new Error("panne"); } };
+  expect(await autoriserQuestion(enPanne, limiteur(5), "1.1.1.1")).toBe(false);
+  expect(await autoriserQuestion(limiteur(5), enPanne, "1.1.1.1")).toBe(false);
+  expect(await autoriserQuestion(undefined, undefined, null)).toBe(true);
 });

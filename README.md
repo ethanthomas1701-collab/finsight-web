@@ -54,7 +54,8 @@ Le pipeline de données est dans un dépôt séparé :
   réponse, ainsi que tout conseil ou prévision (`src/lib/question.ts`, `src/lib/resume.ts`).
 - **Secrets** : la mise en ligne s'arrête si une variable autre que `NEXT_PUBLIC_` allait être
   publiée (`scripts/verifier-env.mjs`).
-- **Abus** : tentatives de connexion et questions limitées par minute.
+- **Abus** : tentatives de connexion et questions (ouvertes sans compte) limitées par minute ;
+  le plafond de dépenses de la clé d'API reste le vrai garde-fou.
 
 ## Limites
 

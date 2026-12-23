@@ -46,7 +46,7 @@ export default async function Inscription({ searchParams }: { searchParams: Prom
         </p>
       ) : (
         <>
-          <p className="text-doux">Un compte permet de poser des questions à l&apos;IA et d&apos;exporter les chiffres en CSV.</p>
+          <p className="text-doux">Un compte permet d&apos;exporter les chiffres en CSV.</p>
           {erreur && <p role="alert">{MESSAGES[erreur] ?? MESSAGES.refuse}</p>}
           <form action={sInscrire} className="flex flex-col gap-3">
             <label className="flex flex-col gap-1">

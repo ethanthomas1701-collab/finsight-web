@@ -1,9 +1,8 @@
 "use client";
 // Zone de question à l'IA sur une fiche. La réponse vient des seuls chiffres de la fiche et est contrôlée côté serveur.
-import Link from "next/link";
 import { useState } from "react";
 
-type Etat = { etat: "repos" } | { etat: "attente" } | { etat: "reponse"; texte: string } | { etat: "erreur"; texte: string; connexion?: boolean };
+type Etat = { etat: "repos" } | { etat: "attente" } | { etat: "reponse"; texte: string } | { etat: "erreur"; texte: string };
 
 const EXEMPLES = ["Comment évolue la marge nette ?", "Le chiffre d'affaires augmente-t-il ?", "Que montre le free cash flow ?"];
 
@@ -21,7 +20,7 @@ export function PoserQuestion({ slug, nom }: { slug: string; nom: string }) {
       });
       const corps = (await rep.json()) as { reponse?: string; erreur?: string };
       if (rep.ok && corps.reponse) setEtat({ etat: "reponse", texte: corps.reponse });
-      else setEtat({ etat: "erreur", texte: corps.erreur ?? "Réponse impossible.", connexion: rep.status === 401 });
+      else setEtat({ etat: "erreur", texte: corps.erreur ?? "Réponse impossible." });
     } catch {
       setEtat({ etat: "erreur", texte: "Service momentanément indisponible." });
     }
@@ -68,10 +67,7 @@ export function PoserQuestion({ slug, nom }: { slug: string; nom: string }) {
           </>
         )}
         {etat.etat === "erreur" && (
-          <p role="alert">
-            {etat.texte}{" "}
-            {etat.connexion && <Link href="/connexion" className="font-semibold text-c2 underline">Se connecter</Link>}
-          </p>
+          <p role="alert">{etat.texte}</p>
         )}
       </div>
     </section>

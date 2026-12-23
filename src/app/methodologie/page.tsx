@@ -87,7 +87,7 @@ export default function Methodologie() {
       <section className={CARTE}>
         <h2 className="text-lg font-bold">Questions à l&apos;IA et cours en bourse</h2>
         <ul className="mt-2 list-disc pl-5">
-          <li>Les questions sont réservées aux comptes connectés. L&apos;IA ne voit que les chiffres de la fiche, jamais le reste du web.</li>
+          <li>Les questions sont ouvertes à tous, sans compte, en nombre limité par minute. L&apos;IA ne voit que les chiffres de la fiche, jamais le reste du web.</li>
           <li>Comme pour les résumés, tout nombre absent des chiffres de la fiche fait refuser la réponse, ainsi que tout conseil ou prévision.</li>
           <li>Le cours est la clôture mensuelle sur cinq ans (source Yahoo Finance), mise à jour automatiquement les jours de semaine : il peut avoir quelques jours de retard. Il n&apos;entre dans aucun signal de risque.</li>
         </ul>
