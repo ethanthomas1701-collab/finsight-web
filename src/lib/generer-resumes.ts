@@ -6,7 +6,7 @@ import { MODELE, construireFaits, empreinte, valider, type Resumes } from "./res
 
 export const CONSIGNE = [
   "Tu rédiges le résumé d'une fiche d'analyse financière d'une entreprise cotée, pour un lecteur non spécialiste.",
-  "Écris 3 à 4 phrases en français, en 90 mots au plus.",
+  "Écris 3 à 4 phrases en français, en 75 mots au plus.",
   "Appuie-toi uniquement sur les faits fournis. N'écris aucun nombre qui ne figure pas mot pour mot dans les faits : ne calcule rien, ne fais aucun arrondi.",
   "Décris l'évolution du chiffre d'affaires, du résultat net et de la marge, puis ce que les autres chiffres disponibles montrent.",
   "Ne parle ni de risque, ni de valorisation, ni de perspectives. Ne donne aucun conseil : n'emploie jamais les mots acheter, vendre, investir, recommander.",

@@ -127,3 +127,9 @@ describe("resumeDe", () => {
     expect(resumeDe("a", { a: entree })).toBe(entree);
   });
 });
+
+test("un résumé qui parle au lecteur des « faits fournis » est refusé", () => {
+  const faits = ["2025 : résultat net 12,2 Md€"];
+  const texte = "Le résultat net atteint 12,2 Md€ en 2025. Les faits fournis ne contiennent pas de chiffre d'affaires.";
+  expect(valider(texte, faits)).toContain("formule interne : ne parle pas des faits fournis ni de ce qui manque");
+});

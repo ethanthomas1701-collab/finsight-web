@@ -75,6 +75,9 @@ export function valider(texte: string, faits: string[]): string[] {
     problemes.push(`longueur : ${phrases} phrase(s), entre ${MIN_PHRASES} et ${MAX_PHRASES} attendues`);
   }
 
+  if (/\bfaits (fournis|disponibles)|\bles faits\b/i.test(texte)) {
+    problemes.push("formule interne : ne parle pas des faits fournis ni de ce qui manque");
+  }
   if (MOTS_ANGLAIS.test(texte)) problemes.push("langue : le résumé doit être entièrement en français");
   return problemes;
 }

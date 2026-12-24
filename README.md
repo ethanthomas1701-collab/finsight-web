@@ -59,8 +59,8 @@ Le pipeline de données est dans un dépôt séparé :
 
 ## Limites
 
-- Les questions à l'IA sont ouvertes en ligne ; les résumés IA des fiches sont codés et testés,
-  mais pas encore publiés.
+- Les questions à l'IA sont ouvertes en ligne ; les résumés IA ne couvrent pas encore toutes les
+  fiches (un résumé qui échoue au contrôle n'est pas publié).
 - Les comptes sont mis à jour à la main ; seuls les cours le sont automatiquement.
 - Cours tirés d'une API Yahoo Finance non officielle.
 - Montants non convertis entre dollars et euros ; US GAAP et IFRS ne sont pas toujours comparables.

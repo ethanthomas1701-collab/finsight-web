@@ -1,1 +1,188 @@
-{}
+{
+  "apple": {
+    "texte": "Entre 2024 et 2026, le chiffre d'affaires d'Apple est passé de 391,0 Md$ à 478,8 Md$, et le résultat net de 93,7 Md$ à 132,2 Md$. La marge nette a progressé de 24,0 % à 27,6 %, avec une hausse de 0,7 point en 2026. Le free cash flow atteint 136,1 Md$ en 2026, contre 98,8 Md$ en 2025, et le current ratio passe de 0,87 en 2024 à 1,02 en 2026.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "e772c6c2aed42972dc6554ef7db0ddb0639c846c1f9fafe9d34e5c6883a3c7a9"
+  },
+  "microsoft": {
+    "texte": "Entre 2024 et 2026, le chiffre d'affaires de Microsoft est passé de 245,1 Md$ à 331,8 Md$, tandis que son résultat net progressait de 88,1 Md$ à 133,7 Md$. La marge nette s'établit à 40,3 % en 2026, contre 36,1 % en 2025 et 36,0 % en 2024. Sur la même période, le free cash flow est passé de 74,1 Md$ à 67,0 Md$, et le current ratio est passé de 1,27 à 1,23.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "d049df8e9d72b0eaad8811cb70278cd96ab5bbebe467581aa144d4186c3efba3"
+  },
+  "amazon": {
+    "texte": "Entre 2023 et 2025, le chiffre d'affaires d'Amazon est passé de 574,8 Md$ à 716,9 Md$, et le résultat net de 30,4 Md$ à 77,7 Md$. La marge nette a progressé de 5,3 % à 10,8 %. En 2025, le chiffre d'affaires a augmenté de 12,4 % et le résultat net de 18,4 Md$ par rapport à 2024. Le free cash flow a atteint 7,7 Md$ en 2025, contre 32,9 Md$ en 2024, tandis que le current ratio est resté stable autour de 1,05.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "2692ce4dc3d9abf49707bfe3c0b3b05530926b3024fead6f0dc108639d3795dc"
+  },
+  "nvidia": {
+    "texte": "Entre 2024 et 2026, le chiffre d'affaires de NVIDIA est passé de 60,9 Md$ à 215,9 Md$, et le résultat net de 29,8 Md$ à 120,1 Md$. La marge nette a progressé de 48,8 % à 55,8 % en 2025, puis s'est établie à 55,6 % en 2026. Le free cash flow est passé de 27,0 Md$ à 96,7 Md$, tandis que le current ratio est resté élevé, à 3,91 en 2026.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "309fb5b75a9af9e6ac6a353103518455bcae770cb4f9634772e8e90d6c824b2f"
+  },
+  "meta": {
+    "texte": "Entre 2023 et 2025, le chiffre d'affaires de Meta Platforms est passé de 134,9 Md$ à 201,0 Md$, soit une hausse de 22,2 % sur la dernière année. Le résultat net a progressé jusqu'en 2024, à 62,4 Md$, puis a reculé à 60,5 Md$ en 2025, tandis que la marge nette est passée de 37,9 % à 30,1 %. Les autres chiffres disponibles montrent un free cash flow de 46,1 Md$ en 2025, contre 54,1 Md$ en 2024, et un current ratio de 2,60, contre 2,98 l'année précédente.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "54161c798bae90db0a2a7bb6b26d1fc217789812d80fe5dde8e011d3fe21ec0c"
+  },
+  "alphabet": {
+    "texte": "Entre 2023 et 2025, le chiffre d'affaires d'Alphabet est passé de 307,4 Md$ à 402,8 Md$, soit une hausse de 15,1 % en 2025 par rapport à 2024. Le résultat net a progressé plus vite, de 73,8 Md$ en 2023 à 132,2 Md$ en 2025, et la marge nette est montée de 24,0 % à 32,8 %. Le free cash flow est resté stable, à 73,3 Md$ en 2025 contre 69,5 Md$ en 2023, tandis que le current ratio s'établit à 2,01 en 2025.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "6f90efc397253b6431b7a9c2d0b07a81bc23bb0cd13b3ed320fa6477a5f37c5f"
+  },
+  "lvmh": {
+    "texte": "Entre 2023 et 2025, le chiffre d'affaires de LVMH est passé de 86,2 Md€ à 80,8 Md€, tandis que le résultat net a reculé de 15,2 Md€ à 10,9 Md€. La marge nette a suivi cette baisse, passant de 17,6 % à 13,5 %. Sur la même période, le current ratio est passé de 1,32 à 1,58.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "975ecfb33a4293519fe1c495f9df54bc31dab0be035a6389e7d76933aa3870de"
+  },
+  "hermes": {
+    "texte": "Entre 2023 et 2025, le chiffre d'affaires d'Hermès est passé de 13,4 Md€ à 16,0 Md€, tandis que son résultat net a progressé de 4,3 Md€ à 4,6 Md€ en 2024 avant de reculer à 4,5 Md€ en 2025. La marge nette, quant à elle, s'est réduite de 32,1 % en 2023 à 28,3 % en 2025, soit une baisse de 2,1 points sur la seule année 2025. Le free cash flow a continué d'augmenter, atteignant 4,2 Md€ en 2025, et le current ratio s'établit à 4,99 cette année-là.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "3d14d19b99a42b6b345cddcf3e63d0764243afd3e7b879faf0e254a76002c451"
+  },
+  "totalenergies": {
+    "texte": "Entre 2023 et 2025, le chiffre d'affaires de TotalEnergies est passé de 237,1 Md€ à 201,2 Md€, soit une baisse de 6,2 % sur la dernière année. Le résultat net a suivi la même tendance, reculant de 21,4 Md€ à 13,1 Md€, et la marge nette de 9,0 % à 6,5 %. Le current ratio, qui mesure la capacité à couvrir les dettes à court terme, est passé de 1,12 en 2023 à 0,97 en 2025.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "a40a394c89d91afac5ae4e683e88bed569bf03b7cf5a65851747b6eca161ab28"
+  },
+  "air-liquide": {
+    "texte": "Entre 2023 et 2025, le chiffre d'affaires d'Air Liquide est passé de 27,6 Md€ à 26,9 Md€, tandis que son résultat net a progressé de 3,1 Md€ à 3,5 Md€. Ainsi, la marge nette s'est améliorée, passant de 11,1 % à 13,1 %. En 2025, le chiffre d'affaires recule de 0,4 % par rapport à 2024, alors que le résultat net gagne 0,2 Md€ et la marge nette 0,8 point.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "63d9bd093e4d4b607cd93bd23ed5322e4f0d1192d3630250c517c3b13ad37dcd"
+  },
+  "safran": {
+    "texte": "Entre 2023 et 2025, le chiffre d'affaires de Safran est passé de 23,7 Md€ à 31,7 Md€, avec une hausse de 12,4 % sur la seule année 2025. Le résultat net a suivi une trajectoire inverse en 2024, à −0,7 Md€, avant de remonter à 7,2 Md€ en 2025, tandis que la marge nette est passée de −2,4 % à 22,7 %. Le current ratio, qui était de 0,95 en 2023 puis de 0,84 en 2024, n'est pas renseigné pour 2025.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "0c6142bb9d9dacbec558efc28db4ae533dfdb59f040affb2cb6415ed715eb628"
+  },
+  "sanofi": {
+    "texte": "Le résultat net de Sanofi est passé de 5,4 Md€ en 2023 à 5,6 Md€ en 2024, puis à 7,8 Md€ en 2025, soit une hausse de 2,3 Md€ sur la dernière année. Le free cash flow, qui était de 7,4 Md€ en 2023, s'est établi à 5,9 Md€ en 2024 puis à 7,2 Md€ en 2025. Le current ratio a évolué de 1,27 en 2023 à 1,46 en 2024, avant de redescendre à 1,09 en 2025.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "7499b361826a177a61cb83affef079f52924a312bc843ac41a70c0d85ae74af0"
+  },
+  "axa": {
+    "texte": "Entre 2023 et 2025, le chiffre d'affaires d'AXA est passé de 82,1 Md€ à 87,3 Md€ en 2024, puis à 91,1 Md€ en 2025. Le résultat net a progressé de 7,2 Md€ en 2023 à 7,9 Md€ en 2024, puis à 9,8 Md€ en 2025. La marge nette suit la même tendance, de 8,8 % à 9,0 %, puis à 10,7 % en 2025. Pour 2025, le chiffre d'affaires augmente de 4,4 % et le résultat net de 1,9 Md€ par rapport à 2024.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "a2e4bc6053705435df717e24169582462e07e69d92add4eee41f3572124ed8ba"
+  },
+  "vinci": {
+    "texte": "Entre 2023 et 2025, le chiffre d'affaires de Vinci est passé de 69,6 Md€ à 75,4 Md€, tandis que le résultat net est monté de 4,7 Md€ à 4,9 Md€. La marge nette, elle, a légèrement reculé, de 6,8 % en 2023 à 6,5 % en 2025. En 2025, le chiffre d'affaires progresse de 4,0 %, alors que le résultat net reste stable à 4,9 Md€ et que la marge nette perd 0,2 point.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "ec5b2cbb201782b717f1f3d5096823df4d85647cc345810107f8d1cd4c8c0eef"
+  },
+  "essilorluxottica": {
+    "texte": "Entre 2023 et 2025, le chiffre d'affaires d'EssilorLuxottica est passé de 25,4 Md€ à 26,5 Md€, puis à 28,5 Md€. Le résultat net a suivi une trajectoire plus stable, à 2,3 Md€, 2,4 Md€ puis 2,3 Md€. La marge nette, elle, a reculé de 9,0 % en 2023 à 8,9 % en 2024, puis à 8,1 % en 2025. En 2025, le chiffre d'affaires progresse de 7,5 % tandis que le résultat net reste stable et que la marge nette perd 0,8 point.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "db13e27c7f0deac88591e75fcc7e2a6f114b7aa4e15b2d3d1ff277cfa1afba3f"
+  },
+  "danone": {
+    "texte": "Entre 2023 et 2025, le chiffre d'affaires de Danone est passé de 27,6 Md€ à 27,4 Md€ en 2024, puis à 27,3 Md€ en 2025, soit une légère baisse. Le résultat net a nettement progressé, de 0,9 Md€ en 2023 à 2,0 Md€ en 2024, avant de reculer à 1,8 Md€ en 2025. La marge nette suit la même trajectoire, passant de 3,2 % à 7,4 %, puis 6,7 % en 2025. Le free cash flow s'élève à 2,7 Md€ en 2025, contre 2,9 Md€ en 2024.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "5d7be39f22ce313f1af17f149961028bdad4a84df1733c617fa3c2a080954aa1"
+  },
+  "legrand": {
+    "texte": "Entre 2023 et 2025, le chiffre d'affaires de Legrand est passé de 8,4 Md€ à 9,5 Md€, soit une hausse de 9,6 % en 2025 par rapport à 2024. Le résultat net a progressé de 1,1 Md€ à 1,2 Md€ sur la période, tandis que la marge nette a reculé de 13,6 % à 13,1 %, soit un repli de 0,4 point en 2025. Le current ratio, passé de 1,98 à 1,93, est resté stable entre 2024 et 2025.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "f6e433fc14daebd0649b5636fff4a44cd90120282e63b2d246de3c1450ac97aa"
+  },
+  "saint-gobain": {
+    "texte": "Entre 2023 et 2025, le chiffre d'affaires de Saint-Gobain est passé de 47,9 Md€ à 46,5 Md€, tandis que le résultat net progressait de 2,7 Md€ à 2,9 Md€. La marge nette a augmenté, passant de 5,6 % en 2023 à 6,2 % en 2025. Le free cash flow s'établit à 3,5 Md€ en 2025, contre 4,1 Md€ en 2023, et le current ratio est de 1,27 en 2025, contre 1,35 en 2024.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "7c2e64ffc25ce9b6f1f21bd01385cd5b8da380755fb4ae4c57853daf93c537a8"
+  },
+  "orange": {
+    "texte": "Le chiffre d'affaires d'Orange a progressé légèrement, passant de 39,7 Md€ en 2023 à 40,4 Md€ en 2025, soit une hausse de 0,3 % sur la dernière année. Le résultat net, stable à 2,4 Md€ en 2023 et en 2024, tombe à 0,5 Md€ en 2025, et la marge nette recule de 5,8 % à 1,3 %. Le current ratio, qui passe de 0,83 en 2023 à 1,11 en 2025, est le seul indicateur de cette fiche à s'améliorer nettement d'une année sur l'autre.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "cf798dd55e6f9cbd8eb1d7bc9f5ade0af1849b3b6c8d221a2ed04201ee7c3e5a"
+  },
+  "michelin": {
+    "texte": "Entre 2023 et 2025, le chiffre d'affaires de Michelin est passé de 28,3 Md€ à 26,0 Md€, soit une baisse de 4,4 % en 2025 par rapport à 2024. Le résultat net a reculé de 2,0 Md€ à 1,7 Md€, et la marge nette de 7,0 % à 6,4 %. Le free cash flow a diminué, passant de 3,0 Md€ à 1,8 Md€. Le current ratio a légèrement progressé pour atteindre 1,90 en 2025.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "b962c7281dd9f7e1ae78c13b26eeac25455c9be5f9465cc1484e9fda98c66141"
+  },
+  "publicis": {
+    "texte": "Entre 2023 et 2025, le chiffre d'affaires de Publicis Groupe est passé de 14,8 Md€ à 17,4 Md€, tandis que le résultat net a progressé de 1,3 Md€ à 1,7 Md€. La marge nette a atteint 10,4 % en 2024 avant de reculer à 9,5 % en 2025, soit un repli de 0,9 point. En 2025, le chiffre d'affaires a augmenté de 8,5 %, alors que le résultat net est resté stable à 1,7 Md€. Le current ratio, qui était de 0,94 en 2023, s'établit à 0,97 en 2025.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "0ec512481906ebab2f9c6e8680264db62a6e4f3a68862529b2df045d81244f0a"
+  },
+  "veolia": {
+    "texte": "Entre 2023 et 2025, le chiffre d'affaires de Veolia est passé de 45,4 Md€ à 44,4 Md€, tandis que le résultat net a progressé de 0,9 Md€ à 1,2 Md€. La marge nette s'est améliorée, passant de 2,1 % à 2,7 %, soit +0,3 point en 2025 par rapport à 2024. Le current ratio, qui mesure la capacité à couvrir les dettes à court terme, a reculé de 0,93 à 0,86 sur la période.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "851c132e33d90fd92dc4184013e1a2a465687de30c2b1a52c9e0380a8a44eaf5"
+  },
+  "kering": {
+    "texte": "Entre 2023 et 2025, le chiffre d'affaires de Kering est passé de 19,6 Md€ à 14,7 Md€, et le résultat net de 3,0 Md€ à 0,1 Md€. La marge nette a suivi la même tendance, en tombant de 15,2 % à 0,5 %. En 2025, par rapport à 2024, le chiffre d'affaires recule de 13,0 %, le résultat net baisse de 1,1 Md€ et la marge nette perd 6,2 points.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "7e83a07673da1e452fe3a5914164c3c9deab8c00c7bf679e559427d7211e053f"
+  },
+  "dassault-systemes": {
+    "texte": "Entre 2023 et 2025, le chiffre d'affaires de Dassault Systèmes est passé de 6,0 Md€ à 6,2 Md€, et le résultat net de 1,1 Md€ à 1,2 Md€. La marge nette a progressé de 17,7 % en 2023 à 19,3 % en 2024, puis s'est légèrement repliée à 19,2 % en 2025. En 2025, le chiffre d'affaires a augmenté de 0,4 % et le résultat net est resté stable. Le free cash flow est passé de 1,4 Md€ à 1,5 Md€ sur la période.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "27a94923acb989a980f5c54380da641c38f7a44f448dd0d79729d7d01ed38b10"
+  },
+  "pernod-ricard": {
+    "texte": "Entre 2024 et 2026, le chiffre d'affaires de Pernod Ricard est passé de 11,6 Md€ à 11,0 Md€ en 2025, puis à 9,4 Md€ en 2026, soit une baisse de 14,2 % sur le dernier exercice. Le résultat net a d'abord progressé, de 1,5 Md€ à 1,6 Md€, avant de reculer à 1,2 Md€ en 2026. La marge nette, qui atteignait 14,8 % en 2025, a perdu 2,0 points pour revenir à 12,8 % en 2026.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "8afec3a609160060120f2e2b56fd573fd4183a8ba5827aef7346fb547e406900"
+  },
+  "carrefour": {
+    "texte": "Entre 2023 et 2025, le chiffre d'affaires de Carrefour est passé de 83,3 Md€ à 84,0 Md€, tandis que son résultat net a fortement reculé, de 1,7 Md€ à 0,3 Md€. La marge nette a suivi cette baisse, passant de 2,0 % à 0,4 %. Le free cash flow est ressorti à 2,8 Md€ en 2023 puis 2,4 Md€ en 2024, et le current ratio est passé de 0,93 en 2023 à 0,87 en 2025.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "efe6972c14524ac056c2cab6ea10ee6fc2022bde922e9155dcaa3fa8aa3e76bb"
+  },
+  "unibail-rodamco-westfield": {
+    "texte": "Le résultat net d'Unibail-Rodamco-Westfield est passé de −1,6 Md€ en 2023 à 0,1 Md€ en 2024, puis à 1,3 Md€ en 2025, soit une hausse de 1,1 Md€ sur le dernier exercice. Le free cash flow est resté stable à 0,9 Md€ en 2023 et 2024, avant d'atteindre 1,2 Md€ en 2025. Le current ratio, qui mesure la capacité à couvrir les dettes à court terme, a reculé de 1,81 en 2023 à 1,38 en 2024, puis à 1,27 en 2025.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "5d87b8c35992a366f2752124e187c56108f2c196307ed41dae0dc1c044643725"
+  },
+  "bureau-veritas": {
+    "texte": "Le chiffre d'affaires de Bureau Veritas est passé de 5,9 Md€ en 2023 à 6,2 Md€ en 2024, puis à 6,5 Md€ en 2025, soit une hausse de 3,6 % sur la dernière année. Le résultat net a progressé de 0,5 Md€ en 2023 à 0,6 Md€ en 2024, puis est resté stable à 0,6 Md€ en 2025. La marge nette est passée de 8,6 % en 2023 à 9,1 % en 2024, puis est restée identique en 2025. Le current ratio disponible pour 2023 s'élève à 1,67.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "b43b37753a811b000c3b34f8d9a1db5c4871766de5ce0bae31b47ef678b7e2e7"
+  },
+  "bouygues": {
+    "texte": "Entre 2023 et 2025, le chiffre d'affaires de Bouygues est passé de 56,0 Md€ à 56,9 Md€, soit une hausse de 0,2 % sur la dernière année. Le résultat net a progressé de 1,0 Md€ à 1,1 Md€, et la marge nette est passée de 1,9 % à 2,0 % en 2025, soit une amélioration de 0,1 point. Le current ratio s'établit à 0,95 en 2023, le seul indicateur de bilan disponible pour cette année-là.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "90b62d364721c9f70a004edf977b780616d0e10053d5349dda59e9229c63cc87"
+  },
+  "eiffage": {
+    "texte": "Entre 2023 et 2025, le chiffre d'affaires d'Eiffage est passé de 22,4 Md€ à 26,1 Md€, soit une hausse de 8,8 % sur la dernière année. Le résultat net est resté stable à 1,0 Md€ sur les trois exercices, si bien que la marge nette a reculé, de 4,5 % en 2023 à 3,9 % en 2025. Le current ratio, qui était de 1,00 en 2023, a baissé à 0,95 en 2025.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "f1f9b58c2ea368cfd79b018e52e7712a7f4b73c8d83f0e3bbfac03e345190717"
+  },
+  "renault": {
+    "texte": "Entre 2023 et 2025, le chiffre d'affaires de Renault est passé de 52,4 Md€ à 57,9 Md€, tandis que le résultat net a reculé de 2,2 Md€ à −10,9 Md€. La marge nette, de 4,2 % en 2023, a glissé à 1,3 % en 2024 puis à −18,9 % en 2025. En 2025, le free cash flow s'établit à −0,7 Md€, après 4,1 Md€ en 2024, et le current ratio poursuit sa baisse, de 1,11 en 2023 à 1,03.",
+    "modele": "claude-haiku-5-5",
+    "genereLe": "2026-12-24",
+    "empreinte": "7d559bf259b5030c644e44ebdd99ba1d99000bb04026c1c82ceb0562ce74dbac"
+  }
+}
